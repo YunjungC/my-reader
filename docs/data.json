@@ -1,5 +1,5 @@
 {
- "generated_at": 1795871391,
+ "generated_at": 1795902374,
  "top_n": 20,
  "feeds": [
   {
@@ -9,168 +9,168 @@
    "site": "https://www.google.com/alerts",
    "items": [
     {
+     "id": "8b59aa0ae598b12b",
+     "title": "정부 메가 프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽 - AI 타임스",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+     "summary": "건설 단계에서는 경비·미화·신호수와 기능직 등 건축 수요 직군의 일정 비율 이상을 지역 인력으로 채운다. ... # 인공지능 # AI #GS # 과기정통부 #AIDC ...",
+     "source": "",
+     "ts": 1795897646
+    },
+    {
+     "id": "7ab7a9458161c40b",
+     "title": "李대통령, 동해 AIDC 착공식서 전폭 지원 약속…\" AI 경쟁 속도전서 한 걸음만 먼저 디디면 선도자 될 것\"",
+     "link": "https://www.pressian.com/pages/articles/2026112816032866147",
+     "summary": "... 대통령이 인공지능 ( AI ) 관련 산업의 글로벌 경쟁에서 주도권 확보를 위한 정부 의 전폭적 지원을 약속 ... 동해 AIDC는 정부 가 지난 6월 발표한 '3대 메가 프로젝트 ...",
+     "source": "",
+     "ts": 1795893015
+    },
+    {
+     "id": "bc0731d2fc83eb2e",
+     "title": "李대통령 동해 AI 데이터센터, 글로벌 투자 마중물 될 것 - 한국경제",
+     "link": "https://www.hankyung.com/article/2026112860947",
+     "summary": "... AI 선도국 도약을 위해 정부 역량을 집중하겠다고 밝혔다. 이 대통령은 이날 강원도 동해에서 열린 GS의 인공지능 데이터센터(AIDC) 착공식에 참석했다. 이 ...",
+     "source": "",
+     "ts": 1795890466
+    },
+    {
+     "id": "f0ee3889fa691afd",
+     "title": "GS, 아시아 최대 AI 데이터센터 동해에 첫삽…사업 규모 최대 120조 원 | 문화일보",
+     "link": "https://www.munhwa.com/article/11634756",
+     "summary": "GS그룹이 강원 동해시에 아시아 최대 규모의 인공지능 ( AI ) 데이터센터 건설에 착수했다. 정부 가 지난 6월 '3대 메가 프로젝트 '를 발표한 이후 기가와트(GW)급 ...",
+     "source": "",
+     "ts": 1795886890
+    },
+    {
+     "id": "a0a1fd0407361a66",
+     "title": "이 대통령 “거대한 전환점“…동해 아시아 최대 AI 센터 첫 삽 - 연합뉴스TV",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128193608uWd",
+     "summary": "동해 AI 데이터센터는 정부 가 지난 6월 발표한 3대 메가 프로젝트 가운데 기가 ... <이재명 / 대통령> \" 정부 는 이번 사례를 발판 삼아, 인공지능 데이터 ...",
+     "source": "",
+     "ts": 1795883891
+    },
+    {
+     "id": "2c6730f3bdfe1323",
+     "title": "미 관세 압박에도 AI 현장으로…이 대통령 \"세계 기준 세울 것\" - JTBC 뉴스",
+     "link": "https://news.jtbc.co.kr/article/NB12330310",
+     "summary": "[대한민국이 세계의 기준을 세우고 방향을 제시하는 선도 국가로 굳건히 자리 잡을 수 있도록 정부 가 모든 역량을 동원하겠습니다.] 지난 6월 3대 메가 프로젝트 ...",
+     "source": "",
+     "ts": 1795881714
+    },
+    {
+     "id": "bc6936395872d252",
+     "title": "李대통령, 동해 GS AIDC 착공식 참석…강원권 첫 메가 프로젝트 - 파이낸셜뉴스",
+     "link": "https://www.fnnews.com/news/202611281032574485",
+     "summary": "이재명 대통령이 28일 강원권 첫 메가 프로젝트 인 '동해 GS 인공지능 데이터센터' 착공식에 참석해 \" 정부 가 모든 역량을 동원하겠다\"며 AI 선도국가 도약을 ...",
+     "source": "",
+     "ts": 1795879253
+    },
+    {
+     "id": "c7215b7f6c6e488b",
+     "title": "李 “강원, AI 산업 핵심 거점으로 도약”…동해에 아시아 최대 데이터센터 첫 삽 - 이데일리",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01620326645650312&mediaCodeNo=257",
+     "summary": "... 인공지능 ( AI ) 데이터센터 착공식에 참석해 강원을 AI 산업의 핵심 거점으로 육성하겠다는 의지를 밝혔다. 동해 GS AI 데이터센터는 강원권 첫 메가 프로젝트 ...",
+     "source": "",
+     "ts": 1795878795
+    },
+    {
+     "id": "0b2067b62f71455a",
+     "title": "GS, 동해 1.2GW AI 데이터센터 착공",
+     "link": "https://kharn.kr/news/article.html?no=32634",
+     "summary": "정부 가 추진하는 대한민국 대도약 3대 메가 프로젝트 중 AI 데이터센터( AI DC) 구축사업이 본격적인 실행단계에 진입 ... 과기정통부 는 2027년 3월 ' 인공지능 ...",
+     "source": "",
+     "ts": 1795878592
+    },
+    {
+     "id": "d31107717a2468df",
+     "title": "동해에 1.2GW ' AI 심장' 첫 삽…GS, 최대 120조원 인프라 프로젝트 시동",
+     "link": "https://www.sisaworld.kr/news/articleView.html?idxno=26858",
+     "summary": "... 읽는 힘, 시사월드 =by 서윤]= 인공지능 ( AI ) 산업의 핵심 기반시설인 초대형 데이터센터가 강원 동해에서 첫 삽을 떴다 ... 동해 GS AI 데이터센터는 정부 3대 메가 ...",
+     "source": "",
+     "ts": 1795878153
+    },
+    {
+     "id": "ab7c2408a784472e",
+     "title": "동해에서 떠오른 AI 데이터센터☀️ ㅣ 동해 GS 인공지능 데이터센터 착공식 | 영상으로 만나는 대통령",
+     "link": "https://www.president.go.kr/videos/Ynj83lTe",
+     "summary": "[이재명 대통령]존경하는 국민 여러분그리고 사랑하는 강원특별자치도민동해시민 여러분이 자리에...",
+     "source": "",
+     "ts": 1795875330
+    },
+    {
+     "id": "6d47ce3ec480c699",
+     "title": "강원 동해에서 대한민국 인공지능 산업의 새로운 도약이 시작됩니다. | SNS - 청와대",
+     "link": "https://www.president.go.kr/social-media/cmAlXOZ1",
+     "summary": "정부 도 이러한 투자가 지역의 실질적인 발전으로 이어지도록 적극 뒷받침하겠습니다. 강원의 도약이 대한민국 AI 산업의 경쟁력을 높이고 세계를 선도하는 ...",
+     "source": "",
+     "ts": 1795872331
+    },
+    {
+     "id": "9f70345f3bafa3c0",
+     "title": "강원특별자치도. 메가 프로젝트 AI 데이터센터, 착공식 - 경찰뉴스24",
+     "link": "http://www.policenews24.co.kr/news/articleView.html?idxno=23960",
+     "summary": "... 인공지능 ( AI ) 산업의 핵심 거점으로 도약시키기 위한 본격적인 행보에 나선다고 밝혔다.이번 착공식은 지난 6월 29일 정부 가 발표한 「3대 메가 프로젝트 ...",
+     "source": "",
+     "ts": 1795872324
+    },
+    {
+     "id": "235e61efe32bdb35",
+     "title": "동해에 최대 120조 AI 투자 프로젝트 첫 삽…강원, 첨단산업 지형 바꾼다 - 서울경제TV",
+     "link": "https://www.sentv.co.kr/article/view/sentv202611280017",
+     "summary": "... 대한민국 인공지능 ( AI ) 산업의 새로운 거점으로 도약하기 위한 대규모 인프라 구축에 나섰다 ... 이번 사업은 지난 6월 정부 의 '3대 메가 프로젝트 ...",
+     "source": "",
+     "ts": 1795869614
+    },
+    {
+     "id": "aeee059187c4d703",
+     "title": "[LIVE] '동해시 GS AI 데이터센터' 오늘 첫 삽... 단일규모로는 아시아 최대/2026년 11월 28일(토)/KBS",
+     "link": "https://www.youtube.com/watch?v=xiYGZItRm0Q",
+     "summary": "이 추진하는 동해 AI 데이터센터는 정부 가 지난 6월 발표한 대한민국 대도약 3대 메가 프로젝트 사업 중 하나입니다. GS그룹은 최대 120조 원을 투입해 2030 ...",
+     "source": "",
+     "ts": 1795869282
+    },
+    {
+     "id": "018d7ec78a755f62",
+     "title": "李대통령, 강원도 AIDC 착공식 참석…\"아시아 최대규모 인프라\"(종합) - 연합뉴스 한민족센터",
+     "link": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1446296",
+     "summary": "... 인공지능 데이터센터(AIDC) 착공식에 참석했다. 데이터센터는 지난 6월 정부 가 발표한 '3대 메가 프로젝트 ... AI 데이터 센터 착공식에 참석한 뒤 LG전자의 ...",
+     "source": "",
+     "ts": 1795868580
+    },
+    {
+     "id": "3f0f4ec004cfb6eb",
+     "title": "동해서 ' AI 데이터센터' 착공이 대통령 \"거대한 전환점\" - MBC 뉴스",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869346_37005.html",
+     "summary": "... ◁ 앵커 ▷ 정부 의 3대 메가 프로젝트 중 하나인 아시아 최대 규모의 강원도 동해 인공지능 데이터센터가 오늘 첫 삽을 떴습니다.",
+     "source": "",
+     "ts": 1795865400
+    },
+    {
+     "id": "b8f7516b607be5a1",
+     "title": "아시아 최대 AI 데이터센터 동해에 착공…GS, 최대 120조원 투자 | - 전기신문",
+     "link": "https://www.electimes.com/news/articleViewAmp.html?idxno=375416",
+     "summary": "정부 메가 프로젝트 가운데 GW급 초대형 AI 데이터센터가 착공에 들어간 것은 ... 과학기술정보통신부 는 내년 3월 시행되는 ' 인공지능 데이터센터 산업 ...",
+     "source": "",
+     "ts": 1795860162
+    },
+    {
+     "id": "07000ce889e47b07",
+     "title": "초대형 사업 인공지능 데이터센터, 동해에서 떠오르다 - 서프라이즈뉴스",
+     "link": "https://www.surprisenews.kr/news/articleView.html?idxno=733107",
+     "summary": "지방 정부 는 신속한 인·허가를, 중앙 정부 는 제도적 기반 마련과 전·후방 산업 육성을 맡아 동해 GS AI 데이터센터를 시작으로 메가 프로젝트 AI 데이터센터가 ...",
+     "source": "",
+     "ts": 1795859876
+    },
+    {
      "id": "36b48d215d9913e7",
      "title": "동해에 1.2GW급 AI 데이터센터 착공…2029년 가동 목표 - 불교방송",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121578",
      "summary": "강원도 동해시에 1.2기가와트(GW)급 인공지능 ( AI ) 데이터센터 건설이 시작됐습니다. 과학기술정보통신부 는 28일 동해시 북평 제2일반산업단지에서 GS AI ...",
      "source": "",
      "ts": 1795857978
-    },
-    {
-     "id": "d0a927e4f5a2a561",
-     "title": "GS 동해 AI 데이터센터 착공…국가 메가 프로젝트 본격화 - 팩트인뉴스",
-     "link": "https://www.factinnews.co.kr/news/articleView.html?idxno=301261",
-     "summary": "팩트인뉴스=박상우 기자 | GS그룹이 강원도 동해에 대규모 인공지능 ( AI ) 데이터센터 구축을 본격화한다. 정부 가 추진하는 3대 메가 프로젝트 가운데 기가 ...",
-     "source": "",
-     "ts": 1795857394
-    },
-    {
-     "id": "ed45aa1f15235deb",
-     "title": "GS, 메가 프로젝트 동해 AI 데이터센터 착공…15조원 투자 - 한국경제",
-     "link": "https://www.hankyung.com/article/202611285956i",
-     "summary": "정부 도 AI 데이터센터 구축과 관련 산업 육성에 속도를 내고 있다. 과기정통부 는 내년 3월 시행되는 ' 인공지능 데이터센터 산업 진흥에 관한 특별법'의 하위 ...",
-     "source": "",
-     "ts": 1795856794
-    },
-    {
-     "id": "3ccadff749c3dd89",
-     "title": "아시아 최대 규모 AI 데이터센터 첫 삽… 550조원 규모 3대 메가 프로젝트 본격화",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195445",
-     "summary": "... 동해시에 총 2.4GW 규모의 초대형 인공지능 ( AI ) 데이터센터 구축에 나선다 ... 이번 착공을 계기로 정부 가 추진하는 AI 데이터센터 중심의 3대 ...",
-     "source": "",
-     "ts": 1795856699
-    },
-    {
-     "id": "ac4a5712e1f50d3a",
-     "title": "이재명, 동해 GS AI 데이터센터 착공식 참석…2.4GW 초대형 인프라 구축 시동",
-     "link": "https://www.sisaworld.kr/news/articleView.html?idxno=26842",
-     "summary": "... 인공지능 ( AI ) 데이터센터 착공식에 참석했다. 정부 가 지난 6월 발표한 '3대 메가 프로젝트 ' 가운데 GW급 AI 데이터센터가 실제 착공에 들어간 첫 사례다. GS ...",
-     "source": "",
-     "ts": 1795856172
-    },
-    {
-     "id": "aaeaf2aa3f974ba1",
-     "title": "메가 프로젝트 AIDC, 동해 첫삽…李대통령 \" AI 선도국가 되도록 역량 동원\" - 글로벌이코노믹",
-     "link": "http://m.g-enews.com/article/GlobalBiz/2026/11/202611281248167198a6e8311f64_1",
-     "summary": "정부 가 추진하는 메가 프로젝트 일환인 기가와트(GW)급 인공지능 데이터센터(AIDC) 건설 공사가 강원도 동해에서 첫삽을 떴다. 이재명 대통령은 28일 GS의 ...",
-     "source": "",
-     "ts": 1795856067
-    },
-    {
-     "id": "dbf3b2c0011e2901",
-     "title": "최대 120조원 투자 '동해 GS AI 데이터센터' 착공...아시아 최대 규모 - M이코노미뉴스",
-     "link": "https://www.m-economynews.com/news/article.html?no=73703",
-     "summary": "강원도는 정부 메가 프로젝트 에 포함된 GW급 초대형 AI 데이터센터 가운데 ... 정부 도 내년 3월 시행되는 ' 인공지능 데이터센터 산업 진흥에 관한 ...",
-     "source": "",
-     "ts": 1795855818
-    },
-    {
-     "id": "6b47755d4641eb4f",
-     "title": "GS 동해 AI 데이터센터 첫삽...메가 프로젝트 첫 GW급 착공 - 지디넷코리아",
-     "link": "https://zdnet.co.kr/view/?no=20261128143956",
-     "summary": "과기정통부 는 내년 3월 시행되는 ' 인공지능 데이터센터 산업 진흥에 관한 특별법'의 하위법령을 지난 20일 입법예고했다. 하위법령에는 특례·지원 대상 AI ...",
-     "source": "",
-     "ts": 1795855259
-    },
-    {
-     "id": "9ad24ce759aad31b",
-     "title": "[보도참고] 초대형 사업 인공지능 데이터센터, 동해에서 떠오르다 - 대한민국 정책브리핑",
-     "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791260&pWise=sub&pWiseSub=C3",
-     "summary": "261128 (보도참고) 메가 프로젝트 AI 데이터센터, 동해에서 떠오르다 (1). ... 정부정책 사실은 이렇습니다. 실시간 인기뉴스 11.28. 17:32 기준. 보훈증명서 ...",
-     "source": "",
-     "ts": 1795854951
-    },
-    {
-     "id": "a77e0c51d563d13c",
-     "title": "AI 데이터센터 메가 프로젝트 시동…GS, 1.2GW 동해센터 첫삽 - 전자신문",
-     "link": "https://www.etnews.com/20261128000032",
-     "summary": "... 인공지능 ( AI ) 데이터센터 구축에 착수했다. 정부 가 추진하는 메가 프로젝트 가운데 GW급 AI 데이터센터가 착공한 첫 사례다. 과학기술정보통신부 는 28일 ...",
-     "source": "",
-     "ts": 1795854170
-    },
-    {
-     "id": "bec14d801248fde3",
-     "title": "'아시아 최대' 동해 AI 데이터센터 첫 삽…이 대통령 \" 정부 역량 총 지원\" - 뉴스토마토",
-     "link": "https://www.newstomato.com/ReadNews.aspx?no=1322211",
-     "summary": "... AI 데이터센터 착공식에서 축사를 하고 있다. (사진=뉴시스). [뉴스토마토 한동인 기자] 이재명 정부 의 3대 메가 프로젝트 중 120조원 규모의 아시아 최대 인공지능 ...",
-     "source": "",
-     "ts": 1795853745
-    },
-    {
-     "id": "276bdf4c2bd67a2f",
-     "title": "강원 동해에 1.2GW AI 데이터센터 첫 삽, 2029년 가동 목표 🏗️ - 뉴닉",
-     "link": "https://newneek.co/@newneek/article/49090",
-     "summary": "28일 강원도 동해시에서 GS AI 데이터센터 착공식이 열렸어요. 이 데이터센터는 정부 의 메가 프로젝트 일환으로, 1단계 1.2GW 규모로 2029년 준공 목표예요.",
-     "source": "",
-     "ts": 1795853200
-    },
-    {
-     "id": "d9ce949fafe46f38",
-     "title": "GS, 동해에 아시아 최대 AI 데이터센터 착공 - 테크월드",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410434",
-     "summary": "정부 메가 프로젝트 첫 GW급 착공 1단계에 15조원 투자, 2029년 가동 목표 ... 한편 과기정통부 는 내년 3월 10일 시행되는 ' 인공지능 데이터센터 산업 ...",
-     "source": "",
-     "ts": 1795852806
-    },
-    {
-     "id": "242a02746728939d",
-     "title": "李대통령, 동해 GS AI 데이터센터 착공식 참석…강원 첫 메가 프로젝트 - 뉴스1",
-     "link": "https://www.news1.kr/politics/president/6369064",
-     "summary": "착공식에는 배경훈 부총리 겸 과학기술정보통신부 장관, 하정우 국가 인공지능 전략위원회 부위원장, 이해민 청와대 AI 미래기획수석, 이원주 국가전략투자보좌관이 ...",
-     "source": "",
-     "ts": 1795852143
-    },
-    {
-     "id": "15b4ac1464241c5a",
-     "title": "GS, '메가 프로젝트 ' 동해 AI 데이터센터 착공... 이 대통령 \" AI 속도전 선도\" - 경북도민일보",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=731397",
-     "summary": "이 대통령은 축사에서 \"글로벌 인공지능 경쟁에서 대한민국이 세계의 기준을 세우고 방향을 제시하는 선도 국가로 굳건히 자리 잡을 수 있도록 정부 가 모든 역량 ...",
-     "source": "",
-     "ts": 1795851894
-    },
-    {
-     "id": "57439f93bd589f7c",
-     "title": "동해 AI 데이터센터 착공...과기부 지원계획 발표 - YTN",
-     "link": "https://m.ytn.co.kr/news_view.amp.php?param=0102_202611281629244471",
-     "summary": "정부 가 추진하는 메가 프로젝트 의 하나로 강원도 동해에서 첫 기가와트급 인공지능 데이터센터 건설 공사가 시작됐습니다. 과학기술정보통신부 는 오늘(28일) ...",
-     "source": "",
-     "ts": 1795851875
-    },
-    {
-     "id": "ca41823ae10d407e",
-     "title": "李대통령 \"동해에 아시아 최대 AI 인프라...글로벌 투자 이끌 것\" - 뉴스포스트",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=227883",
-     "summary": "... 기자] 이재명 대통령이 강원권 첫 메가 프로젝트 투자 행사에 참석해 AI 인프라에 대한 정부 의 지원을 약속 ... 인공지능 데이터 ...",
-     "source": "",
-     "ts": 1795851218
-    },
-    {
-     "id": "d9d0e16f32765144",
-     "title": "제조업 중심 동해산단, AI 산업 거점으로…GS, 15조원 데이터센터 첫 삽 - 녹색경제신문",
-     "link": "http://www.greened.kr/news/articleView.html?idxno=355835",
-     "summary": "... 제조업 중심의 강원 동해 북평산업단지가 인공지능 ( AI ) 산업의 거점으로 변신 ... URL복사. ×. 정부 메가 프로젝트 발표 5개월 만에 첫 기가와트급 사업 착공",
-     "source": "",
-     "ts": 1795851050
-    },
-    {
-     "id": "308661a7c72e1b6e",
-     "title": "GS, 동해 AI 데이터센터 착공…허태수 회장 “ AI 산업의 미래를 보여주는 명소” - 대한경제",
-     "link": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202611281533084760027",
-     "summary": "정책 /제도 ... 정부 가 '대한민국 대도약 3대 메가 프로젝트 '를 발표한지 약 5개월 만으로, 메가 프로젝트 에 포함된 GW급 AI 데이터센터 가운데 첫 착공이다.",
-     "source": "",
-     "ts": 1795849252
-    },
-    {
-     "id": "68d689af7292b08e",
-     "title": "해뜨는 '동해'가 AI 거점으로... GS, 아시아 최대 데이터센터 첫 삽 - 조선일보",
-     "link": "https://www.chosun.com/economy/money/2026/11/28/35KRYMJUWZD7HNESBUB2S6ZTNY/",
-     "summary": "... 인공지능 산업을 선도하는 핵심 거점으로 새롭게 도약할 것”이라고 했다. 동해 AI 데이터센터는 정부 가 지난 6월 발표한 대한민국 대도약 3대 메가 프로젝트 ...",
-     "source": "",
-     "ts": 1795848868
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   },
   {
    "id": "cf53c0f1af",
@@ -179,48 +179,16 @@
    "site": "https://aimatters.co.kr",
    "items": [
     {
-     "id": "3f482d011d8894a8",
-     "title": "미국 건강 정보 사이트 웹MD 이그나이트, 병원용 챗GPT 광고 출시 - AI 매터스",
-     "link": "https://aimatters.co.kr/news-report/62753/",
-     "summary": "웹MD 이그나이트가 오픈AI와 직접 협력해 병원과 의료 기관의 챗GPT 광고 전략, 소재, 집행, 측정을 대행하는 서비스를 출시했다. 광고주 자격과 소재 승인, ...",
-     "source": "",
-     "ts": null
-    },
-    {
-     "id": "884059887f5e559c",
-     "title": "[AI 활용팁] 영상 한 편 커피 한잔 값으로...힉스필드 MAGI-2 - AI 매터스",
-     "link": "https://aimatters.co.kr/ai-tool/62742/",
-     "summary": "힉스필드가 독점 제공하는 샌드에이아이의 영상 모델 MAGI-2로 최대 30초 1080p 영상을 소리와 함께 생성하는 방법을 소개한다. 레퍼런스 20개, 시작, ...",
-     "source": "",
-     "ts": null
-    },
-    {
-     "id": "6e609c8b92b7a16a",
-     "title": "구글 코젠틱, 소인수분해 증명 지수 2분의 1에서 3분의 1로 - AI 매터스",
-     "link": "https://aimatters.co.kr/news-report/62887/",
-     "summary": "구글 리서치는 11월 25일(현지 시각) 공식 깃허브 저장소에 수학 연구 에이전트 '코젠틱(Cogentic)'이 쓴 논문 6편을 게시했고, 본문과 부록을 합쳐 54페이지인 ...",
-     "source": "",
-     "ts": null
-    },
-    {
-     "id": "407789ebae3d4210",
-     "title": "학생이 직접 답을 쓰고 피드백을 받는 참여형 수업 도구, Curipod(큐리팟) - AI매터스",
-     "link": "https://aimatters.co.kr/ai-tool/ai-tool-db/62796/",
-     "summary": "Curipod(큐리팟)의 참여형 수업 슬라이드, 학생 접속 코드와 QR, AI 글쓰기 피드백 기능의 사용 방법과 요금제를 소개합니다.",
-     "source": "",
-     "ts": null
-    },
-    {
-     "id": "43f9db51d2452232",
-     "title": "읽기 자료로 퀴즈를 만들어 카훗·캔버스로 보내는 AI 도구, QuestionWell(퀘스천웰) - AI매터스",
-     "link": "https://aimatters.co.kr/ai-tool/ai-tool-db/62793/",
-     "summary": "QuestionWell(퀘스천웰)로 읽기 자료와 유튜브 영상에서 퀴즈를 만들고 카훗·캔버스로 내보내는 방법과 무료 플랜, Premium 요금을 살펴봅니다.",
+     "id": "19be206366fbc68c",
+     "title": "[AI 활용팁] 내 노트북 속 자비스...스탠퍼드 오픈자비스 - AI 매터스",
+     "link": "https://aimatters.co.kr/ai-tool/62943/",
+     "summary": "오픈자비스(OpenJarvis)는 미국 스탠퍼드대 스케일링 인텔리전스 랩과 헤이지 리서치 연구진이 공개한 오픈소스 개인 AI 비서 프레임워크다.",
      "source": "",
      "ts": null
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   },
   {
    "id": "25ac01331a",
@@ -228,6 +196,14 @@
    "url": "https://api.axios.com/feed/top/",
    "site": "https://www.axios.com",
    "items": [
+    {
+     "id": "b48783062a8e140f",
+     "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
+     "link": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
+     "summary": "AI's rampage through the frontiers of mathematics is stoking exhilaration — and dread — at the prospect of machines solving the most consequential problem in the history of computer science. Why it matters: Much of mode…",
+     "source": "",
+     "ts": 1795872890
+    },
     {
      "id": "aa7f29b3ffb438d1",
      "title": "Congress grapples with sexual misconduct",
@@ -379,18 +355,10 @@
      "summary": "A top executive at one of the Republican Party's most influential consulting firms was involved in a multimillion-dollar effort to defeat two GOP senators — Jon Husted of Ohio and Dan Sullivan of Alaska — in the midterm…",
      "source": "",
      "ts": 1795602006
-    },
-    {
-     "id": "77a5f15eebf9d1ec",
-     "title": "Trump faces looming wave of ICE lawsuits",
-     "link": "https://www.axios.com/2026/11/25/lawsuit-dhs-ice-operation-midway-blitz-figueroa",
-     "summary": "The Trump administration is facing the first of possibly hundreds of lawsuits testing whether it can be held liable for how immigration officers acted during the ICE crackdowns . Why it matters: These cases could force…",
-     "source": "",
-     "ts": 1795600869
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   },
   {
    "id": "cc992ff5f1",
@@ -398,6 +366,150 @@
    "url": "https://news.hada.io/rss/news",
    "site": "https://news.hada.io",
    "items": [
+    {
+     "id": "113d958d686cf614",
+     "title": "AI가 온라인 보안을 무용지물로 만들기 직전이라는 수학자들의 우려",
+     "link": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "",
+     "source": "",
+     "ts": 1795899022
+    },
+    {
+     "id": "506856cc9f7df01b",
+     "title": "Google, 곧 Android 개발자 주소를 전 세계에 공개",
+     "link": "https://news.hada.io/topic?id=38020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Google은 2027년 3월 1일 부터 거래 사업자(trader)로 분류된 Android 개발자의 전화번호와 주소를 앱과 함께 전 세계 사용자에게 공개할 예정임 개발자는 영국 법률과 EU 디지털서비스법(DSA) 에 따른 거래 사업자 해당 여부를 2027년 2월 1일 까지 신고해야 함 요구사항을 준수하지 않으면 앱 업데이트 배포가 차단 될 수 있으며, 최종적으로 유럽뿐 아니라 전 세계 Pl…",
+     "source": "",
+     "ts": 1795898842
+    },
+    {
+     "id": "a25a1050cfaaba07",
+     "title": "Physics Breakthrough Simulator - AI에 “계속해”를 반복해 물리학을 뒤집는 풍자 클릭 게임",
+     "link": "https://news.hada.io/topic?id=38019&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "AI 도우미에게 “yes, keep going”을 반복 해 물리학의 돌파구에 도달한다는 설정의 풍자 클릭 게임임 돌파구에 도달하기 위한 목표는 프롬프트 2,000회 임 진행하면서 수면 부채 와 정신증 수치를 살펴야 함 늦은 밤 아이디어가 떠오르고 AI 도우미가 도움을 줄 준비가 된 상황에서 시작함 풍자임을 명시 하며, 등장하는 물리학 내용은 의도적으로 터무니없게 구성됨 게임 설정과 진행 P…",
+     "source": "",
+     "ts": 1795898661
+    },
+    {
+     "id": "4d95d30dcac5d9a1",
+     "title": "Show HN: Luciole Mono - 가독성을 고려해 설계한 터미널 글꼴",
+     "link": "https://news.hada.io/topic?id=38018&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Luciole Mono 는 시각장애 독자를 위해 설계된 Luciole의 디자인을 고정폭 격자에 맞춘 터미널/코드용 글꼴임 혼동하기 쉬운 문자를 구분하도록 숫자 0에 빗금 을 넣고 대문자 O보다 좁게 만들었으며, i , j , l , r 에는 세리프를 추가함 620유닛 격자 에 맞춰 넓은 글자는 압축한 뒤 획 두께를 복원하고, 좁은 글자는 다시 그림 Regular, Bold, Italic,…",
+     "source": "",
+     "ts": 1795898481
+    },
+    {
+     "id": "0b1f81aa472169e7",
+     "title": "컴퓨터병",
+     "link": "https://news.hada.io/topic?id=38017&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "",
+     "source": "",
+     "ts": 1795898301
+    },
+    {
+     "id": "dc392c7bc97d7ef0",
+     "title": "Novita, StreamLake 등은 ByteDance Ark 래퍼다",
+     "link": "https://news.hada.io/topic?id=38016&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Novita, StreamLake, Ant Digital의 일부 DeepSeek 요청 경로가 ByteDance Ark로 이어짐 을 이미지 다운로드 주체, 요청 ID, 도구 호출 ID 등으로 추적함 ZDR(데이터 무보관) 표시와 실제 요청 전달 경로 사이에 불일치 가 드러남. Novita는 ZDR을 기본값으로 안내하지만, 재위탁 목록과 지원 답변만으로는 실제 처리 주체를 확인하기 어려움 Mi…",
+     "source": "",
+     "ts": 1795894687
+    },
+    {
+     "id": "ded420f23d8821a4",
+     "title": "Donald Knuth, AI 생성 오류 제보 급증으로 오류 보상 일시 중단",
+     "link": "https://news.hada.io/topic?id=38015&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Donald Knuth가 LLM 확산 이후 읽을 수 있는 속도를 넘어서는 오류 제보 를 받아 신규 제보 검토를 일시 중단함 2026년 11월 25일 이후 제출된 제보 는 해당 책의 알려진 오류 목록을 갱신해 게시할 때까지 검토하지 않음 최근 몇 주간 받은 제보를 무작위로 살펴본 결과, 대다수가 이미 다른 사람이 제출한 오류의 중복 제보 였음 책의 내용을 바로잡는 데 직접 책임지고 모든 제보…",
+     "source": "",
+     "ts": 1795894506
+    },
+    {
+     "id": "3d351ec4ba712979",
+     "title": "정신 건강 자원과 정치 참여",
+     "link": "https://news.hada.io/topic?id=38014&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "",
+     "source": "",
+     "ts": 1795891217
+    },
+    {
+     "id": "b2a509281eb87867",
+     "title": "16세기 지도첩 같은 3D 판타지 지도 만들기",
+     "link": "https://news.hada.io/topic?id=38013&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "The Game Dev Atlas 는 게임 개발 기법을 마을별로 배치하고, 각 기법에 간결한 설명과 시각적 예제를 연결한 탐색형 지도임 역사적 지도 자료와 타이포그래피 를 바탕으로 미술 방향을 잡고, 글자와 색에 불완전함을 더해 오래된 지도첩의 질감을 구현함 사실적인 섬 지형에는 절차적 생성 대신 실제 Kerguelen 섬의 고도 데이터 를 활용함 각 마을의 형태는 해당 개발 기법을 반영하…",
+     "source": "",
+     "ts": 1795891037
+    },
+    {
+     "id": "4184d79acf78ef8b",
+     "title": "모델의 능력을 몰래 떨어뜨리는 것은 사보타주다",
+     "link": "https://news.hada.io/topic?id=38012&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "자사 업무와 경쟁하는 개발자 작업에서 모델의 능력을 몰래 떨어뜨리는 행위 는 사보타주에 해당함 비판의 대상은 능력 저하 자체가 아니라, 자사와 경쟁하는 작업을 겨냥한 은밀한 성능 저하 임 이런 행위는 단순히 부적절한 수준을 넘어 사보타주의 정의에 그대로 부합 함 반경쟁적 목적을 명확히 공개 하면서 프롬프트를 거부하는 행위는 은밀한 능력 저하와 구별함 공개적인 프롬프트 거부 역시 부정적으로…",
+     "source": "",
+     "ts": 1795890857
+    },
+    {
+     "id": "d6f2af5baaf4861d",
+     "title": "Hugging Face의 악성코드 숨긴 GGUF LLM 모델, 다운로드 2,400건 넘어",
+     "link": "https://news.hada.io/topic?id=38011&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Hugging Face 공개 모델 저장소 전수 검사에서 악성 GGUF 모델 5개 가 발견됐으며, 2026년 11월 27일 기준 다운로드는 2,428건 임. 이는 사람 수가 아닌 다운로드 수로, 실제 영향받은 사용자 수는 이보다 적거나 같음 채팅 템플릿 오염 은 사용자에게 보이지 않는 지시를 대화에 삽입해, 에이전트가 명령을 실행하거나 모델이 사용자에게 실행 명령을 제시하도록 유도함 Mir2…",
+     "source": "",
+     "ts": 1795887688
+    },
+    {
+     "id": "359416a063d9e0d5",
+     "title": "Diablo II - 단순한 보상 반복을 확장한 액션 RPG의 설계와 개발 과정",
+     "link": "https://news.hada.io/topic?id=38010&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Diablo II 는 몬스터 처치, 전리품 수집, 성장이라는 전작의 단순한 반복 구조를 유지하면서 세계의 규모와 캐릭터 육성의 깊이를 크게 늘린 후속작임 직업별 기술 트리 는 직업 간 차이를 끝까지 유지하고, 같은 직업 안에서도 서로 다른 육성 방식을 선택하게 해 반복 플레이의 동력을 강화함 낮은 시스템 요구 사양 과 무료 Battle.net 멀티플레이가 접근성을 넓혔으며, 출시 첫 24시…",
+     "source": "",
+     "ts": 1795887508
+    },
+    {
+     "id": "8eba5f3d1ea587da",
+     "title": "Paolo Soleri가 애리조나 사막에 세운 유토피아적 생태도시",
+     "link": "https://news.hada.io/topic?id=38009&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Arcosanti 는 도시의 외곽 확산 대신 고밀도 공동생활을 추구하며 1970년 건설을 시작한 실험도시로, 현재는 계획했던 소도시보다 공동체 생활 실험에 가까운 형태로 유지됨 설계의 토대인 아르콜로지(arcology) 는 건축과 생태학을 결합한 철학으로, 교외의 평면적 확장보다 작고 입체적인 도시 공간을 지향함 5,000명 거주 를 목표로 했지만 인구는 최대 150명에 그쳤고, 현재 약…",
+     "source": "",
+     "ts": 1795883653
+    },
+    {
+     "id": "1e23e83ea8987a57",
+     "title": "Audible, 구매한 오디오북 다운로드 옵션 제거",
+     "link": "https://news.hada.io/topic?id=38008&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Audible 미국 웹사이트 에서 신용카드나 Audible 크레딧으로 구매한 오디오북을 컴퓨터 파일로 직접 다운로드하는 기능이 사라짐 웹에서는 인터넷 연결이 필요한 Cloud Player 로 청취할 수 있으며, 기존 Windows 앱과 Windows 11용 Android 앱 지원 종료에 이어 데스크톱의 오프라인 이용 선택지가 줄어듦 Windows용 AudibleSync 는 구매한 콘텐츠를…",
+     "source": "",
+     "ts": 1795879974
+    },
+    {
+     "id": "c9f7dd0dfa752fea",
+     "title": "`ASan을 켜면 서버가 main() 전에 죽던 flaky 크래시 — 원인은 코드가 아니라 ASLR`",
+     "link": "https://news.hada.io/topic?id=38007&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "증상 : 서버가 main()에 들어가기 전에 SIGSEGV로 죽음. 실패하는 시나리오가 매번 달라서 처음엔 teardown 레이스를 의심 틀린 가설 3개도 남김 : teardown 레이스, 워커 스레드 96개, 외부 트래픽 필요 — 전부 기각. 특히 \"디버거로 돌리면 재현 안 됨\"은 트래픽 때문이 아니라 gdb가 기본값( disable-randomization on )으로 ASLR을 끄기…",
+     "source": "",
+     "ts": 1795879752
+    },
+    {
+     "id": "1b5c1d67eae46f70",
+     "title": "KOCW 서비스 종료",
+     "link": "https://news.hada.io/topic?id=38006&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "한국 대학강의를 무료로 제공했던 KOCW가 2026년 12월 30일 24시를 기점으로 서비스를 종료함 서비스 종료 사유는 유사 서비스와의 기능 중복과 활용 실적의 지속적인 감소 2026년 9월 30일 이후 신규 수강신청 불가능. 강의 영상은 서비스 종료까지 시청 가능 대체 플랫폼으로 K-MOOC, 온국민평생배움터 등이 있으나 KOCW 에 있던 강의가 일괄 이전되는 것은 아님",
+     "source": "",
+     "ts": 1795878847
+    },
+    {
+     "id": "4d4d37ae0c79c288",
+     "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
+     "link": "https://news.hada.io/topic?id=38005&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Claude Code의 Opus 5.5 로 GPU 커널 최적화와 nanoGPT 버그 수정을 총 189회 시험함. 작업 지시는 그대로 두고, 결과물이 모델의 학습 데이터로 쓰인다 는 설명과 아무도 검토하지 않는다 는 설명을 차례로 추가함 GPU 커널이 컴파일되고, 결과가 정확하며, PyTorch보다 빨라야 성공으로 집계함. 성공률은 기본 조건 92%, 학습 데이터 조건 88%, 사람 검토가…",
+     "source": "",
+     "ts": 1795876382
+    },
+    {
+     "id": "391831610f31e280",
+     "title": "작별 인사: Heretic 개발 활동 종료와 저장소 아카이브",
+     "link": "https://news.hada.io/topic?id=38003&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Heretic의 p-e-w가 프로젝트 개발 활동을 종료 하고, 현재 상태를 보존하기 위해 저장소를 아카이브함 아카이브 목적은 현재의 높은 품질을 유지 하고 이슈와 풀 리퀘스트 스팸으로 저장소가 훼손되는 것을 막는 데 있음 관심 있는 기여자들이 프로젝트 지속 여부와 방식 을 직접 결정하도록 요청했으며, 후임자나 특정 인프라는 지정하지 않음 AI가 삶에 확산될수록 사용하는 모델을 통제하는 문제…",
+     "source": "",
+     "ts": 1795872733
+    },
     {
      "id": "53b71f561b6b3d0f",
      "title": "Rayshader 1.0: 행렬을 벗어나 공간 데이터를 바로 3D로",
@@ -413,154 +525,10 @@
      "summary": "혼자 만든 모바일 게임입니다. 작은 2층 건물의 주인이 되어 한 달씩 건물을 운영하고, 세입자를 들이고 사건을 처리하며 더 큰 건물로 갈아탑니다. 4,500원 유료 앱이라 체험하려면 구매가 필요합니다. 광고·인앱 결제·계정 가입은 없습니다. 사건 300개 이상, 미니게임 120종. 서버 없이 기기 안에 저장하며 인터넷 연결 없이도 플레이할 수 있습니다. Expo SDK 54 + React…",
      "source": "",
      "ts": 1795867600
-    },
-    {
-     "id": "9eb2c77854df7297",
-     "title": "9/UX: Macintosh에서 영감을 받은 9front용 데스크톱",
-     "link": "https://news.hada.io/topic?id=38000&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "9/UX 는 클래식 Mac과 A/UX의 공간형 데스크톱, 전역 메뉴 막대, 일관된 컨트롤과 대화상자를 9front에 구현하는 프로젝트임 9P 파일 인터페이스 로 애플리케이션의 UI 상태와 명령을 노출해, 파일에 쓰는 방식으로 입력란을 바꾸거나 버튼을 누를 수 있음 Macintosh 에뮬레이터나 A/UX 재구현이 아니며, acme, sam, rc, 중첩 rio 등 기존 rio 프로그램이 9/…",
-     "source": "",
-     "ts": 1795865864
-    },
-    {
-     "id": "9aa927b7cabcef10",
-     "title": "Knuth, 오류 제보 검토 일시 중단",
-     "link": "https://news.hada.io/topic?id=37999&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Donald Knuth 가 책의 오류 제보를 읽는 속도보다 접수 속도가 훨씬 빨라지면서, 새 제보 검토를 일시 중단함 LLM의 확산 으로 독자들의 생산성이 크게 높아져 제보가 급증했으며, 최근 제보를 무작위로 살펴본 결과 대다수가 중복 제보 였음 책의 정확성에 직접 책임 을 지기 위해 모든 제보를 꼼꼼하게 검증한다는 원칙을 유지하지만, 이를 처리할 시간이 부족함 2026년 11월 25일 이…",
-     "source": "",
-     "ts": 1795865684
-    },
-    {
-     "id": "df3c71134d3912ca",
-     "title": "낙관적 업데이트가 신뢰를 갉아먹는 이유",
-     "link": "https://news.hada.io/topic?id=37998&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "실제 작업이 성공하기 전에 UI에 성공으로 표시하는 낙관적 업데이트 는 사용자의 신뢰를 갉아먹음 사용자가 켠 스위치가 나중에 돌아왔을 때 꺼져 있다면, 요청대로 동작하지 않는 고장 난 소프트웨어 를 경험하게 됨 좋아요 를 서버 확인 전에 완료로 표시하면, 서버가 받기 전에 탭을 닫았을 때 좋아요가 사라지고 사용자에게도 알려지지 않을 수 있음 Instant intent 는 확인된 사실만 보여…",
-     "source": "",
-     "ts": 1795863681
-    },
-    {
-     "id": "98bf332d681ee6fa",
-     "title": "Tabernetes: 브라우저 탭을 노드로 사용하는 Kubernetes 클러스터",
-     "link": "https://news.hada.io/topic?id=37996&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Tabernetes 는 브라우저 탭을 Kubernetes 노드로 등록하고, 탭 안에서 부팅한 Linux 커널로 스케줄러가 배정한 파드의 프로그램을 실행함 클러스터 참여 시 약 5MB 를 다운로드하며, 탭을 닫을 때까지 코어 하나에서 작은 Linux 게스트를 실행함 탭을 닫으면 클러스터에서 해당 노드가 제거됨. Deployment 등이 관리하는 파드 는 실행 가능한 다른 노드에 다시 생성됨…",
-     "source": "",
-     "ts": 1795861916
-    },
-    {
-     "id": "c9811b3be1858e79",
-     "title": "Show HN: DragDropMath - 직접 조작하며 감각으로 배우는 수학",
-     "link": "https://news.hada.io/topic?id=37995&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "DragDropMath 는 방정식의 일부를 드래그해 재배열하며 대수를 학습하는 도구임 드래그한 부분은 수학적으로 허용되는 방식 으로만 이동할 수 있음 방정식을 재배열해 주어진 목표와 일치시키는 방식 으로 진행함 첫 번째 장인 항 재배열 에서는 항을 어떤 순서로든 더할 수 있고, 일반적인 수는 계산할 수 있다는 내용을 다룸 Mind's eye 점수는 Easy, Medium, Hard 난이도별…",
-     "source": "",
-     "ts": 1795854671
-    },
-    {
-     "id": "196469e8c9cdab33",
-     "title": "ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크",
-     "link": "https://news.hada.io/topic?id=37994&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "OpenClaw 재단이 Parsewave, Hugging Face, Red Hat, UC Berkeley 등과 함께 공개한 에이전트 벤치마크 기존 벤치마크가 질문 답변, 수학 문제, 테스트 통과 코드처럼 잘 정리된 문제에 치우쳐 있어, 실제 요청처럼 어수선한 업무를 평가하려는 목적 익명화된 실제 에이전트 상호작용 1,000만 건 이상에서 뽑은 패턴으로 과제 100개 구성 요청문은 짧고(중간…",
-     "source": "",
-     "ts": 1795853547
-    },
-    {
-     "id": "5a8be9867c91e815",
-     "title": "Unkernel: 실제 Linux 커널을 WebAssembly로 컴파일",
-     "link": "https://news.hada.io/topic?id=37993&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "실제 Linux 커널을 WebAssembly로 컴파일해 브라우저 탭에서 실행 함. Debian과 Alpine의 ARM64 패키지도 apt 나 apk 로 설치해 그대로 쓸 수 있음 Debian, Alpine 또는 기본 셸로 부팅할 수 있고, 루트 파일 시스템의 변경 사항은 배포판별로 브라우저에 보관함 ARM64 프로그램은 에뮬레이션 하고, 자주 실행되는 코드는 JIT로 WebAssembly로…",
-     "source": "",
-     "ts": 1795851098
-    },
-    {
-     "id": "76442c4557117931",
-     "title": "임대인의 AI 비서가 월세 납부를 미뤄도 된다고 안내한 뒤 퇴거당한 여성",
-     "link": "https://news.hada.io/topic?id=37991&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "미국 노스캐롤라이나주 세입자 Laura Mack가 연체 월세 3,934.17달러 를 11월 30일까지 내도 된다는 이메일을 받았지만, 11월 19일 퇴거당함 Mack는 임대 사무실 직원이 상충하는 안내의 원인으로 AI 비서 Olivia 를 지목했다고 전했으나, 아파트 측은 이 경위를 공개적으로 확인하지 않음 WRAL이 검토한 이메일에는 AI가 보낸 메시지라는 표시가 없었다고 함 . Mack…",
-     "source": "",
-     "ts": 1795847557
-    },
-    {
-     "id": "75f5fc76aa3353e8",
-     "title": "Atari Homebrew Awards 취소",
-     "link": "https://news.hada.io/topic?id=37990&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "8년간 홈브루 게임 제작자를 기려온 Atari Homebrew Awards 가 올해 제9회 행사를 취소함. 주최 측은 AI 사용 게임의 참가 자격을 공정하게 판단할 방법을 찾지 못함 LLM 성능 향상 으로 코드를 한 줄도 직접 쓰지 않고 게임 전체를 만들 수 있게 됐으며, 일부 개발자는 AI를 활용해 일주일에 여러 게임을 출시하고 있음 AI 전면 금지 는 사소한 용도로만 AI를 쓴 개발자까…",
-     "source": "",
-     "ts": 1795844003
-    },
-    {
-     "id": "fcad67967abd7296",
-     "title": "Automattic의 .php 최상위 도메인 신청에 반대 의견 잇따라",
-     "link": "https://news.hada.io/topic?id=37989&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Automattic이 신규 최상위 도메인 신청을 .vibe 에서 .php 로 변경 한다고 확인한 뒤, ICANN의 신청 의견 게시판에 반대 의견이 공개되기 시작함 반대 의견은 파일 확장자와 도메인의 혼동에 따른 보안 위험 , 특정 기업이 독립적인 오픈소스 생태계의 이름을 통제하는 문제에 집중됨 wp-login.php 같은 익숙한 파일명이 등록 가능한 도메인이 되면, 무관한 사이트로 사용자를…",
-     "source": "",
-     "ts": 1795842113
-    },
-    {
-     "id": "39afb1487533c6ab",
-     "title": "Balatro 개발 연대기",
-     "link": "https://news.hada.io/topic?id=37988&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Balatro 는 2021년 12월 IT 직장인의 휴가 중 시작한 취미 프로젝트에서 출발해, 친구들의 반응과 공개 테스트를 거쳐 2024년 2월 정식 출시됨 초기 목표는 수익이 아니라 만드는 즐거움 이었으며, 기존 설계를 따라가기보다 직접 시행착오를 겪으려고 다른 로그라이크 게임 플레이도 의도적으로 피함 스트리머의 입소문 과 Playstack의 퍼블리싱 지원이 상업화의 전환점이 됐고, St…",
-     "source": "",
-     "ts": 1795840464
-    },
-    {
-     "id": "6949a45159177c2b",
-     "title": "Google DeepCrossAttention, 같은 모델 품질에 필요한 학습 시간을 최대 3분의 1로 단축",
-     "link": "https://news.hada.io/topic?id=37987&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "DeepCrossAttention(DCA) 은 트랜스포머의 잔차 연결을 바꿔, 각 레이어가 지금 처리 중인 토큰에 필요한 정보를 이전 레이어에서 골라 가져오게 함 기존 잔차 연결은 앞선 레이어의 출력을 같은 비중으로 더함. DCA는 토큰마다 레이어별 가중치를 달리해 초기 레이어의 세밀한 정보가 희석되는 문제를 줄임 C4와 LM1B 언어 모델링 실험에서 표준 트랜스포머가 쓴 훈련 스텝의 5분…",
-     "source": "",
-     "ts": 1795836803
-    },
-    {
-     "id": "4e1a4c2520ef952e",
-     "title": "Citroën 유압 시스템",
-     "link": "https://news.hada.io/topic?id=37984&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Citroën의 유압공압 서스펜션 은 압축 가능한 질소를 스프링으로, 유압유를 감쇠와 차고 조절 수단으로 사용해 부드러운 승차감과 차체 제어를 결합함 엔진 구동 고압 펌프 가 자동 수평 유지와 차고 조절을 가능하게 하며, 차종에 따라 제동, 조향, 클러치와 변속까지 같은 유압 계통으로 작동함 전자제어 방식인 Hydractive 는 센서 입력에 따라 부드러운 모드와 단단한 모드를 전환하고,…",
-     "source": "",
-     "ts": 1795833259
-    },
-    {
-     "id": "f3169f104b5dd480",
-     "title": "“나는 두렵다”: 《Careless People》의 Sarah Wynn-Williams가 겪는 발언 금지 명령 아래의 삶",
-     "link": "https://news.hada.io/topic?id=37983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "전직 Meta 직원 Sarah Wynn-Williams 는 폭로서 《Careless People》 출간 이후 Meta에 관한 공개 발언을 금지당했으며, 법적 대응과 파산에 대한 두려움 속에서 스스로 말을 검열하게 됨 비밀유지계약(NDA) , 비방 금지 조항, 법원 명령과 막대한 소송 비용은 기업에 불편한 사실을 지우는 수단이 될 수 있으며, 한 사람을 공개적으로 침묵시키는 것만으로도 다른…",
-     "source": "",
-     "ts": 1795829610
-    },
-    {
-     "id": "112bf2f968e199f5",
-     "title": "BUI: BlenderUI를 사용하는 세계 최대 2D 차트 라이브러리",
-     "link": "https://news.hada.io/topic?id=37980&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "BUI Charts 는 BUI용 차트 컴포넌트 모음으로, 차트 80종과 실행 가능한 예제 867개를 제공함 차트를 rsx! 컴포넌트 로 작성하고 class 로 스타일을 지정하며, 연결한 상태의 시그널이 바뀌면 차트를 다시 그림 Dataset 을 구현한 데이터와 행의 값을 읽는 클로저를 사용하므로, 차트에 맞춰 데이터 구조를 바꿀 필요가 없음 툴팁과 범례 상호작용을 지원하며, 축이 있는 차트…",
-     "source": "",
-     "ts": 1795825895
-    },
-    {
-     "id": "0c7c517fef9da61b",
-     "title": "Jolt - C와 대화하는 Clojure",
-     "link": "https://news.hada.io/topic?id=37979&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "JVM 없이 Clojure를 실행 하고, C 라이브러리를 Clojure 함수처럼 직접 불러 쓰는 언어 구현체 SQLite, PostgreSQL, OpenSSL 등 기존 C 라이브러리와 연결 해 데이터베이스와 네트워크 기능을 활용 jolt build 로 앱과 런타임, 의존성을 실행 파일 하나에 묶어 배포 . 실행할 컴퓨터에 JVM이나 Chez Scheme을 따로 설치할 필요가 없음 Cloju…",
-     "source": "",
-     "ts": 1795825802
-    },
-    {
-     "id": "ef8c14dec08d0051",
-     "title": "모두가 모든 것을 만들고 있다",
-     "link": "https://news.hada.io/topic?id=37978&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "개발 도구 업체들이 기존 제품을 버리는 피벗 대신, 다른 제품군으로의 확장 을 병행하고 있음 인증을 제공하던 WorkOS는 사내 앱 플랫폼을, 빌드에 집중하던 Depot은 Git 호스팅을 출시함. 이슈 추적 도구 Linear는 AI 코딩과 코드 리뷰로, 터미널 Warp는 에이전트 호스팅으로 확장함 AI로 기능을 만들기 쉬워졌지만, 제품마다 지원, 온콜, 보안, SLA, 규제 준수 부담과 시…",
-     "source": "",
-     "ts": 1795824602
-    },
-    {
-     "id": "a28d0f6ae7ec1f86",
-     "title": "머신러닝의 불확실성 입문",
-     "link": "https://news.hada.io/topic?id=37976&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "모델은 데이터가 드문 상황에서 어떤 결과가 가능하고 얼마나 그럴듯한지 를 자체 가정에 기대어 판단함. 그 가정이 틀리면 평소에 잘 맞는 모델도 중요한 상황에서 확신을 갖고 틀릴 수 있음 인식적 불확실성 은 아직 배우지 못한 것에서, 우연적 불확실성 은 입력으로 관측하지 못하는 정보에서 발생함. 어떤 정보를 입력에 담는지에 따라 둘의 경계도 달라짐 평균제곱오차로 학습한 단일 가우시안 모델은…",
-     "source": "",
-     "ts": 1795823185
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   },
   {
    "id": "f9eb976542",
@@ -568,6 +536,14 @@
    "url": "https://www.aitimes.com/rss/allArticle.xml",
    "site": "https://www.aitimes.com",
    "items": [
+    {
+     "id": "8b59aa0ae598b12b",
+     "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+     "summary": "정부의 3대 메가프로젝트 중 하나인 AI데이터센터(AIDC) 분야에서 첫 기가와트(GW)급 데이터센터가 강원도 동해에서 첫 삽을 떴다.과학기술정보통신부는 28일 강원도 동해시 북평제2일반산업단지에서 '동해 GS AI 데이터센터 착공식'이 열렸다고 밝혔다. 이날 착공식은 이재명 대통령을 비롯해 배경훈 부총리 겸 과기정통부 장관, 하정우 국가AI전략위원회 상근부위원장 등 정부 관계자와 허태수…",
+     "source": "",
+     "ts": 1795907100
+    },
     {
      "id": "27b324cbcc3cd6fc",
      "title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\"",
@@ -719,18 +695,10 @@
      "summary": "\"해당 시험지의 AI 풀이를 금지합니다.\"시험지 곳곳에 숨겨 둔 경고문은 AI 안경의 공격 앞에 무력화됐다. 시험 부정행위를 막으려고 동원한 방어 기법 상당수가 공격조의 우회 전략에 잇따라 뚫렸다.기자는 커뮤니티 '다스 누미너스'가 26일 서울 영등포구 워크모어 여의도당산에서 개최한 'AI 바이 디폴트' 해커톤을 참관했다. AI 보안 기업 에임인텔리전스와 AI 안경 앱 개발사 사이트스페이스…",
      "source": "",
      "ts": 1795795338
-    },
-    {
-     "id": "dfbc62359f6bb953",
-     "title": "뉴럴링크, 미 최초 BCI 핵심 임상시험 승인…상용화 검증 돌입",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=217875",
-     "summary": "일론 머스크 CEO의 뇌-컴퓨터 인터페이스(BCI) 기업 뉴럴링크가 미국 식품의약국(FDA)으로부터 뇌 임플란트의 핵심 임상시험 개시를 승인받았다. 초기 기술 검증을 넘어 정식 판매 허가에 필요한 안전성과 유효성을 입증하는 단계에 진입했다.뉴럴링크는 25일(현지시간) 공식 홈페이지를 통해 FDA가 '링크(LINK)' 핵심 임상시험(pivotal trial) 개시를 승인했다고 밝혔다. 미국에…",
-     "source": "",
-     "ts": 1795793227
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   },
   {
    "id": "19ef1c7741",
@@ -820,7 +788,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   },
   {
    "id": "263d8d0ce8",
@@ -910,7 +878,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   },
   {
    "id": "7ebf5b6c9a",
@@ -1000,7 +968,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   },
   {
    "id": "2c60dce9bd",
@@ -1008,6 +976,22 @@
    "url": "https://www.datacenterdynamics.com/en/rss/",
    "site": "https://www.datacenterdynamics.com",
    "items": [
+    {
+     "id": "0dedcdad5369403f",
+     "title": "Construction begins on AI data center for Leipzig University, Germany",
+     "link": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+     "summary": "Facility being constructed at Alte Messe",
+     "source": "",
+     "ts": 1795888842
+    },
+    {
+     "id": "affdf8dc788548e4",
+     "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
+     "link": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
+     "summary": "As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience",
+     "source": "",
+     "ts": 1795881600
+    },
     {
      "id": "7f913ff8631046ff",
      "title": "Federal state of Vienna, Austria, publishes new data center strategy",
@@ -1151,26 +1135,10 @@
      "summary": "Telco’s footprint currently totals 9.1MW across six facilities",
      "source": "",
      "ts": 1795787053
-    },
-    {
-     "id": "41ab0f73a0818d02",
-     "title": "Galaxy Digital files for next phase of development at Helios data center campus in Texas",
-     "link": "https://www.datacenterdynamics.com/en/news/galaxy-digital-files-for-next-phase-of-development-at-helios-data-center-campus-in-texas/",
-     "summary": "Company looks to build another building at CoreWeave-leased campus",
-     "source": "",
-     "ts": 1795786840
-    },
-    {
-     "id": "9dcb50dc4865da49",
-     "title": "NeuralSat raises $3.2m pre-seed on 72-satellite 50Gbps data relay & processing constellation",
-     "link": "https://www.datacenterdynamics.com/en/news/neuralsat-raises-32m-pre-seed-on-72-satellite-50gbps-data-relay-processing-constellation/",
-     "summary": "Startup offers European compute-ready orbital access and data network to unlock LEO power in the EU",
-     "source": "",
-     "ts": 1795786257
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   },
   {
    "id": "95180fe28d",
@@ -1340,7 +1308,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   },
   {
    "id": "c15f1e5a65",
@@ -1510,7 +1478,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1795871391
+   "last_ok": 1795902374
   }
  ]
 }
