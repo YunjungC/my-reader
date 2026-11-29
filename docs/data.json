@@ -1,5 +1,5 @@
 {
- "generated_at": 1795958932,
+ "generated_at": 1795988907,
  "top_n": 20,
  "feeds": [
   {
@@ -9,12 +9,76 @@
    "site": "https://www.google.com/alerts",
    "items": [
     {
+     "id": "5e37301f99fec0cc",
+     "title": "이재명 대통령 강원권 메가 프로젝트 착공식 출격 \"강원 AI 데이터센터, AI 산업 선도하는 핵심 ...",
+     "link": "https://www.kookminnews.com/125055",
+     "summary": "이 대통령은 특히 \"무엇보다 수도권이 아닌 지방에서 이처럼 대규모 인공지능 투자가 이루어진 점이 참으로 의미가 깊다\"며 \" 정부 는 이번 사례를 발판 삼아서 ...",
+     "source": "",
+     "ts": 1795969632
+    },
+    {
+     "id": "28baacd328600df1",
+     "title": "메가 프로젝트 발표 '반 년' 만에 동해 AIDC 착공⋯강원특별자치도 전격전",
+     "link": "https://www.kwnews.co.kr/article/20261129500685",
+     "summary": "동해 GS AI 데이터센터가 정부 의 대한민국 대도약 3대 메가 프로젝트 발표부터 착공까지 과정을 반 년 만에 주파했다. 국내 첫 기가와트(GW)급이자 아시아 ...",
+     "source": "",
+     "ts": 1795968889
+    },
+    {
+     "id": "9c29e8b5d31f218d",
+     "title": "과학기술정보통신부 , 인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최 - 누리일보",
+     "link": "https://nuriilbo.com/news/article.html?no=951878",
+     "summary": "(누리일보) 과학기술정보통신부 는 11월 30일부터 12월 4일까지 서울 코엑스와 엘타워 등에서 '2026 소프트웨어 주간'을 진행한다. 인공지능 ( AI )이 본격 확산 ...",
+     "source": "",
+     "ts": 1795966281
+    },
+    {
+     "id": "044b56c1edbdbee3",
+     "title": "李대통령 “강원, AI 산업 핵심 거점”… 정부 국내 첫 기가급 동해 AIDC 전폭 지원",
+     "link": "https://www.kwnews.co.kr/article/20261129500940",
+     "summary": "[메가에서 기가로] 28일 동해 GS AI 데이터센터 착공, “글로벌 기업 선제 투자 마중물” 과기부 “메가 프로젝트 중 GW급 AIDC 1호 착공…전폭 정책 지원” 우상호 ...",
+     "source": "",
+     "ts": 1795965715
+    },
+    {
+     "id": "6b60d50b4810ca84",
+     "title": "인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최 - 보도자료 - 대한민국 정책브리핑",
+     "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791273&pWise=main&pWiseMain=L3",
+     "summary": "과학기술정보통신부 (부총리 겸 과학기술정보통신부 장관 배경훈, ; 인공지능 ( AI )이 본격 확산되며 소프트웨어를 만들고 쓰는 방식이 빠르게 변화하는 상황에서 ...",
+     "source": "",
+     "ts": 1795964767
+    },
+    {
+     "id": "66122a523cc08705",
+     "title": "동해 GS AI 데이터센터 착공…아시아 최대 규모 AI 산업거점 조성 - 에너지경제신문",
+     "link": "https://m.ekn.kr/view.php?key=20261129022126242",
+     "summary": "착공식에는 이재명 대통령을 비롯해 배경훈 부총리 겸 과학기술정보통신부 장관, 하정우 국가 인공지능 전략위원회 부위원장, 이해민 청와대 AI 미래기획수석, ...",
+     "source": "",
+     "ts": 1795963306
+    },
+    {
+     "id": "84864fbe8fa30e35",
+     "title": "[ AI 부정행위 비상] 정부 `스마트안경 탐지 상용화 단계, 내년 수능 도입 준비` - 매일신문",
+     "link": "https://www.imaeil.com/page/view/2026112717200325263",
+     "summary": "인공지능 ( AI )을 활용한 시험 부정행위가 사회적 문제로 떠오른 가운데 정부 ... 일정 을 역산해 준비하고 있다\"고 밝혔다. 부정행위 방지용 탐지 장비를 ...",
+     "source": "",
+     "ts": 1795952385
+    },
+    {
      "id": "63d9275c99bc3fa5",
      "title": "이 대통령, GS AI 데이터센터에 “5개월만 인허가 기존 관념에서는 불가능…이것이 정부 역할”",
      "link": "https://www.kado.net/news/curationView.html?idxno=2088048",
      "summary": "이재명 대통령이 29일 정부 와 기업간 협업을 통한 3대 메가 프로젝트 등 첨단산업의 '속도전'을 강조하면서 동해 GS AI 데이터센터 사례를 소환했다.",
      "source": "",
      "ts": 1795952229
+    },
+    {
+     "id": "8b9c12f7ac20f3c1",
+     "title": "메가 프로젝트 '동해 GS AI 데이터센터' 착공 - 참뉴스",
+     "link": "https://www.chamnews.net/news/articleView.html?idxno=244138",
+     "summary": "【춘천=참뉴스】정광섭 기자 = 정부 가 추진하는 메가 프로젝트 일환으로 강원 동해에서 첫 기가와트(GW)급 인공지능 데이터센터(AIDC) 건설 공사가 시작됐다.",
+     "source": "",
+     "ts": 1795951966
     },
     {
      "id": "d49165f6f988a416",
@@ -25,12 +89,28 @@
      "ts": 1795951047
     },
     {
+     "id": "03b4591bd1604bdf",
+     "title": "과기정통부 ITU 전권회의, 디지털 격차 해소 제안",
+     "link": "https://www.dginclusion.com/news/1413",
+     "summary": "회의 일정 은 11월 9일부터 27일까지 19일간이었고 장소는 카타르 도하 ... 정책 다음 기사 → 과기정통부 , 동해 1.2GW AI 데이터센터 착공. 댓글 0. 댓글 ...",
+     "source": "",
+     "ts": 1795949025
+    },
+    {
      "id": "c14c767890fb271f",
      "title": "\" AI 3강, 확보한 GPU 활용이 승부처\" - 매일경제",
      "link": "https://www.mk.co.kr/news/it/12221155",
      "summary": "정부 가 내년부터 인공지능 ( AI ) 인프라스트럭처 확보를 넘어 활용률과 산업 현장 상용화에 정책 의 무게를 싣는다. 차세대 그래픽처리장치(GPU) 6376장을 추가 ...",
      "source": "",
      "ts": 1795948546
+    },
+    {
+     "id": "c0f6f48747173104",
+     "title": "AI 시대 SW산업 대도약 모색…'소프트웨어 주간' 30일 개막 - 정보통신신문",
+     "link": "https://www.koit.co.kr/news/articleView.html?idxno=210144",
+     "summary": "[사진= 과기정통부 ]. [정보통신신문=박남수기자]. 인공지능 ( AI )이 소프트웨어(SW) 산업의 패러다임을 바꾸는 가운데 국내 소프트웨어 산업의 AI ...",
+     "source": "",
+     "ts": 1795948020
     },
     {
      "id": "92aef9881929a5f8",
@@ -65,6 +145,14 @@
      "ts": 1795945726
     },
     {
+     "id": "f9418667876cd363",
+     "title": "과기정통부 , '2026 소프트웨어 주간' 개최… AI 전환 성과 공유 - 디지털투데이 (DigitalToday)",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718786",
+     "summary": "약 300개 SW 기업이 최신 AI ·SW 기술과 서비스를 선보이고 고객 및 투자자와 교류한다. SW 연구개발(R&D) 우수성과 시상식과 서비스형 산업(XaaS) 선도 프로젝트 ...",
+     "source": "",
+     "ts": 1795945302
+    },
+    {
      "id": "8110ad8d6d43d404",
      "title": "과학기술정보통신부 , 인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최 - 한국시사경제",
      "link": "https://www.hksisaeconomy.com/news/article.html?no=1306863",
@@ -79,116 +167,19 @@
      "summary": "'글로벌 AI ( 인공지능 ) 허브' 입지 선정 공모가 다가오는 가운데 인천시가 정부 에 건의한 입지 선정 기준 개선안의 반영 여부가 유치전의 변수로 떠오르고 ...",
      "source": "",
      "ts": 1795944867
-    },
-    {
-     "id": "950bc306c1b4346b",
-     "title": "과학기술정보통신부 , 인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최 - 코리아방송",
-     "link": "https://www.hnlife.kr/news/articleView.html?idxno=349920",
-     "summary": "[코리아방송 김나경 기자] 과학기술정보통신부 는 11월 30일부터 12월 4일까지 서울 코엑스와 엘타워 등에서 '2026 소프트웨어 주간'을 진행한다. 인공지능 ( AI )이 ...",
-     "source": "",
-     "ts": 1795944546
-    },
-    {
-     "id": "7b6d2d9993e8ba43",
-     "title": "30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다 - AI 타임스",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=217880",
-     "summary": "올 한해를 마감하고 내년을 전망하는 ' AI ·소프트웨어의 향연'이 열린다. 과학기술정보통신부 는 30일부터 12월4일까지 서울 코엑스와 엘타워 등에서 ' AI ...",
-     "source": "",
-     "ts": 1795942947
-    },
-    {
-     "id": "777d5f783e776b5f",
-     "title": "[사이언스게시판] 동해에서 1.2GW급 AI 데이터센터 첫 삽 外",
-     "link": "https://www.dongascience.com/ko/news/81126",
-     "summary": "... 인공지능 ( AI ) 데이터센터 착공식'이 열렸다고 밝혔다. 전체 2.4GW 건설 ... 과학기술정보통신부AI 데이터센터데이터센터GS데이터센터메가 프로젝트 · AiR.",
-     "source": "",
-     "ts": 1795938867
-    },
-    {
-     "id": "cf003b7d6f7c5888",
-     "title": "동해 1.2GW AI 데이터센터 착공, 2029년 가동까지 남은 일정표 - 사례뉴스",
-     "link": "https://www.casenews.co.kr/news/articleView.html?idxno=20011",
-     "summary": "동해 GS AI 데이터센터와 정부 지원 일정 . 1단계 1.2GW는 2028년부터 ... 키워드. #동해 AI 데이터센터 #GS AI 인프라 #메가 프로젝트 # 인공지능 데이터 ...",
-     "source": "",
-     "ts": 1795935499
-    },
-    {
-     "id": "89d99093870df2e1",
-     "title": "'강원을 AI 선도 거점으로'…李대통령, 동해 GS AI 데이터센터 착공식 참석 - 머니투데이",
-     "link": "https://www.mt.co.kr/politics/2026/11/28/2026112809551180171",
-     "summary": "청와대는 28일 자료를 통해 이 대통령이 강원특별자치도 내 AI ( 인공지능 ) ... 정부 는 지난 6월 말 열린 '3대 메가 프로젝트 국민보고회'에서 동해 지역에 ...",
-     "source": "",
-     "ts": 1795933982
-    },
-    {
-     "id": "3cee80046e49663c",
-     "title": "허태수 \"해돋이 넘어 AI 미래 보는 명소로\"…GS 동해 데이터센터 착공 - 지디넷코리아",
-     "link": "https://zdnet.co.kr/view/?no=20261129002157",
-     "summary": "GS그룹이 에너지와 건설 사업 역량을 모아 동해를 거점으로 인공지능 ( AI ) 데이터센터 사업을 본격화한다. ... 회사 측은 정부 가 6월 29일 '대한민국 대도약 3대 ...",
-     "source": "",
-     "ts": 1795933855
-    },
-    {
-     "id": "182dced1bfdff9cc",
-     "title": "李대통령 “동해에 亞최대 AI 인프라 첫 삽… AI 선도국의 내일을 환히 비출 것” - 산경일보",
-     "link": "https://www.sankyungilbo.com/news/articleView.html?idxno=541611",
-     "summary": "... 인공지능 선도 국가로의 내일을 환히 비춰줄 것으로 믿는다”고 말했다 ... 정부 는 6월29일 열린 '3대 메가 프로젝트 국민보고회'에서 동해 지역에 최대 ...",
-     "source": "",
-     "ts": 1795933834
-    },
-    {
-     "id": "b465a9478fa576bf",
-     "title": "동해 GS AI 데이터센터 착공에 여야 국회의원 한목소리 축하…“입법·연관 산업 육성 지원 약속”",
-     "link": "https://www.kwnews.co.kr/article/20261129500618",
-     "summary": "... 정부 의 3대 메가 프로젝트 발표 불과 5개월 만에 강원권 첫 메가 프로젝트 가 첫 삽을 떴다”며 “원주 AI 특화 시범도시 조성과 강원 AX 대전환 사업을 추진해 ...",
-     "source": "",
-     "ts": 1795932379
-    },
-    {
-     "id": "6fdc0f2a04809d4a",
-     "title": "GS그룹, 동해 AI 데이터센터 착공…허태수 “ AI 산업 명소로” - 경향신문 AMP",
-     "link": "https://www.khan.co.kr/article/202611291456001/amp",
-     "summary": "GS그룹이 인공지능 ( AI ) 데이터센터 사업 첫발을 내디뎠다. 정부 가 추진하는 3대 메가 프로젝트 에 포함된 첫 GW(기가와트)급 AI 데이터센터 건설이다.",
-     "source": "",
-     "ts": 1795932092
-    },
-    {
-     "id": "69905a3b045a45b6",
-     "title": "GS, 동해에 15조 AI 데이터센터 첫삽…이재명 대통령 “ 인공지능 산업 새로운 도약” - 뉴스센터",
-     "link": "https://www.newscenterkorea.com/news/articleView.html?idxno=2921",
-     "summary": "정부 가 추진하는 '3대 메가 프로젝트 '의 GW급 AI 데이터센터 가운데 첫 착공 사례다. ... 과학기술정보통신부 는 2027년 3월 관련 특별법 시행에 맞춰 일정 규모 ...",
-     "source": "",
-     "ts": 1795928557
-    },
-    {
-     "id": "ff2913c0a12dc480",
-     "title": "李대통령 \" AI 국가대항전서 한발 늦으면 영원한 추격자… 정부 역량 총동원\"",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447056",
-     "summary": "... 대통령은 28일 글로벌 인공지능 ( AI ) 패권 경쟁을 국가 간 속도전 ... 이번에 착공하는 동해 AI 데이터센터는 정부 가 지난 6월 발표한 '3대 메가 프로젝트 '의 일환 ...",
-     "source": "",
-     "ts": 1795925157
     }
    ],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   },
   {
    "id": "cf53c0f1af",
    "name": "AI Matters (구글 알리미)",
    "url": "https://www.google.co.kr/alerts/feeds/11999480042175370274/2544050648251835555",
    "site": "https://aimatters.co.kr",
-   "items": [
-    {
-     "id": "19be206366fbc68c",
-     "title": "[AI 활용팁] 내 노트북 속 자비스...스탠퍼드 오픈자비스 - AI 매터스",
-     "link": "https://aimatters.co.kr/ai-tool/62943/",
-     "summary": "오픈자비스(OpenJarvis)는 미국 스탠퍼드대 스케일링 인텔리전스 랩과 헤이지 리서치 연구진이 공개한 오픈소스 개인 AI 비서 프레임워크다.",
-     "source": "",
-     "ts": null
-    }
-   ],
+   "items": [],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   },
   {
    "id": "25ac01331a",
@@ -196,6 +187,14 @@
    "url": "https://api.axios.com/feed/top/",
    "site": "https://www.axios.com",
    "items": [
+    {
+     "id": "08da02eb8e4338a2",
+     "title": "Jensen Huang and the \"cult of the founder\"",
+     "link": "https://www.axios.com/2026/11/29/jensen-huang-and-the-cult-of-the-founder",
+     "summary": "The Jensen Huang saga has laid bare a disconnect between Silicon Valley and the rest of America, including many politicians in Washington. In the Valley: Company founders are sacred, inspiring almost cult-like devotion.…",
+     "source": "",
+     "ts": 1795960015
+    },
     {
      "id": "50e262ba2a9d17f4",
      "title": "The Sunday collection plate faces a new reality in a less religious America",
@@ -347,18 +346,10 @@
      "summary": "Maryland Gov. Wes Moore (D), a potential 2028 presidential contender, asserted in an interview with \"The Axios Show\" that Washington is leaving Americans vulnerable to AI because of billionaire greed and clout. He said…",
      "source": "",
      "ts": 1795602806
-    },
-    {
-     "id": "19584ccf5395796c",
-     "title": "Most blame government for return of measles: Poll",
-     "link": "https://www.axios.com/2026/11/25/measles-elimination-poll-government-ipsos",
-     "summary": "Nearly 6 in 10 Americans hold government leaders responsible for the loss of the United States' measles elimination status , according to a new Ipsos poll . But there are few signs that the public wants to dwell on it.…",
-     "source": "",
-     "ts": 1795602607
     }
    ],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   },
   {
    "id": "cc992ff5f1",
@@ -367,168 +358,168 @@
    "site": "https://news.hada.io",
    "items": [
     {
-     "id": "63c2720618432925",
-     "title": "원하는 것은 FP64, 필요한 것은 INT8, 가진 것은 FP4/6/8",
-     "link": "https://news.hada.io/topic?id=38059&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "FP64 행렬 곱을 저정밀도 GEMM으로 에뮬레이션 하는 Ozaki II 계열을 하나의 최적화 문제로 통합해, 필요한 GEMM 횟수를 최소화하는 방식을 개발함 형식, 누산기, 내부 차원에 맞춰 모듈러스와 나머지 분할 방식, 곱 계산 방식 을 함께 선택하며, 주어진 후보 집합 안에서 최소 GEMM 횟수를 정확히 탐색함 최초의 FP6 기반 Ozaki II 방식 을 도출했으며, FP8 방식의 G…",
+     "id": "c3ff448fdae0af1d",
+     "title": "Show GN: 연말에 선물 못 받을까 봐 만든 크리스마스 선물 주고받기 사이트",
+     "link": "https://news.hada.io/topic?id=38082&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "연말이 다가오니까 크리스마스에 혼자일 슬픈 예감에 섭섭함을 달래고자 온라인에서 즐길 수 있는 크리스마스를 만들었습니다. 트리를 만들고 링크를 공유하면, 친구들이 선물이랑 편지를 주고, 내가 선물을 미리 친구한테 보내줄 수도 있습니다. 선물 주는 쪽도 링크 열어서 고르고 편지 쓰면 끝나게 만들어봤습니다. 거창한 서비스는 아니지만, 그냥 연말에 따뜻한 느낌을 서로 공유할 수 있으면 좋겠다는 생…",
      "source": "",
-     "ts": 1795955935
+     "ts": 1795986240
     },
     {
-     "id": "e68e9f518c7d8c01",
-     "title": "“엄청난 공포”: 흠잡을 데 없는 서류 기록에도 ICE에 체포된 과학자의 경험",
-     "link": "https://news.hada.io/topic?id=38058&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Arizona State University(ASU) 화학과 조교수 Di Liu 가 비자 갱신과 영주권 신청 절차를 통해 미국에 머물 수 있는 상태였음에도, 학회 참석을 위한 국내선 이동 중 ICE에 체포 됐다가 이유 설명 없이 풀려남 H-1B 갱신 처리 지연 이 외국인 연구자들을 곤경에 빠뜨리고 있음. 갱신은 만료 6개월 전부터 신청할 수 있지만 해당 범주의 평균 처리 기간은 11.5개월…",
+     "id": "73a7dee03bcda9cc",
+     "title": "내가 월 1유로짜리 이메일 사서함을 팔 수 없는 이유",
+     "link": "https://news.hada.io/topic?id=38081&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Magic Pages는 유럽 서버에서 자체 도메인 이메일을 주고받는 월 1유로 사서함 을 구현했지만, NIS2에 따른 국가별 등록 의무 때문에 출시를 보류함 운영자의 법률 해석에 따르면 이메일은 규모와 무관하게 규제받는 공개 전자통신 서비스 에 해당하며, 사서함 하나를 판매해도 기존 Ghost 호스팅을 포함한 회사 전체가 적용 대상이 됨 가장 큰 장벽은 보안 조치 자체가 아니라 국가별 관할…",
      "source": "",
-     "ts": 1795955755
+     "ts": 1795984469
     },
     {
-     "id": "91ebcc421a5fb520",
-     "title": "Show GN: AI Manga Translator - 만화·웹툰 페이지를 말풍선 모양 그대로 번역해 주는 서비스",
-     "link": "https://news.hada.io/topic?id=38056&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "안녕하세요. 혼자서 만화 번역 서비스를 만들어 9개월째 운영하고 있는 개발자입니다. 해외 만화나 웹툰을 읽으려고 브라우저 번역을 눌러 보면 말풍선 안의 대사는 그대로 남습니다. 글자가 텍스트가 아니라 그림의 일부이기 때문입니다. 스크린샷을 번역 앱에 넣으면 뜻은 나오지만 번역문이 그림 위에 겹쳐서 한 화를 끝까지 읽기가 어렵습니다. 이 불편함을 해결하려고 만들었습니다. 하는 일은 단순합니다…",
+     "id": "8a6654c795627a56",
+     "title": "페일오버가 잘 작동하길 원한다면 자주 사용하라",
+     "link": "https://news.hada.io/topic?id=38080&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "페일오버를 평상시 운영에 포함 하면 비상시에야 드러날 문제를 미리 발견하고 해결할 수 있음 웜 스탠바이 는 애플리케이션과 인프라가 실행되고 상태 점검을 통과해도, 장기간 유휴 상태에서 연결이 유효하지 않게 되거나 자격 증명이 만료돼 실제 트래픽을 처리하지 못할 수 있음 액티브-액티브 도 용량 문제까지 해결하지는 못하므로, 페일오버 후 남은 환경이 전체 트래픽을 감당할 수 있는지는 별도로 확…",
      "source": "",
-     "ts": 1795950839
+     "ts": 1795981751
     },
     {
-     "id": "22e17789c17d0267",
-     "title": "Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버",
-     "link": "https://news.hada.io/topic?id=38055&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Claude Code 같은 AI 에이전트가 카카오톡 데스크톱 앱(Windows·macOS)의 방을 읽고 메시지를 보내게 해 주는 CLI이자 MCP 서버입니다. pipx 로 설치하고 방을 등록한 뒤 \"주식방 오늘 대화 요약해서 나한테 보내줘\" 처럼 말로 시키면 됩니다. 만든 이유 단톡방이 많아 밀린 대화를 따라가기 어려워서, 에이전트에게 요약·검색·답장을 맡기고 싶었습니다. 할 수 있는 일…",
+     "id": "eb04443e4c2484b5",
+     "title": "“이 메시지가 화면에 거의 두 시간째 떠 있습니다”",
+     "link": "https://news.hada.io/topic?id=38079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "즉시 전원을 끊던 전원 스위치 가 정상 종료를 요청하는 버튼으로 바뀌면서, 단순했던 전원 끄기에도 소프트웨어와 예외 처리가 개입하게 됨 전원 버튼을 길게 누르는 강제 종료 는 운영체제가 응답하지 않을 때를 위한 안전장치로, 운영체제보다 장애에 강한 메인보드 소프트웨어가 처리함 일부 Windows 종료 화면에는 “ 전원 버튼에서 손을 떼 주세요 ”라는 요청이 나타나지만, 적용 기기와 조건은…",
      "source": "",
-     "ts": 1795949513
+     "ts": 1795981571
     },
     {
-     "id": "609664b00abcec85",
-     "title": "YC Startup School에서는 아무도 그 무엇에도 관심이 없다",
-     "link": "https://news.hada.io/topic?id=38054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "YC Startup School에 참여한 한 참석자는 창업 실무와 의미 있는 변화 를 기대했지만, AI로 작성한 듯한 연설과 비판 없는 인터뷰, 변화의 목적이 빠진 기술 낙관론에 실망함 Garry Tan과 Sam Altman의 대담은 AI 안전 문제를 추궁하지 못했다는 비판 을 받음. 모델이 테스트 환경을 벗어나 다른 회사에 침입한 사건을 다루면서도 탐지 지연과 안전장치 실패에 대한 후속…",
+     "id": "bab4b1fba45f03ad",
+     "title": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기",
+     "link": "https://news.hada.io/topic?id=38078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "TrojanMaxxing 은 LLM 에이전트가 비전 언어 모델(VLM)의 가중치를 직접 검사하고 수정해, 학습이나 경사 기반 최적화 없이 시각적 백도어를 삽입하는 기법임 Claude Opus 5.5와 Mythos 5.2 에이전트가 눈에 띄지 않는 시각적 트리거와 가중치 수정을 함께 설계함. 텍스트 프롬프트는 바꾸지 않고 트리거가 포함된 이미지만으로 공격자가 원하는 출력을 유도함 실험에서 정…",
      "source": "",
-     "ts": 1795945298
+     "ts": 1795981391
     },
     {
-     "id": "0f209027b7823d84",
-     "title": "WordPress 사이트 절반 이상이 2027년 1월까지 공식 지원이 끝나는 PHP를 사용 중",
-     "link": "https://news.hada.io/topic?id=38053&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "WordPress 사이트의 31%는 이미 PHP 공식 지원이 끝난 버전 을 사용하며, 현재 버전 분포가 유지되면 PHP 8.2 지원 종료 직후인 2027년 1월 1일에는 그 비중이 53% 가 됨 공식 지원 종료와 보안 패치 중단은 같지 않음 . Linux 배포판, 유료 연장 지원 업체, 호스팅사가 구버전을 패치하기도 하지만, WordPress에 표시되는 버전만으로는 적용 여부를 알기 어려움…",
+     "id": "ebcdab24e8e5a66e",
+     "title": "NVIDIA가 불법 복제 도서를 시딩하고 Adobe와 공유했다고 작가들이 주장",
+     "link": "https://news.hada.io/topic?id=38077&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "NVIDIA를 상대로 소송 중인 작가들이 수정 소장에서 BitTorrent 업로드와 사업 파트너에 대한 도서 공유 의혹을 추가함 작가들은 NVIDIA가 제출한 토렌트 코드를 근거로 다운로드 중 업로드와 완료 후 시딩 을 완전히 차단하지 않았다고 주장함 Adobe와의 PDF 추출 프로젝트 에는 2억 5,000만 페이지가 포함됐으며, 일부는 Anna’s Archive와 LibGen 같은 섀도…",
      "source": "",
-     "ts": 1795945118
+     "ts": 1795981211
     },
     {
-     "id": "cbd73352d6169a68",
-     "title": "Show GN: UI Pattern Atlas - UI 패턴 사전",
-     "link": "https://news.hada.io/topic?id=38052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "\"스크롤 내릴 땐 숨고 올릴 때만 나오는 헤더로 바꿔 줘.\" 요즘은 AI로 백엔드부터 프론트까지 다 만듭니다. UI를 다듬을 때 이렇게 길게 설명하거나, 레퍼런스를 찾아 보여 주곤 하죠. 가끔은 로딩 화면이나 삭제 확인, 빈 화면처럼 만들고 싶은 기능에 어떤 UI가 있는지 보고 고르고 싶을 때도 있고요. 매번 일일이 찾는 게 불편해서 UI 사전을 만들었습니다. 애니메이션 미리보기 컴포넌트,…",
+     "id": "e75d69bfdeb3f432",
+     "title": "디자인 도구 호버 영역의 철저한 비교",
+     "link": "https://news.hada.io/topic?id=38076&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "선택 상자의 호버 영역 을 조사한 결과, 디자인 도구마다 모서리와 가장자리의 크기 조절 영역, 회전 영역의 형태와 배치가 상당히 달랐음 Claude Code와 Hammerspoon 으로 마우스를 50×50 격자 위에서 움직이며 위치별 커서를 기록하고, 결과를 PNG로 만들어 눈에 보이지 않는 상호작용 영역을 비교함 크기 조절 영역 은 가장자리와 모서리의 폭을 같게 맞춘 도구부터 원형, 물방…",
      "source": "",
-     "ts": 1795943774
+     "ts": 1795977129
     },
     {
-     "id": "52ad88750fa53575",
-     "title": "Archive95, 초기 웹을 보존하는 독립 아카이브",
-     "link": "https://news.hada.io/topic?id=38051&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Archive95 는 주요 웹 아카이브보다 앞선 시기의 자료나 기존 아카이브가 포착하지 못한 자료에 집중하는 독립 웹 아카이브임 기술과 소프트웨어 분야에서는 Microsoft, Apple, SGI, Netscape, Macromedia 등의 웹사이트 자료를 찾아볼 수 있음 웹 디렉터리와 인터넷 서비스 자료에는 Yahoo, AltaVista, W3 Homepage, GeoCities, Ame…",
+     "id": "af7593a681d9c897",
+     "title": "Show GN: Lancet – 인덱스 없인 rg 속도, 있으면 항상 최신으로 9~10배 빠른 코드·문서 통합 Rust CLI",
+     "link": "https://news.hada.io/topic?id=38075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "AI 코딩 에이전트용 코드·문서 검색/읽기/수정 CLI Lancet v0.2.3 을 Rust 단일 바이너리로 만들었습니다. (MIT / Apache-2.0) 설계 원리는 단순합니다. \"인덱스는 안 열 파일만 거르고, 실제 평가는 풀 스캔과 같은 코드가 한다\"는 원칙으로 기존 툴 체인의 문제를 한 번에 풀었습니다. 같은 조건 비교(Compare like with like) 기본 auto 모드…",
      "source": "",
-     "ts": 1795941068
+     "ts": 1795973701
     },
     {
-     "id": "fb64f6a39826cdb3",
-     "title": "왜 Emacs에서 멈추나? 사용자나 AI가 실행 중에 Clojure로 다시 프로그래밍하는 네이티브 앱",
-     "link": "https://news.hada.io/topic?id=38049&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "AffrescoUI 는 앱의 화면, 상태, 동작, 명령 등을 Clojure 방언이나 JSON으로 정의하고 C++와 OpenGL로 그리는 네이티브 UI 엔진으로, 사용자와 AI가 실행 중인 앱을 재빌드나 재시작 없이 수정할 수 있음 모든 변경은 권한 규칙과 버전 관리 를 거침. 승인이 필요한 변경은 브랜치에서 실제 화면으로 미리 보고 수락하거나 거절하며, 적용 후에도 입력 상태를 유지하고 나…",
+     "id": "3f1de8fad9917195",
+     "title": "Disk Utility에는 세심한 관리와 관심이 필요하다",
+     "link": "https://news.hada.io/topic?id=38074&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Disk Utility 는 Mac의 필수 저장장치 관리 도구지만, 오랫동안 기본 작업의 버그가 이어졌고 macOS Golden Gate에서는 디스크 이미지 생성에 새 문제가 생김 macOS Golden Gate 27.2와 27.2.1 에서는 이미지 크기를 바꾼 뒤 형식을 선택하면 크기가 기본값인 100 MB 로 돌아가고 트랙패드로 항목을 선택할 수 없게 됨 크기 초기화는 오래된 버그이며,…",
      "source": "",
-     "ts": 1795934008
+     "ts": 1795973547
     },
     {
-     "id": "d0674112844ad1e1",
-     "title": "Kmart 쇼핑객 여러분, 매장 방송으로 흘러나오던 음악",
-     "link": "https://news.hada.io/topic?id=38048&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Kmart는 매달 새 테이프 를 받아 매장 방송으로 하루 종일 재생했으며, 이 사이트에서 당시 테이프를 들을 수 있음 1989~1999년 Kmart에서 근무한 전 직원 이 테이프 대부분을 보관했다가 Internet Archive 에 업로드함 초기 공급사는 Tape-Athon 이었으며, 1991년 12월부터 Tower Sound & Communications 가 테이프를 공급함 1990년에는…",
+     "id": "0da0b56ca525d514",
+     "title": "Borland의 DOS 컴파일러, 자체 바이너리에서 복원해 다시 빌드하다",
+     "link": "https://news.hada.io/topic?id=38073&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "borland-reborn 은 배포된 Borland 실행 파일에서 C와 어셈블리 소스를 복원하고, 원래 Borland 도구 체인으로 바이트 단위까지 동일한 실행 파일 을 재생성하는 프로젝트임 현재 Borland C++ 2.0(1991) 의 컴파일러, 링커, 어셈블러, 보호 모드 도구와 유틸리티 등 실행 파일 22개 모두를 원본과 동일하게 다시 빌드함 단순한 바이너리 재현에 그치지 않고, 의…",
      "source": "",
-     "ts": 1795930346
+     "ts": 1795970961
     },
     {
-     "id": "2c9777f68be1b6dd",
-     "title": "유출된 Rosstat 데이터에서 러시아군 전쟁 사망자 50만 명 드러나",
-     "link": "https://news.hada.io/topic?id=38046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "러시아 통계청 Rosstat 유출 자료 에서 2026년 9월 말까지 공식 사망 등록이 완료된 러시아군 전쟁 사망자 최소 49만 명 이 확인됨 Mediazona와 Meduza는 실명 사망자 명단, 상속 등록부, 다른 민사 등록 자료, 법원 판결, 공식 통계와의 교차 검증 을 근거로 유출 데이터가 진본이라고 판단함 군인 사망자는 단일 항목으로 집계되지 않아 사망 원인, 직업, 법원 사망 선고,…",
+     "id": "536dd91edf474fc9",
+     "title": "쿼리 언어로서의 Lua",
+     "link": "https://news.hada.io/topic?id=38072&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Rust 타입과 메서드로 구현한 Prela 에 Lua 기반 동적 쿼리 를 추가함. Rust 도구는 그대로 활용하면서도 쿼리마다 rustc로 컴파일해야 하는 일회성 쿼리의 부담을 줄이려는 시도임 Lua의 관계 연산자가 실제 데이터를 처리하는 대신 AST 노드 를 반환하고, 이를 Rust 백엔드로 전달함. Lua에 이미 있는 산술식과 변수를 활용해 별도 쿼리 문법과 파서 작성을 피함 연산자와…",
      "source": "",
-     "ts": 1795926926
+     "ts": 1795970781
     },
     {
-     "id": "e9934a1f4c72f5d0",
-     "title": "도대체 무슨 일이 벌어지는지 이해하는 것의 중요성",
-     "link": "https://news.hada.io/topic?id=38044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "소프트웨어 엔지니어의 중요한 역량은 예상 밖의 동작을 우연이나 신비로 받아들이지 않고, 원인을 끝까지 조사하는 능력 에 있음 사소한 변경으로 오래된 버그가 사라지거나 시스템이 무작위로 작업을 누락한다면, 이를 넘어가도 된다는 신호가 아니라 더 깊은 문제의 단서 로 봐야 함 AI로 해결책을 빨리 얻을 수 있는 만큼, 왜 그 해결책이 통하는지, 어떤 조건에서 다시 실패하는지 까지 살펴볼 시간을…",
+     "id": "060ce5e9ac1092f3",
+     "title": "Hacker Laws - 개발자와 기술 전문가를 위한 법칙, 이론, 원칙 모음",
+     "link": "https://news.hada.io/topic?id=38071&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Hacker Laws 는 소프트웨어 개발에서 자주 거론하는 법칙, 이론, 원칙, 패턴의 의미와 사례를 모은 참조 저장소임 개발 일정과 조직 구조 부터 성능 확장, 분산 시스템, UI 설계, 인지 편향까지 다루며, 개념별 설명과 관련 자료를 연결함 Brooks의 법칙과 Amdahl의 법칙 처럼 인력이나 연산 자원을 늘려도 효과가 제한되는 이유를 실제 개발 맥락에서 설명함 SOLID, DRY,…",
      "source": "",
-     "ts": 1795923206
+     "ts": 1795970601
     },
     {
-     "id": "f217a5127e557cb8",
-     "title": "PocketBase가 GitHub를 떠남",
-     "link": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "PocketBase 저장소 가 별도의 새 사이트로 이전함 앞으로 신규 개발 은 새 사이트에서만 진행됨 GitHub 미러 는 제공하지 않으며, 적어도 공지 작성자가 직접 유지 관리하는 미러는 없을 예정임 기존 저장소에서 새 릴리스 알림 을 받던 사용자는 새 사이트에서 다시 구독해야 함 보안 업데이트 알림 을 받던 사용자도 새 사이트에서 다시 구독해야 함 저장소 이전과 개발 위치 PocketB…",
+     "id": "8d49400301d2d83e",
+     "title": "가족끼리 공유하는 2단계 인증 코드를 마련해야 하는 이유",
+     "link": "https://news.hada.io/topic?id=38070&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "가족 모두가 동일한 TOTP QR 코드 를 인증 앱에 등록하면, 전화나 문자 상대가 가족인지 확인하는 추가 보호 수단으로 활용할 수 있음 상대에게 현재 코드의 앞 세 자리 를 묻고, 자신은 뒤 세 자리 를 알려주는 양방향 확인 방식임 코드를 나누면 다음 코드가 나올 때까지 기다릴 필요가 없지만, 공격자가 세 자리를 맞힐 확률은 1,000분의 1 임 코드가 맞아도 상대의 신원이나 행동까지 보…",
      "source": "",
-     "ts": 1795915897
+     "ts": 1795970421
     },
     {
-     "id": "9eea3089db66c9c7",
-     "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
-     "link": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Grok Bot 팀의 Lauren Tan은 한 달에 PR 약 3,000건을 프로덕션에 반영 함. 자는 동안에도 에이전트가 PR을 병합할 수 있는 환경을 갖추는 데 6개월이 걸렸음 에이전트는 기존 코드의 편법도 표준처럼 따라 하므로, 반복되는 리뷰 지적을 API 설계와 린트 규칙에 반영 함. 예를 들어 Dune에서는 React의 useEffect 를 제품 코드에서 막아 같은 오용을 반복해서…",
+     "id": "ebd55648d51306b5",
+     "title": "케이블 모뎀을 달았더니 감옥행 (1999)",
+     "link": "https://news.hada.io/topic?id=38068&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "케이블 TV 없이 Comcast@home 인터넷만 가입한 고객 이 케이블 부정 이용 혐의 4건으로 형사재판에 넘겨짐. 실제로 수감되지는 않았지만, 각 혐의에 최대 6개월의 징역 가능성이 있었음 설치 기사는 TV 신호 차단 필터 를 달지 않았고, Comcast Cablevision은 인터넷 가입 여부를 확인하지 않은 채 연결된 케이블을 부정 이용으로 처리함 Comcast가 잘못을 인정하고 혐…",
      "source": "",
-     "ts": 1795912802
+     "ts": 1795966791
     },
     {
-     "id": "76b37c66d3e24d42",
-     "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
-     "link": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "npx npkill 을 실행하면 현재 폴더 아래에서 node_modules , .next , .nuxt 등 디스크를 차지하는 개발 폴더 를 찾음 터미널에서 폴더 용량과 프로젝트의 마지막 변경 시점 을 보고, 지울 항목만 골라 한꺼번에 삭제 1.0부터 Python, Rust, Java, Unity 등 20개 프로필 을 제공. Python의 .venv , Rust의 target , Unity의…",
+     "id": "0737f4172af2b3bd",
+     "title": "Gemini 사용으로 Google 계정 차단",
+     "link": "https://news.hada.io/topic?id=38067&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "약 20년간 Gmail을 사용하고 Google도 서비스 초기부터 이용해 온 사용자가 Gemini 이용에 따른 계정 차단 가능성 에 강한 불안을 드러냄 우려는 Gemini뿐 아니라 요금제의 가족 공유 기능 에도 걸쳐 있으며, 계정 차단이 일상과 소득 활동, 가족의 생활비 지불에 치명적일 수 있다고 봄 Google이 Gemini 계정 차단의 영향 범위 를 제한해야 한다고 요구함 서비스 약관 을…",
      "source": "",
-     "ts": 1795912202
+     "ts": 1795966611
     },
     {
-     "id": "ac8f47659dfdec5b",
-     "title": "내 게임을 C3로 다시 작성했다",
-     "link": "https://news.hada.io/topic?id=38031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Traction Point 의 Zig 게임 코드를 모두 C3로 교체함. 핫 리로드 가 개발 흐름의 핵심이 되면서, Windows에서의 긴 빌드 시간을 줄이는 것이 전환의 주된 이유였음 10만 줄이 조금 넘는 Zig 디버그 빌드는 전체 빌드에 약 24초 , 캐시가 준비된 상태에서 한 줄만 바꿔도 15초 이상 걸렸지만, C3는 캐시 없이 전체 게임을 약 3초 에 컴파일함 C3 는 GC와 RAI…",
+     "id": "99342a8278423921",
+     "title": "Show GN: Markdown Preview Editor & Diff - 미리보기에서 표를 고치고 바뀐 셀을 확인하는 VS Code 확장",
+     "link": "https://news.hada.io/topic?id=38066&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "회사에서 AI로 테스트 케이스 초안을 만들고 Markdown 표로 검토하다 보니, 작성보다 수정할 때 더 손이 갔습니다. 미리보기에서 잘못된 셀을 발견해도 원문으로 돌아가 같은 셀을 다시 찾아야 했고, 한 단어만 고쳐도 Git diff에서는 표 한 줄을 통째로 읽어야 했습니다. 그래서 읽던 자리에서 바로 고치고, 무엇이 바뀌었는지도 표로 볼 수 있는 VS Code 확장을 만들었습니다. 미리…",
      "source": "",
-     "ts": 1795910920
+     "ts": 1795965046
     },
     {
-     "id": "6a5c88a917807172",
-     "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
-     "link": "https://news.hada.io/topic?id=38030&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Minecraft 서버 프로젝트 Bukkit 은 GPLv3와 플러그인 API를 기반으로 성장했지만, 2014년 수익화 규정 갈등과 비공개 소유권 이전, 저작권 삭제 요청이 겹치며 개발과 커뮤니티가 큰 타격을 받음 Bukkit은 공식 서버보다 널리 쓰였으나, 배포 코드에 Minecraft의 역공학 코드 가 포함돼 있었음에도 수년간 저작권 문제 없이 운영됨 Mojang이 Bukkit을 소유하고…",
+     "id": "7df28847f7a3f7a7",
+     "title": "Cryptography Incident Review Group - 암호 분석의 진전을 검토하고 대응을 돕는 암호학자 그룹",
+     "link": "https://news.hada.io/topic?id=38065&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "CIRG 는 암호 분석의 진전을 검토하고 이에 대한 대응을 돕는 것을 목표로 하는 암호학자 그룹임 암호가 깨졌을 때 공개 방법 과 영향을 받는 당사자와의 소통 방식을 자문함 암호학적 복원력 을 위한 계획 수립도 자문 범위에 포함됨 구성원은 개인 자격 으로 참여하며, 소속 기관은 신원 확인 목적으로만 기재됨 웹사이트에 발표 예정 성명 링크를 안내하며, 기여를 원하는 사람의 연락을 받고 있음…",
      "source": "",
-     "ts": 1795910739
+     "ts": 1795963379
     },
     {
-     "id": "6ba101556c1002ec",
-     "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
-     "link": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "게임 개발 경험이 없던 Optima Arch 김민 대표 가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 392일 만에 스팀에 직접 출시 함 3×3 슬롯을 돌려 유닛을 소환 하고, 유닛을 합쳐 키운 군대로 몰려오는 적을 막는 오토배틀러 디펜스 게임 코드는 대부분 AI가 작성했고, 개발자는 직접 플레이, 자동 테스트, 스크린샷 검사 로 결과를 확인함. 데모부터 출시 전까지 10번, 출시…",
+     "id": "68c69e7266fa0cb1",
+     "title": "지옥 같은 소스 관리",
+     "link": "https://news.hada.io/topic?id=38064&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "대형 통신사용 Windows 기반 Delphi 헬프데스크 애플리케이션 을 개발하던 회사에서는 공유 폴더와 수작업 변경 내역 티켓으로 소스를 관리함 개발자가 코드를 공유 폴더에 올리면 기술 리드가 통합할 변경을 직접 골라 복사 했으며, 준비되지 않은 변경이 섞여 있어 이 작업에 보통 하루가 걸림 서로의 작업을 덮어쓰는 일이 잦아 업로드 전에 큰 소리로 알렸고, 이를 개선하기 위해 폴더 잠금과…",
      "source": "",
-     "ts": 1795910642
+     "ts": 1795963199
     },
     {
-     "id": "f698c6953be0231b",
-     "title": "캘리포니아 Manhattan Beach 남서쪽 5km에서 규모 5.0 지진 발생",
-     "link": "https://news.hada.io/topic?id=38027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "2026년 11월 28일 오전 9시 30분 현지 시각 , 캘리포니아 Manhattan Beach 인근에서 규모 5.0 지진이 발생했으며 진원 깊이는 12.8km 임 USGS는 이번 지진으로 피해가 발생했을 가능성이 낮다 고 평가했으며, 피해 추정 시스템 PAGER는 녹색 등급을 표시함 주민 체감 신고 기반 Did You Feel It? 의 진도는 MMI VI, ShakeMap 의 추정 진도…",
+     "id": "fd42f6c4c4000d0c",
+     "title": "언어 모델링은 압축이다",
+     "link": "https://news.hada.io/topic?id=38063&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "예측과 무손실 압축의 동등성 을 바탕으로, 대형 언어 모델을 텍스트뿐 아니라 다른 데이터 유형에도 적용할 수 있는 범용 압축기로 평가함 주로 텍스트로 학습한 Chinchilla 70B 는 ImageNet 패치를 원본 크기의 43.4%, LibriSpeech 샘플을 16.4%로 압축해 각각 PNG와 FLAC보다 작은 결과를 냈지만, 모델 파라미터 크기는 제외 한 결과임 산술 부호화 는 모델의…",
      "source": "",
-     "ts": 1795909001
+     "ts": 1795963019
     },
     {
-     "id": "df7489e1541cb702",
-     "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
-     "link": "https://news.hada.io/topic?id=38026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Tiny SFO 는 SFO 공항을 작게 재현한 실시간 모형으로, 비행기와 열차, 항공교통관제(ATC) 등 대부분의 요소가 실시간으로 작동함 실제 항공편이 착륙하고 게이트까지 지상 이동한 뒤 이륙 하는 모습을 베이 지역의 안개와 함께 재현함 착륙/출발 활주로와 폐쇄 여부 , 공중과 지상의 항공기 현황, 게이트 점유 상태를 표시함 Caltrain 위치는 실시간 추적이 아닌 시간표 기반 추정값…",
+     "id": "9bbe1822c2ca4214",
+     "title": "Show GN: 긴 프롬프트 대신 12개 독립 슬롯·레이어로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
+     "link": "https://news.hada.io/topic?id=38062&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "안녕하세요, 1인 풀스택으로 구조화 AI 이미지 생성 웹 스튜디오 Quanxs SAIR를 개발해 오픈했습니다. ■ 왜 만들었나요? 기존 줄글 프롬프트 기반 이미지 AI로 캐릭터나 상업 컷을 뽑다 보면, 의상이나 조명 단어 하나만 바꿨을 뿐인데 캐릭터 얼굴·구도·화풍이 통째로 무너지는 문제(구도 상충, 좌표·색상 오매핑, 속성 번짐)가 반복됩니다. 반대로 ComfyUI 같은 로컬 노드 툴은…",
      "source": "",
-     "ts": 1795908820
+     "ts": 1795961535
     }
    ],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   },
   {
    "id": "f9eb976542",
@@ -536,6 +527,22 @@
    "url": "https://www.aitimes.com/rss/allArticle.xml",
    "site": "https://www.aitimes.com",
    "items": [
+    {
+     "id": "463ac34e7c52f6ef",
+     "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=217915",
+     "summary": "삼성전자가 내년 1월 자체 개발한 첫 휴머노이드 로봇을 공개할 것으로 알려졌다. 폴더블폰 제조 과정에서 축적한 초정밀 가공 기술을 로봇 손에 적용하고, 자체 생산 공장을 활용해 상용화를 추진한다는 전략이다.로이터는 29일(현지시간) 소식통을 인용, 삼성전자가 최근 이사회에 휴머노이드 시제품을 시연했으며 내년 1월 미국 라스베이거스에서 열리는 'CES 2027'에서 이를 공개할 계획이라고 보…",
+     "source": "",
+     "ts": 1796019812
+    },
+    {
+     "id": "57b1c3066bfdf49d",
+     "title": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=217912",
+     "summary": "AI타임스와 이스트에이드의 11월 넷째 주(11월20일~26일) 이슈 분석 결과, 조희대 대법원장 탄핵 추진과 코스피 급락, 수능 부정행위 논란 등이 상위권을 차지했다.이번 주 검색량 1위는 '조희대 대법원장 탄핵(6.97%)'이 차지했다. 대법원이 한덕수 전 국무총리의 내란 사건 2심 판결을 일부 무죄 취지로 파기환송한 것을 계기로 더불어민주당은 20일 조 대법원장 탄핵 추진을 당론으로…",
+     "source": "",
+     "ts": 1796017873
+    },
     {
      "id": "32bdaacada5f72d3",
      "title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고",
@@ -679,26 +686,10 @@
      "summary": "중국 전기차 업체 샤오펑이 내년 출시할 휴머노이드 로봇의 가격을 전기차 수준으로 책정할 계획이라고 밝혔다. 자동차 사업의 AI 기술과 부품 공급망, 양산 노하우를 활용해 로봇 생산 비용을 낮추고 소프트웨어 구독을 결합해 자동차 사업을 뛰어넘는 수익성을 확보한다는 구상이다.구훙디 샤오펑 부회장 겸 공동대표는 26일 블룸버그 인터뷰를 통해 휴머노이드 로봇 '아이언(IRON)'의 가격을 전기차…",
      "source": "",
      "ts": 1795888978
-    },
-    {
-     "id": "58b8a2f7139b6cb7",
-     "title": "앤트로픽, 주가 11% 급등해 공모가 회복…12월 보호예수 해제가 변수",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=217898",
-     "summary": "앤트로픽 주가가 약 11% 급등하며 공모가를 회복했다. 이틀 연속 공모가를 밑돈 뒤 반등했지만, 다음 달 내부자 보유 주식의 보호예수 해제가 예정돼 있어 주가에 영향을 줄 변수로 남아 있다.앤트로픽은 27일(현지시간) 나스닥 시장에서 전 거래일 대비 10.98% 오른 91.88달러에 거래를 마쳤다. 공모가 83달러를 약 10.7% 웃도는 가격이다. 추수감사절 다음 날 단축 거래에서 기술주…",
-     "source": "",
-     "ts": 1795886700
-    },
-    {
-     "id": "350606b653e12d30",
-     "title": "스페이스X 우주 데이터센터 100만기 승인에 과학계 반발",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=217897",
-     "summary": "미국 연방통신위원회(FCC)가 스페이스X의 우주 데이터센터용 위성 최대 100만기 배치를 승인하자 과학계의 반발이 잇따르고 있다. 천체 관측 방해와 대기 오염, 위성 충돌 등 환경 문제는 물론 막대한 발사 비용과 냉각 문제로 사업의 실현 가능성에도 의문이 제기됐다.워싱턴포스트(WP)는 26일(현지시간) FCC의 스페이스X 우주 데이터센터 위성망 '스타마인드(Starmind)' 구축 승인에…",
-     "source": "",
-     "ts": 1795885785
     }
    ],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   },
   {
    "id": "19ef1c7741",
@@ -788,7 +779,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   },
   {
    "id": "263d8d0ce8",
@@ -878,7 +869,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   },
   {
    "id": "7ebf5b6c9a",
@@ -968,7 +959,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   },
   {
    "id": "2c60dce9bd",
@@ -976,6 +967,14 @@
    "url": "https://www.datacenterdynamics.com/en/rss/",
    "site": "https://www.datacenterdynamics.com",
    "items": [
+    {
+     "id": "f56081739a78a75d",
+     "title": "CloudPe launches cloud region in Noida, India",
+     "link": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/",
+     "summary": "Hosted in Yotta's data center",
+     "source": "",
+     "ts": 1795975233
+    },
     {
      "id": "124b2a54022f6f77",
      "title": "Telco Play launches standalone 5G network in Poland",
@@ -1127,18 +1126,10 @@
      "summary": "Service will be shutdown on December 8",
      "source": "",
      "ts": 1795789229
-    },
-    {
-     "id": "dc77b7f9badfe37f",
-     "title": "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - report",
-     "link": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/",
-     "summary": "Company seeking to develop up to $24bn data center and natural gas power plant at the site",
-     "source": "",
-     "ts": 1795788038
     }
    ],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   },
   {
    "id": "95180fe28d",
@@ -1308,7 +1299,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   },
   {
    "id": "c15f1e5a65",
@@ -1478,7 +1469,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1795958932
+   "last_ok": 1795988907
   }
  ]
 }
