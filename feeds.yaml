@@ -17,12 +17,15 @@ feeds:
     url: https://www.google.co.kr/alerts/feeds/11999480042175370274/115563606942436386
     site: https://www.google.com/alerts
 
-  # AI Matters: 사이트의 RSS가 봇 차단 때문에 막혀 있어서,
-  # 구글 뉴스가 수집한 AI Matters 기사로 대신 받습니다.
-  # 구글 알리미에서 "site:aimatters.co.kr" 알림을 RSS로 만들었다면
-  # 그 주소로 바꿔 넣으면 더 빠르고 정확합니다.
-  - name: AI Matters (구글 알리미)
+  # AI Matters: 사이트 RSS가 봇 차단에 막혀 있어서 검색엔진 세 곳에서 모아 합칩니다.
+  # - 같은 기사는 한 번만 보이고, 한 번 받은 기사는 다음 수집 때 사라지지 않습니다.
+  # - extra_urls 중 효과 없는 줄은 지워도 됩니다 (한 곳이 실패해도 나머지로 계속 받음).
+  - name: AI Matters
     url: https://www.google.co.kr/alerts/feeds/11999480042175370274/2544050648251835555
+    extra_urls:
+      - https://news.google.com/rss/search?q=site:aimatters.co.kr+when:7d&hl=ko&gl=KR&ceid=KR:ko
+      - https://www.bing.com/news/search?q=site%3aaimatters.co.kr&format=rss&mkt=ko-KR
+    strip_title: [" - AI 매터스", " - AI매터스", " - AI Matters", " - aimatters.co.kr"]
     site: https://aimatters.co.kr
     
   - name: Axios
