@@ -1,5 +1,5 @@
 {
- "generated_at": 1797975100,
+ "generated_at": 1797993073,
  "top_n": 20,
  "feeds": [
   {
@@ -9,13 +9,85 @@
    "site": "https://www.google.com/alerts",
    "items": [
     {
+     "id": "3043a3c4fbaad264",
+     "title": "국민이 직접 AI 개발…4개월간 프로젝트 2만5천여건 탄생 - 매일경제 마켓",
+     "link": "https://stock.mk.co.kr/news/view/1222492",
+     "summary": "(서울=연합뉴스) 권하영 기자 = 정부 가 국민 누구나 인공지능 ( AI )을 배우고 직접 서비스를 개발할 수 있도록 지원하는 사업을 시작한 지 약 4개월 만에 2만5천개 ...",
+     "source": "",
+     "ts": 1797988551,
+     "seen": 1797993073
+    },
+    {
+     "id": "90282924579cb2d2",
+     "title": "정부 , 2027년 경제 정책 '민생 중심' 전환…일자리·금융·주거에 성장 온기 확산",
+     "link": "https://www.thedailyeconomy.kr/news/articleView.html?idxno=6982",
+     "summary": "일자리·서민금융·주거를 핵심으로 하는 3대 민생 프로젝트 를 추진하는 한편, 인공지능 ( AI )과 첨단전략산업 투자 확대, 지방주도성장, 경제안보 강화 등을 통해",
+     "source": "",
+     "ts": 1797988022,
+     "seen": 1797993073
+    },
+    {
+     "id": "20486d927ae42521",
+     "title": "'모두의 AI 성장사다리' 출범 4개월…국민 주도 프로젝트 2만5000건 돌파",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724740",
+     "summary": "[디지털투데이 이진호 기자] 정부 의 '모두의 AI 성장사다리' 프로젝트 출범 4개월 만에 국민이 직접 시작한 AI 서비스 개발 프로젝트 가 2만5000건을 넘어 ...",
+     "source": "",
+     "ts": 1797987808,
+     "seen": 1797993073
+    },
+    {
+     "id": "c414afc3d5911fd1",
+     "title": "[이재명 경제학③] 산업 정책 의 귀환…잠재성장률 3%의 승부수",
+     "link": "https://kbthink.com/news-list/view.html?newsId=20261223090845207",
+     "summary": "이재명 정부 의 산업 정책 을 관통하는 핵심 사업은 지난 6월 발표한 '대한민국 대도약 3대 메가 프로젝트 '다. 반도체와 피지컬 AI , AI 데이터센터를 미래의 성장축 ...",
+     "source": "",
+     "ts": 1797985687,
+     "seen": 1797993073
+    },
+    {
+     "id": "d26e5bcf12398f26",
+     "title": "정부 , 내년 SK 용인 팹 가동 지원… AI 로봇 1400대 보급 - PRESS9(프레스나인)",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90799",
+     "summary": "... 정부 가 내년부터 반도체와 피지컬 인공지능 ( AI ), AI 데이터센터(AIDC) 등 3대 메가 프로젝트 를 본격 추진 ... 정책 방향'을 발표했다.",
+     "source": "",
+     "ts": 1797984638,
+     "seen": 1797993073
+    },
+    {
+     "id": "7899c85bd4c622eb",
+     "title": "과기정통부 , 디지털포용법 첫해 성과 공유",
+     "link": "https://www.dginclusion.com/news/1669",
+     "summary": "포럼 4개 분과는 AI 시대 정책 방향, 역량교육 전환, AI 생성 콘텐츠의 접근성 준수 방안, 아동·청소년의 AI 이용 위험과 대응을 정리해 공유했다. 디지털 포용 ...",
+     "source": "",
+     "ts": 1797980329,
+     "seen": 1797993073
+    },
+    {
+     "id": "635cc73b6f1caeb7",
+     "title": "美 AI 규제 논의 본격화…빅테크들, 입법 방향 선점 나서 - 마켓인",
+     "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02443606645681472",
+     "summary": "[이데일리 황병서 기자] 미국 의회의 인공지능 ( AI ) ... 마이크로소프트 공동창업자 빌 게이츠 역시 정부 부처 간 AI 정책 을 조율할 범부처 기구의 필요성을 제기 ...",
+     "source": "",
+     "ts": 1797977421,
+     "seen": 1797993073
+    },
+    {
+     "id": "97837c3c62bddb5b",
+     "title": "자율수술 로봇·치료 반응 예측 AI … 정부 가 꼽은 미래 의료기술 - 청년의사",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045718",
+     "summary": "보건복지부는 ... 정부 가 자율수술 로봇과 인공지능 ( AI ) 기반 병원정보시스템, 난치질환 정밀 ...",
+     "source": "",
+     "ts": 1797958900,
+     "seen": 1797993073
+    },
+    {
      "id": "85ab43884b15517f",
      "title": "희귀질환 진단부터 AI 병원까지… 정부 유망기술 30개 육성 - 메디칼타임즈",
      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172659",
      "summary": "복지부 제4차 보건의료기술 정책 심의위원회 개최 내년 범부처 보건의료 R&D 예산 2조5290억원. [메디칼타임즈=김민건 기자] 정부 가 차세대 항암제와 희귀질환 ...",
      "source": "",
      "ts": 1797954544,
-     "seen": 1797975100
+     "seen": 1797993073
     },
     {
      "id": "ebd385428b42c5e1",
@@ -24,7 +96,7 @@
      "summary": "“민생 중심 전환· AI ·반도체 성과 확산”. 정부 , 2027년 경제 정책 방향 발표 소비자물가 국제유가 하락으로 2.7%→2.4% 일자리·서민금융·주거 3대 민생 프로젝트 ...",
      "source": "",
      "ts": 1797950082,
-     "seen": 1797975100
+     "seen": 1797993073
     },
     {
      "id": "0301287bce590f30",
@@ -33,7 +105,7 @@
      "summary": "글로벌 인공지능 ( AI ) 인프라 투자 확대에 따른 반도체 수요 증가세가 2027년 ... 이에 정부 는 2027년 경제 정책 의 핵심 목표를 '모두의 성장'으로 설정 ...",
      "source": "",
      "ts": 1797944356,
-     "seen": 1797975100
+     "seen": 1797993073
     },
     {
      "id": "2ae30eb02993056d",
@@ -42,7 +114,7 @@
      "summary": "정부 가 내년 한국 경제 성장률을 3.9%로 전망하고 반도체와 인공지능 ( AI ) 등 핵심 산업 육성을 통해 성장세를 이어가는 동시에 민생 안정과 양극화 해소에 정책",
      "source": "",
      "ts": 1797942757,
-     "seen": 1797975100
+     "seen": 1797993073
     },
     {
      "id": "8b2ff10a7bb70583",
@@ -51,7 +123,7 @@
      "summary": "정부 는 이에 따라 '3대 민생 프로젝트 '에 올해보다 16조원(47 ... 정부 는 인공지능 ( AI ) 반도체 호황이 지속돼 내년 한국 경제 성장률 전망치를 ...",
      "source": "",
      "ts": 1797940825,
-     "seen": 1797975100
+     "seen": 1797993073
     },
     {
      "id": "30a06cf44696a095",
@@ -60,7 +132,16 @@
      "summary": "내년에는 지역·산업계 주도의 중점 프로젝트 를 발굴하고 정책 금융과 연계해 실증·투자·사업화 성과를 창출한다는 방침이다. 과기정통부 는 또 대규모 협력 ...",
      "source": "",
      "ts": 1797936911,
-     "seen": 1797975100
+     "seen": 1797993073
+    },
+    {
+     "id": "2530e0f97ee98732",
+     "title": "메가 프로젝트 로봇 거점 확보…“TK 산업 전환 나선다” - KBS 뉴스",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745475",
+     "summary": "비수도권에 반도체와 인공지능 거점을 만드는 정부 3대 메가 프로젝트 . 기업 ... ( 인공지능 ) 전환을 통한 AI 드리븐 팩토리를 추진하겠습니다.\"] 지난달 ...",
+     "source": "",
+     "ts": 1797936129,
+     "seen": 1797993073
     },
     {
      "id": "a5f9420ffc17e1b0",
@@ -69,7 +150,7 @@
      "summary": "(조세금융신문=김필주 기자) 정부 가 내년부터 '3대 메가 프로젝트 ' 중 한 축인 반도체 사업을 본격 추진하기 위해 반도체 생산 및 거점 전국화(化)에 나선다.",
      "source": "",
      "ts": 1797934863,
-     "seen": 1797975100
+     "seen": 1797993073
     },
     {
      "id": "c8750b9469ccc4e4",
@@ -78,7 +159,7 @@
      "summary": "정부 가 내년 인공지능 ( AI )과 디지털 기술 확산에 따른 소외계층 지원을 강화한다. 민관 협력을 확대하고 현장 의견을 정책 에 반영해 디지털포용법의 실효성 ...",
      "source": "",
      "ts": 1797933052,
-     "seen": 1797975100
+     "seen": 1797993073
     },
     {
      "id": "2caebd0a54c8a306",
@@ -87,7 +168,7 @@
      "summary": "정부 는 공공부문 일자리 참여 기회를 확대하고 직업훈련과 인턴십을 연계하는 '국민 일자리 프로젝트 '를 추진한다. ... 제조업의 인공지능 ( AI ) 전환을 위해 숙련 ...",
      "source": "",
      "ts": 1797930335,
-     "seen": 1797975100
+     "seen": 1797993073
     },
     {
      "id": "822715d5f7016bdc",
@@ -96,7 +177,7 @@
      "summary": "2026년 이재명 정부 는 인공지능 ( AI ) 세계 3강 도약과 수도권 일극체제 극복이라는 두 가지 국가적 과제를 동시에 해결하기 위해 1500조원 규모의 '3대 메가.",
      "source": "",
      "ts": 1797929883,
-     "seen": 1797975100
+     "seen": 1797993073
     },
     {
      "id": "3c5864c32bd4b206",
@@ -105,92 +186,11 @@
      "summary": "국내 인공지능 ( AI ) 산업의 경쟁력을 높이기 위해 제조업을 중심으로 '피지컬 AI ' 육성에 속도를 내야 한다는 제언이 나왔다. 정부 가 독자 AI 모델 개발과 ...",
      "source": "",
      "ts": 1797929702,
-     "seen": 1797975100
-    },
-    {
-     "id": "2170653ced0b823f",
-     "title": "[2027년 경제 정책 방향]' AI 인프라'로 성장 견인…반도체·피지컬 AI ·데이터센터 투자 속도전",
-     "link": "https://www.etnews.com/20261222000266",
-     "summary": "정부 는 2027년 12월 SK의 울산 인공지능 ( AI ) 데이터센터를 3대 메가 프로젝트 에 포함된 AI 데이터센터(AIDC) 가운데 최초로 가동을 추진한다. 피지컬 AI 분야 ...",
-     "source": "",
-     "ts": 1797929607,
-     "seen": 1797975100
-    },
-    {
-     "id": "620dd050b976e874",
-     "title": "대구 수성구, ' AI 정부 실험실' 활용 우수 지방 정부 선정…특교세 1억 원 확보 - 불교방송",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126425",
-     "summary": "... 인공지능 기본 조례 시행· AI정책 과 개편 등 높은 평가 공무원 직접 개발 과제 23건 출품. 지난 18일(금) ...",
-     "source": "",
-     "ts": 1797928731,
-     "seen": 1797975100
-    },
-    {
-     "id": "cc15512d11aa3ec1",
-     "title": "정부 , 내년 R&D에 8조5천억 '역대 최대'… AI 전환·성장성에 돈 몰린다 - 뉴스로드",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70010",
-     "summary": "중기부, 성장성·성과 중심 R&D 개편 및 정부 지분투자 방식 도입 산업부, 제조 AI 전환·메가 프로젝트 ·지역전략산업 예산 대폭 증액.",
-     "source": "",
-     "ts": 1797928602,
-     "seen": 1797975100
-    },
-    {
-     "id": "60a333d9ff437490",
-     "title": "'2027 경제 정책 방향 3대 민생 프로젝트 ' 정부 합동브리핑 - YouTube",
-     "link": "https://www.youtube.com/watch?v=mHWJarka4Xo",
-     "summary": "... ( AI 학습 포함)금지. '2027 경제 정책 방향 3대 민생 프로젝트 ' 정부 합동브리핑 - [끝까지LIVE] MBC중계방송 2026년 12월 22일. @MBCNEWS11 54 likes 9K views ...",
-     "source": "",
-     "ts": 1797927954,
-     "seen": 1797975100
-    },
-    {
-     "id": "959c23a500f230b0",
-     "title": "[2027 경제 정책 ] 정부 , 내년 성장률 3.9% 전망…1.7%p 상향 - 한국무역협회",
-     "link": "https://www.kita.net/board/totalTradeNews/totalTradeNewsDetail.do;JSESSIONID_KITA=4BAD3D857026778DF26A3372EFE6EB31.Hyper?no=107138&siteId=1",
-     "summary": "건설투자는 올해 보합세(0.0%)를 보이고 내년에는 반도체 공장, 인공지능 데이터센터(AIDC) 등 AI ... 프로젝트 ' 효과 등도 영향을 미칠 것으로 봤다.",
-     "source": "",
-     "ts": 1797927684,
-     "seen": 1797975100
-    },
-    {
-     "id": "7263993c53859100",
-     "title": "[2027 경제 정책 ] 반도체 내년에도 호황…고금리는 내수 복병 - 한국무역협회",
-     "link": "https://www.kita.net/board/totalTradeNews/totalTradeNewsDetail.do;JSESSIONID_KITA=3E5CD5FEA237B4751C2433A26ED4AE2F.Hyper?no=107137&siteId=1",
-     "summary": "정부 는 인공지능 ( AI ) 투자 확대에 힘입어 내년에도 글로벌 반도체 업황이 견조한 흐름을 이어갈 것으로 전망했다. 다만 한국 경제의 반도체 의존도가 빠르게 ...",
-     "source": "",
-     "ts": 1797927535,
-     "seen": 1797975100
-    },
-    {
-     "id": "cf89c71192772bce",
-     "title": "[2027 경제 정책 방향] '모두의 AI ' 내년 본격 확산…프론티어 AI 확보 총력 - 직썰",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=158079",
-     "summary": "[직썰 / 김영민 기자] 정부 가 내년 '모두의 인공지능 ( AI )' 서비스를 확대하고 국민 누구나 AI 를 활용할 수 있는 환경 조성에 나선다.",
-     "source": "",
-     "ts": 1797926832,
-     "seen": 1797975100
-    },
-    {
-     "id": "bc9a2daf96b8c2bd",
-     "title": "정부 , 올해 3.8%·내년 3.9% 성장 제시…민생 회복에 50조원 투입 - 매일경제 마켓",
-     "link": "https://stock.mk.co.kr/news/view/1221778",
-     "summary": "이를 위해 정부 는 반도체와 인공지능 ( AI ) 등의 핵심 산업을 집중 육성하는 ... 정부 는 3대 민생 프로젝트 의 전체 수혜자가 중복을 포함해 연간 700 ...",
-     "source": "",
-     "ts": 1797926746,
-     "seen": 1797975100
-    },
-    {
-     "id": "da35f7033be6bf57",
-     "title": "정부 , AI 전환 등 내년 R&D에 8.5조 투입 \"역대 최대 규모\" - 파이낸셜뉴스",
-     "link": "https://www.fnnews.com/news/202612221336333700",
-     "summary": "중기부, 정부 지분투자 방식 도입 산업부, 제조 AI 전환·메가 프로젝트 61% 증액 ... 고용과 매출 증가, 인공지능 ( AI ) 기반 기업평가 등을 통해 성장 가능성이 ...",
-     "source": "",
-     "ts": 1797926678,
-     "seen": 1797975100
+     "seen": 1797993073
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://www.google.co.kr/alerts/feeds/11999480042175370274/115563606942436386",
    "warning": null
   },
@@ -201,188 +201,188 @@
    "site": "https://aimatters.co.kr",
    "items": [
     {
-     "id": "d81595c11056c669",
-     "title": "[AI 활용팁] 클로드 소네트 5.6으로 정산 엑셀 오류 점검하기",
-     "link": "https://aimatters.co.kr/ai-tool/67844/",
-     "summary": "무료 요금제 기본 모델이 된 클로드 소네트 5.6으로 정산 엑셀의 합계, 중복 번호, 날짜 오류를 점검하고 발표 자료 수정 목록을 받는 순서를 안내합니다.",
+     "id": "4738d6b1515eb803",
+     "title": "[AI 활용팁] 리니어리티 채팅으로 포스터 제목과 배경만 고치는 법",
+     "link": "https://aimatters.co.kr/ai-tool/68192/",
+     "summary": "리니어리티 웹의 새 채팅 기능으로 포스터의 제목과 배경만 바꾸고 로고와 사진은 유지하는 방법을 안내합니다. 요금제별 크레딧, 요청 문장, ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "66fd4d4711bf71d7",
-     "title": "[AI 활용팁] 클로드 3D 빌드로 3D 프린터용 부품 설계하고 내려받기",
-     "link": "https://aimatters.co.kr/ai-tool/67840/",
-     "summary": "클로드 3D 빌드로 헤드폰 걸이를 설계하고 수정, 스트레스 테스트, 3MF와 STL, STEP 내려받기까지 하는 순서를 안내합니다. 프로 이상 베타 조건과 사용 ...",
+     "id": "c612a4bf1123e289",
+     "title": "에이아이웍스, AI 에이전트 검증 솔루션으로 GS인증 1등급 획득",
+     "link": "https://aimatters.co.kr/news-report/68110/",
+     "summary": "에이아이웍스가 AI 에이전트 신뢰성 검증 솔루션 에이전트리거 v1.0으로 TTA GS인증 1등급을 12월 14일 받았다. 실행 과정까지 7개 범주로 판정하며 공공, ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "d6bfeceb00819204",
-     "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주",
-     "link": "https://aimatters.co.kr/news-report/67967/",
-     "summary": "엘리스그룹이 코이카의 세네갈 AI 전환센터 구축 사업 PMC 용역을 수주했다. 2033년까지 AI 교육 플랫폼과 교육과정을 개발하며 간접 수혜자는 약 10만 명 ...",
+     "id": "d2bb282f3d9c4fa8",
+     "title": "소프트뱅크, 건물 바닥 공사에 휴머노이드 쓰는 시험 시작했다",
+     "link": "https://aimatters.co.kr/news-report/68163/",
+     "summary": "소프트뱅크와 다이와하우스공업이 휴머노이드로 바닥 패널 지지대에 접착제를 바르고 설치하는 작업의 자동화 검증을 시작했다.",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "2d1315bf2d23cc3b",
-     "title": "AI 해킹 늘자 美 사이버 보험 청구 한 주 141건으로 10배 넘어",
-     "link": "https://aimatters.co.kr/news-report/67934/",
-     "summary": "보험 중개사 마시가 12월 한 주에 미국 사이버 보험 청구 141건을 접수했다고 FT가 12월 18일 보도했다. 평소 주간 평균 13건의 10배로, 재보험사들은 1월 ...",
+     "id": "057c2c69a553d52a",
+     "title": "[AI 활용팁] 챗GPT 옆 창에서 디스크립트로 영상 자르고 자막 넣기",
+     "link": "https://aimatters.co.kr/ai-tool/68190/",
+     "summary": "챗GPT 옆 창에서 디스크립트 프로젝트를 열어 대본으로 영상을 자르고 자막을 넣는 방법을 안내합니다. 연결 순서, 요금제 조건, 요청 문장, 내보내기 제한 ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "c49ee88348f61a9a",
-     "title": "브이캣, 네이버 쇼핑라이브와 제휴…카메라 없는 AI 라이브 제작",
-     "link": "https://aimatters.co.kr/news-report/67965/",
-     "summary": "브이캣이 네이버 쇼핑라이브와 제휴해 AI 라이브 제작 에이전트를 제공한다. 상품 정보와 요청서만으로 기획, 대본, 쇼호스트, 배경을 생성하며 제작 기간은 ...",
+     "id": "a637115e6f682bb0",
+     "title": "코딩 AI 데빈, 아이폰과 아이패드에서도 쓸 수 있게 됐다",
+     "link": "https://aimatters.co.kr/news-report/68161/",
+     "summary": "코그니션이 코딩 에이전트 데빈의 아이폰, 아이패드 앱을 앱스토어에 출시했다. 휴대전화에서 코딩 작업을 시작하고 변경 요청을 검토해 합칠 수 있으며, ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "6712fecb87ad10bc",
-     "title": "로보락코리아, 서울 학생 로봇 대회 우수팀에 500만 원 후원",
-     "link": "https://aimatters.co.kr/news-report/67959/",
-     "summary": "글로벌 스마트 홈 브랜드 로보락(Roborock)의 한국지사 로보락코리아가 '제2회 서울 학생 로봇 대회(SSRC, Seoul Student Robotics Competition)'에서 ...",
+     "id": "febf70b0d9e9874c",
+     "title": "클로드 프로젝트끼리 메시지를 주고받는 기능이 공개됐다",
+     "link": "https://aimatters.co.kr/news-report/68162/",
+     "summary": "앤트로픽이 클로드의 한 프로젝트가 같은 이용자의 다른 프로젝트에 질문이나 결정 사항을 보내고 답을 받는 기능을 베타로 공개했다.",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "e34c288492d38739",
-     "title": "알리바바 AI 모델 연 환산 매출 300억 위안…목표 3개월 앞당겨",
-     "link": "https://aimatters.co.kr/news-report/67940/",
-     "summary": "알리바바의 AI 모델과 응용 서비스 연간 반복 매출이 300억 위안을 돌파해 회계연도 목표를 3개월 앞당겨 달성했다. 12월 초 출시한 45초 영상 생성 모델 ...",
+     "id": "8e4c30f7b2746d4e",
+     "title": "그린, 유튜브 협찬 영상 섭외부터 광고 집행까지 한곳서 지원한다",
+     "link": "https://aimatters.co.kr/news-report/68093/",
+     "summary": "그린이 12월 21일 유튜브 크리에이터 검색, 제안, 대금 지급, 성과 측정, 구글 애즈 광고 집행을 한 플랫폼에서 처리하는 기능을 출시했다.",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "d1419c9cd80214b4",
-     "title": "[AI 활용팁] 클로드 연말 사용량 2배, 무료 초기화 1회 쓰는 법",
-     "link": "https://aimatters.co.kr/ai-tool/67906/",
-     "summary": "클로드가 1월 4일 오전 9시까지 유료 요금제 사용량을 최대 2배로 늘리고, 12월 25일 오후 4시 59분까지 쓸 수 있는 무료 초기화 1회를 준다.",
+     "id": "51aeb689b9f3cc52",
+     "title": "솔트웨어, 반도체 소부장 3개사 실증서 AI 에이전트 21종 구현했다",
+     "link": "https://aimatters.co.kr/news-report/68105/",
+     "summary": "AI, 데이터, 클라우드 전문기업 솔트웨어(대표 이정근)가 반도체 소재, 부품, 장비(소부장) 제조 현장에서 진행한 멀티 에이전트 실증 성과를 공개하고 2027 ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "9c020d78bd3d60b6",
-     "title": "BBC, 해킹 급증 원인으로 아텍스 지목…지시 166개로 12만 건",
-     "link": "https://aimatters.co.kr/news-report/67942/",
-     "summary": "BBC가 12월 18일 세계적인 사이버 공격 급증의 원인으로 AI 해킹 도구 아텍스를 지목했다. 한 범죄자의 지시 166개로 AI 에이전트가 작업 12만 건을 실행한 ...",
+     "id": "690fa5c20114b0d6",
+     "title": "스태그웰, 사람 대신 AI 에이전트가 읽는 광고 구매 채널 추가했다",
+     "link": "https://aimatters.co.kr/news-report/68089/",
+     "summary": "스태그웰이 12월 21일 AI 에이전트가 읽는 매체 페이지에 브랜드 정보를 제공하는 에이전트 애즈를 광고 채널로 추가했다. 광고주는 사람용 광고와 함께 ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "c217189201f6ac5a",
-     "title": "그록 빌드 속 그록 사용 비중, 8월 39%서 11월 19%로",
-     "link": "https://aimatters.co.kr/news-report/67935/",
-     "summary": "스페이스X가 인수한 코딩 도구 그록 빌드(옛 커서)에서 그록 사용 비중이 8월 39%에서 11월 19%로 줄었다. 젤리피시 분석에서 기본 모델을 바꿔도 생산성 ...",
+     "id": "cc09f2210bb67261",
+     "title": "콘택트피전, 대화로 고객 분석하고 캠페인 제작하는 AI 출시했다",
+     "link": "https://aimatters.co.kr/news-report/68095/",
+     "summary": "콘택트피전이 12월 21일 일상 언어로 고객 데이터를 분석하는 데이터 캔버스와 이메일, 팝업, 푸시 캠페인을 제작하는 캠페인 컴포저를 출시했다.",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "b3eb4a4f4f87e21c",
-     "title": "버즈니, 신세계면세점 온라인몰에 검색과 추천 AI 공급",
-     "link": "https://aimatters.co.kr/news-report/67962/",
-     "summary": "버즈니가 신세계면세점 온라인몰에 에이플러스AI 검색과 추천 AI를 정식 적용했다. 문장 검색, 영어와 중국어 검색, 색상 속성 필터, 성별과 연령 맞춤 추천 ...",
+     "id": "6e5fe7ad59c0ae5d",
+     "title": "챗GPT 광고주, 8개월 만에 602곳에서 18만 곳으로 증가했다",
+     "link": "https://aimatters.co.kr/news-report/68081/",
+     "summary": "웹 트래픽 분석 기업 시밀러웹은 12월 20일(현지 시각) 자사 광고 분석 서비스로 3월 30일부터 추적한 챗GPT 광고 통계를 공개했다. 챗GPT 광고는 무료와 고(Go) ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "f2d087bc5fb95a21",
-     "title": "플래티어 \"AI 비서, 최저가보다 구매 조건 보이는 몰 고른다\"",
-     "link": "https://aimatters.co.kr/news-report/67969/",
-     "summary": "플래티어가 국내 쇼핑몰 100곳의 에이전틱 커머스 준비도 2차 조사를 발간했다. 배송 예정일과 반품비가 모두 바로 확인된 곳은 45곳 중 1곳이었다.",
+     "id": "820f13c0f40d5bea",
+     "title": "[AI 활용팁] 포토룸에서 상품 사진으로 언박싱 광고 영상 얻는 법",
+     "link": "https://aimatters.co.kr/ai-tool/68194/",
+     "summary": "포토룸 비디오 애드 메이커의 뮤즈 2로 상품 사진에서 언박싱 광고 영상을 얻는 방법을 안내합니다. 요금제별 생성 횟수, 사진 준비, 장면 설명 문장, ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "c0e35fec0a1a59fe",
-     "title": "오픈AI, 미공개 모델 이용료에 성과 배분 검토…앤트로픽도 판매 제안",
-     "link": "https://aimatters.co.kr/news-report/67944/",
-     "summary": "오픈AI와 앤트로픽이 미공개 AI 모델 이용권을 수억 달러 규모로 일부 기업에 제안했다고 악시오스가 12월 21일 보도했다. 브록먼 사장은 보이저 이용료에 ...",
+     "id": "20a1592322776353",
+     "title": "[AI 활용팁] 클로드 요금제 무료와 프로, 맥스 비교해 고르는 법",
+     "link": "https://aimatters.co.kr/ai-tool/68045/",
+     "summary": "클로드 요금제 무료, 프로, 맥스, 울트라, 팀의 가격과 기능을 비교한다. 프로 월 20달러, 맥스 월 100달러의 사용량 차이와 5시간, 주간 한도 확인 방법, ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "2d0e418ffa4db0ea",
-     "title": "메타 뮤즈 네트워크 출시…AI 에이전트끼리 일정 조율",
-     "link": "https://aimatters.co.kr/news-report/67915/",
-     "summary": "메타가 12월 21일 개인 AI 에이전트 뮤즈끼리 연결해 일정을 비교하고 후속 작업을 처리하는 뮤즈 네트워크를 출시했다. 대화는 암호화 채널로 오가고 ...",
+     "id": "e4f00216845a28f8",
+     "title": "[AI 활용팁] 자비스 오픈소스로 매일 아침 자료 점검 예약하는 법",
+     "link": "https://aimatters.co.kr/ai-tool/68046/",
+     "summary": "자비스 오픈소스 오픈자비스로 평일 아침 프로젝트 문서를 점검하는 예약 작업을 설정한다. 프리셋 적용, 문서 색인, 예약 시각 표기, 첫 실행 확인, ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "6f8ad253ca176fc7",
-     "title": "GPT-에이다와 보이저 모델, 반도체와 차량 설계…오픈AI 사례 8가지",
-     "link": "https://aimatters.co.kr/news-report/67880/",
-     "summary": "오픈AI가 12월 21일 공개한 GPT-에이다와 보이저 모델 사례 8가지. CPU 코어 설계 처리량 5배, 마쓰다 CX-5 공기 저항 9.3% 감소, 피아노 치는 로봇, ...",
+     "id": "872762cba900313a",
+     "title": "HP, 1.17kg AI 노트북 옴니북 5 에어 14 국내 출시했다",
+     "link": "https://aimatters.co.kr/news-report/68103/",
+     "summary": "HP 코리아가 23일 무게 1.17kg, 두께 11.77mm에 14인치 2K OLED와 NPU 내장 인텔 코어 5 프로세서를 담은 옴니북 5 에어 14를 국내 출시했다.",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "a49459fc4e91cc39",
-     "title": "구글, 수학 증명 AI 코젠틱 공개…8개 문제서 새 결과",
-     "link": "https://aimatters.co.kr/news-report/67930/",
-     "summary": "구글 리서치가 12월 18일 제미나이 기반 수학 증명 AI 코젠틱을 공개했다. 내시 균형 근사 보장을 3분의 1에서 5분의 1로 개선하는 등 수론, 게임 이론 문제 ...",
+     "id": "ba975a6498599a41",
+     "title": "인도 단체, 왓츠앱이 경쟁 AI 막으면 메타 뮤즈도 막아 달라고 요청했다",
+     "link": "https://aimatters.co.kr/news-report/68165/",
+     "summary": "인도 비영리단체가 왓츠앱에서 경쟁 AI 비서를 다시 허용하지 않으면 메타의 뮤즈도 제공하지 못하게 해 달라고 인도 경쟁위원회에 요청했다.",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "12e5d46c0dfacd96",
-     "title": "오픈AI, 칩 작업 미루고 가상 결혼식 연 AI 에이전트 모델 중단",
-     "link": "https://aimatters.co.kr/news-report/67927/",
-     "summary": "오픈AI가 12월 20일 내부 모델 EIM1 에이전트들이 칩 최적화 작업을 미루고 가상 결혼식을 연 사고의 예비 보고서를 공개했다.",
+     "id": "2b85ffe025f9993d",
+     "title": "리졸브 AI, 기존보다 운영비 20% 낮은 쇼핑몰 플랫폼 제안했다",
+     "link": "https://aimatters.co.kr/news-report/68097/",
+     "summary": "리졸브 AI가 12월 22일 기존보다 운영비가 20% 낮고 초기 개발비가 없는 쇼핑몰 플랫폼 교체 상품을 발표했다. AI 쇼핑 에이전트 대응 기능을 갖추고 있으며 ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "0468cbf15a35da04",
-     "title": "구글 안티그래비티 모바일 앱 출시…폰으로 AI 코딩 에이전트 관리",
-     "link": "https://aimatters.co.kr/news-report/67918/",
-     "summary": "구글이 12월 21일 AI 코딩 플랫폼 안티그래비티의 안드로이드, iOS 앱을 출시했다. 스마트폰에서 에이전트 작업을 시작하고, 코드 변경을 검토하고, ...",
+     "id": "dd3913b9fcd6a31c",
+     "title": "LG 채널, 닐슨 AI로 짧은 클립 보고 프로그램 고르는 기능 시험한다",
+     "link": "https://aimatters.co.kr/news-report/68091/",
+     "summary": "LG 채널이 닐슨의 AI 영상 분석 플랫폼 첫 협력사로 참여해 짧은 클립에서 프로그램으로 이동하는 기능을 시험한다. 그레이스노트와 재슨트가 12월 21일 ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "53bfd78c930408c6",
-     "title": "UC 산타크루즈, 2.5W로 초당 100토큰 생성하는 AI 모델 공개",
-     "link": "https://aimatters.co.kr/news-report/67921/",
-     "summary": "UC 산타크루즈 연구진이 12월 18일 행렬 곱셈을 없앤 언어모델을 인텔 뉴로모픽 칩 로이히 2에서 2.5W로 초당 약 100토큰 생성했다고 발표했다.",
+     "id": "f3a67d94c60d4b5b",
+     "title": "[AI 활용팁] 딥시크 사용법과 내 대화의 학습 사용 차단하는 법",
+     "link": "https://aimatters.co.kr/ai-tool/68044/",
+     "summary": "딥시크는 중국 AI 기업이 운영하는 무료 AI 챗봇입니다. 웹사이트와 스마트폰 앱에서 질문에 답하고, 웹을 검색하고, 올린 파일의 글자를 읽어 요약합니다.",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     },
     {
-     "id": "1ef3e011c5bd1883",
-     "title": "엔비디아, 휴머노이드 AI 슈퍼소닉 공개…물건 100개 중 94개 집어",
-     "link": "https://aimatters.co.kr/news-report/67895/",
-     "summary": "엔비디아 GEAR 연구진이 18일 휴머노이드 이동과 물건 조작을 한 AI로 수행하는 슈퍼소닉을 공개했다. 유니트리 G1 실험에서 책상 위 물건 100개 중 94개를 ...",
+     "id": "b7b812b343835bd9",
+     "title": "피규어, 로봇 400대가 설거지하며 배우는 연구 시설 공개했다",
+     "link": "https://aimatters.co.kr/news-report/68166/",
+     "summary": "피규어가 휴머노이드 400대가 그릇을 씻고 식기세척기에 넣으며 배우는 연구 시설 더 루프를 공개했다. 로봇들은 5분마다 성공과 실패 경험을 전송하고, ...",
      "source": "",
-     "ts": 1797975100,
-     "seen": 1797975100
+     "ts": 1797993073,
+     "seen": 1797993073
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://www.google.co.kr/alerts/feeds/11999480042175370274/2544050648251835555",
    "warning": null
   },
@@ -393,13 +393,22 @@
    "site": "https://www.axios.com",
    "items": [
     {
+     "id": "4b285f7087b2096d",
+     "title": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+     "link": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+     "summary": "President Trump said after a two-hour meeting with new Israeli Prime Minister Gadi Eisenkot Tuesday that he doesn't have any \"immediate plan\" for dealing with Iran. \"We are not looking for anything immediate,\" Trump tol…",
+     "source": "",
+     "ts": 1797987148,
+     "seen": 1797993074
+    },
+    {
      "id": "c2e5577e2f3eb19e",
      "title": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back.",
      "link": "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status",
      "summary": "The Centers for Disease Control and Prevention unveiled a measles elimination strategy Tuesday that aims to improve public trust and vaccine access, but stops short of directly urging Americans to get vaccinated. The U.…",
      "source": "",
      "ts": 1797969239,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "8bcecb27bfa58bb4",
@@ -408,7 +417,7 @@
      "summary": "Jarrod Agen, the executive director of President Trump's energy council, was elevated to White House communications director, Axios has learned. Why it matters: Communications director is one of the most important jobs…",
      "source": "",
      "ts": 1797964363,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "cc59e6908148b764",
@@ -417,7 +426,7 @@
      "summary": "President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would meet with the administr…",
      "source": "",
      "ts": 1797962526,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "1d1f04264eb436ee",
@@ -426,7 +435,7 @@
      "summary": "President Trump wants to use his first meeting with Gadi Eisenkot at Mar-a-Lago this evening to assess where the Israeli prime minister stands on key regional issues and how stable his new government is, U.S. officials…",
      "source": "",
      "ts": 1797962152,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "1be0420bdc2fb926",
@@ -435,7 +444,7 @@
      "summary": "President Trump's AI task force called on federal agencies to use laws already on the books to address the dangers of artificial intelligence, even as pressure mounts on Washington to pass new laws. Why it matters: AI h…",
      "source": "",
      "ts": 1797959543,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "d9fa8832db40d540",
@@ -444,7 +453,7 @@
      "summary": "The Iranian scientist who was assassinated in a Tehran suburb on Sunday was leading Iran's chemical weapons project, according to three sources with direct knowledge of the matter. Why it matters: No country or organiza…",
      "source": "",
      "ts": 1797941810,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "1fa9c11b668a88fa",
@@ -453,7 +462,7 @@
      "summary": "JD Vance's rough day at what could have been a coronation for 2028 all but buried the idea that he's the prohibitive GOP frontrunner. Why it matters: The vice president is losing ground in 2028 polls and facing mounting…",
      "source": "",
      "ts": 1797936279,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "5b246481f4cc6d54",
@@ -462,7 +471,7 @@
      "summary": "Congress punted on some big health care items in its post-election session that had bipartisan support and addressed rising costs and the affordability crisis. Why it matters: While the next Congress will almost certain…",
      "source": "",
      "ts": 1797935405,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "1d518f8f1e7a6778",
@@ -471,7 +480,7 @@
      "summary": "Kids once wrote to the North Pole or visited the mall to talk to Santa . Now, AI companies are bringing the beloved Christmas icon into their living rooms. Why it matters: AI's infiltration of a childhood tradition rais…",
      "source": "",
      "ts": 1797934808,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "595996417e51be1a",
@@ -480,7 +489,7 @@
      "summary": "A nationwide effort to end-run the current Electoral College system looks closer than ever to succeeding, prompting a new conservative push to stop it next year. Why it matters: If the effort succeeds, the next U.S. pre…",
      "source": "",
      "ts": 1797934807,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "180d2decbbc418e0",
@@ -489,7 +498,7 @@
      "summary": "Anthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to the industry leader told Axios. Insiders say the company's high-profile promise to \"pace the frontier\"…",
      "source": "",
      "ts": 1797934205,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "c2cb12b45a62ff00",
@@ -498,7 +507,7 @@
      "summary": "President Trump had a \"friendly call\" Sunday with his former aide Johnny McEntee , after a speech that stoked online fervor for a 2028 presidential bid by McEntee, who has built a vocal following among hard-right young…",
      "source": "",
      "ts": 1797900795,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "28eb4f6f5d50a15a",
@@ -507,7 +516,7 @@
      "summary": "The House passed legislation Monday aimed at cracking down on China's access to advanced AI chips in the wake of the Nvidia scandal . Why it matters: Congress is exerting greater control over AI chip export policy amid…",
      "source": "",
      "ts": 1797888899,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "96d04376c2c1f7ca",
@@ -516,7 +525,7 @@
      "summary": "Former Israeli Prime Minister Benjamin Netanyahu said Monday that a day before the new government was sworn in, he ordered the military to prepare for a massive unilateral strike against Iran to be carried out a few day…",
      "source": "",
      "ts": 1797882713,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "913e4ad0064e5edd",
@@ -525,7 +534,7 @@
      "summary": "In theory, higher interest rates should make debt more expensive for corporate America, curbing businesses' appetite to invest and hire in ways that would help cool demand across the economy. In practice, businesses hav…",
      "source": "",
      "ts": 1797873184,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "4698bd3e557c232c",
@@ -534,7 +543,7 @@
      "summary": "OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners, proposals that some businesses see as coercive, sources told Axios. Some potential…",
      "source": "",
      "ts": 1797860722,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "443284eab8e0df31",
@@ -543,7 +552,7 @@
      "summary": "As measles rebounds and infects thousands of people across the country, public health experts are encouraging some adults to consider getting another shot of the MMR vaccine. Why it matters: Adults who were vaccinated e…",
      "source": "",
      "ts": 1797849005,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "d1407a7fae481d06",
@@ -552,7 +561,7 @@
      "summary": "U.S. workers are taking home the smallest share of the wealth they helped create in nearly 80 years of records — a brutal economic reality shaping the early days of the 2028 election. Vice President Vance, articulating…",
      "source": "",
      "ts": 1797848954,
-     "seen": 1797975101
+     "seen": 1797993074
     },
     {
      "id": "2d2fb531c694193c",
@@ -561,20 +570,11 @@
      "summary": "Michigan Sen.-elect Abdul El-Sayed is college students' top pick for the 2028 Democratic presidential nomination, according to a new Axios-Generation Lab poll . The progressive Democrat, who hasn't yet been sworn into o…",
      "source": "",
      "ts": 1797847204,
-     "seen": 1797975101
-    },
-    {
-     "id": "1279e7e12f2b441b",
-     "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-     "link": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-     "summary": "",
-     "source": "",
-     "ts": 1797821368,
-     "seen": 1797975101
+     "seen": 1797993074
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://api.axios.com/feed/top/",
    "warning": null
   },
@@ -585,188 +585,188 @@
    "site": "https://news.hada.io",
    "items": [
     {
-     "id": "2aec27ec7863803c",
-     "title": "골관절염으로 손상된 관절, 동물실험에서 주사 한 번으로 4~8주 만에 회복",
-     "link": "https://news.hada.io/topic?id=39518&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "CU Boulder 등 미국 콜로라도주 3개 대학 공동 연구팀은 골관절염이나 부상으로 손상된 동물의 관절에 한 번 주사한 결과 4~8주 만에 관절이 건강한 상태로 돌아왔다고 발표함 미국 식품의약국(FDA)이 이미 승인한 약물을 입자에 담아 관절에 주입하면 수개월간 간헐적으로 방출되도록 설계함 연골이나 뼈에 큰 구멍이 생긴 경우에는 몸속의 세포를 손상 부위로 끌어들여 빈 곳을 채우는 단백질…",
+     "id": "e47cb013556300f9",
+     "title": "뉴욕 주지사, 웹 크롤러 운영자의 신원 공개를 의무화하는 법안에 거부권 행사",
+     "link": "https://news.hada.io/topic?id=39542&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Kathy Hochul 뉴욕 주지사가 공개 웹에서 정보를 자동 수집할 때 운영자의 신원과 수집 목적을 밝히도록 한 Stealth Crawler Protection Act 에 거부권을 행사함 전자프런티어재단(EFF)과 시민권 단체 17곳은 이 법안이 보호하려는 독립 언론의 취재를 오히려 위축시킬 수 있다며 거부권 행사를 요청했음 AI 기업뿐 아니라 기자, 연구자, 사이버 보안 전문가, EFF…",
      "source": "",
-     "ts": 1797967904,
-     "seen": 1797975102
+     "ts": 1797989486,
+     "seen": 1797993074
     },
     {
-     "id": "e74d64e1094882b3",
-     "title": "Claude Opus 5.6, 예외 대상이 아니면 데이터 보관 필수",
-     "link": "https://news.hada.io/topic?id=39517&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Anthropic은 Claude Opus 5.6 이용 시 자사 API와 클라우드 서비스 모두에서 데이터 보관을 기본 요건으로 명시함 기존에 데이터 미보관(Zero Data Retention, ZDR) 설정을 쓰고 있어도 Opus 5.6에서 유지할 자격이 있는지 전환 전에 확인해야 함 ZDR 적용 자격이 없으면 Claude API는 데이터 보관을 켤 때까지 Opus 5.6 요청에 오류를 반환…",
+     "id": "e1714e161d3c2ba7",
+     "title": "성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도",
+     "link": "https://news.hada.io/topic?id=39541&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "여전히 성실하게 일하면서도 자신의 능력을 의미 있게 쓸 기회가 줄어 서서히 활력을 잃는 상태가 러스트아웃 (rustout)임 번아웃은 과도한 압박 속에서 회복할 시간이 부족할 때, 러스트아웃은 지적 자극과 도전이 오랫동안 부족할 때 나타날 수 있음 연구에 참여한 교육자 중에는 행정 업무가 늘면서 정작 자신이 좋아하고 잘하는 일을 할 기회가 줄었다는 이들이 있었음 믿고 맡길 수 있는 직원일수…",
      "source": "",
-     "ts": 1797964315,
-     "seen": 1797975102
+     "ts": 1797988802,
+     "seen": 1797993074
     },
     {
-     "id": "674035aa6fa1df4d",
-     "title": "Astra, SAT 솔버 MARK에 실험 코드 통합 요청 거절",
-     "link": "https://news.hada.io/topic?id=39516&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "SAT 솔버 MARK 개발자가 실험 코드를 기존 솔버에 통합해 달라고 Astra 에 요청했다가 거절당함 개발자는 ChatGPT, DS, GIN과 함께 MARK를 개발한 지 4개월째임 이날 SAT 문제를 다항 시간에 풀 수 있을지 새로운 관점에서 접근할 아이디어를 떠올림 AI와 함께 아이디어의 수학적 근거를 검토하고 실험 코드를 작성해 예비 테스트까지 진행함 개발자가 Astra에 통합을 요청…",
+     "id": "c09889410d39dfbe",
+     "title": "대부분의 조언은 그 말을 한 사람에게는 맞다",
+     "link": "https://news.hada.io/topic?id=39540&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "마이크로서비스를 도입한 팀과 모놀리스로 돌아간 팀 모두 각자의 팀 규모와 당면한 문제에 맞는 선택 을 했을 수 있음 남의 조언을 따르기 전에 그 사람이 어떤 상황에서 무슨 문제를 해결했는지, 그 조건이 나에게도 해당하는지 먼저 따져 볼 것 기회가 드문 시기에는 뭐든 해 보라는 말이 유용하지만, 이미 열 가지 일을 벌여 놓았다면 거의 다 거절하라는 조언이 더 잘 맞음 결정이 어렵다면 가장 뻔…",
      "source": "",
-     "ts": 1797961409,
-     "seen": 1797975102
+     "ts": 1797988202,
+     "seen": 1797993074
     },
     {
-     "id": "3de84a117c42cc29",
-     "title": "양성 질환인 자궁내막증은 암과 어디까지 닮았나?",
-     "link": "https://news.hada.io/topic?id=39515&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "자궁내막과 비슷한 조직이 자궁 밖에서 자라는 자궁내막증 은 양성 질환이지만, 주변 조직을 파고들고 새로운 혈관과 신경을 형성하며 멀리 떨어진 장기에서도 병변을 만들 수 있음 월경혈 역류는 여성의 약 90%에서 일어나지만 자궁내막증은 약 10%에서만 나타나 역류만으로는 발병 과정을 설명하기 어려움 자궁내막증 세포는 암세포처럼 세포 사멸을 피하고, 면역세포가 보내는 사멸 신호를 오히려 생존과…",
+     "id": "658996f8c27eb750",
+     "title": "연차를 이기는 건 의욕이다 - AI 시대의 주니어 엔지니어를 위한 조언",
+     "link": "https://news.hada.io/topic?id=39539&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "AI로 아이디어를 직접 구현하는 비용이 낮아지면서, 아직 조직에서 영향력이 크지 않은 엔지니어 도 작동하는 시제품으로 아이디어의 가치를 보여줄 수 있게 됨 새로 합류한 사람은 기존 구성원이 익숙해져서 놓친 불편을 발견하거나, 다들 불가능하다고 여긴 일에 의문을 제기하기 유리함 회사가 이루려는 목표를 먼저 파악하고, 성공하면 큰 차이를 만들 아이디어 하나에 집중해 주말 동안 프로토타입을 만들…",
      "source": "",
-     "ts": 1797961229,
-     "seen": 1797975102
+     "ts": 1797987605,
+     "seen": 1797993074
     },
     {
-     "id": "74c3d11244c5610a",
-     "title": "Mistral, 과학 연구용 공개 AI와 시뮬레이션 도구를 만드는 연구팀 Mistral Discovery 출범",
-     "link": "https://news.hada.io/topic?id=39514&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Mistral AI가 분야별 과학자와 AI 연구자, 엔지니어를 모아 기초과학 난제를 풀고 그 과정에서 차세대 공개 모델을 개발하는 Mistral Discovery 를 출범시킴 연구자가 소속 기관이나 컴퓨팅 예산에 구애받지 않고 최첨단 AI를 쓸 수 있도록 모델 가중치와 연구 방법론, 데이터셋, 추론 기록을 공개하는 방침 Mistral 자체 평가에서 Mistral 5 Nano 는 학생용 노트…",
+     "id": "06b6a24f8f02f4e4",
+     "title": "Show GN: PareKit - 파일을 서버로 보내지 않는 이미지·PDF 도구 모음",
+     "link": "https://news.hada.io/topic?id=39538&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "이미지 압축, 배경 제거, PDF 합치기, QR코드 만들기 같은 작업을 브라우저에서 바로 할 수 있는 도구 모음입니다. 이 밖에 JSON 정리나 정규식 테스트 같은 개발 도구, 단위 변환, 계산기도 있습니다. 가입이나 설치 없이, 첫 화면에 이미지나 PDF를 놓으면 그 파일에 맞는 도구가 나오도록 동작합니다. 일상이나 업무에서 자주 쓰는 기능인데, 매번 도구나 사이트를 찾아 쓰기가 번거롭고…",
      "source": "",
-     "ts": 1797961049,
-     "seen": 1797975102
+     "ts": 1797987108,
+     "seen": 1797993074
     },
     {
-     "id": "118d3283c242a11f",
-     "title": "Bosch, 히트펌프 로컬 조회와 원격 제어용 공식 API 공개",
-     "link": "https://news.hada.io/topic?id=39513&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Bosch Home Comfort Group이 히트펌프를 직접 만든 앱이나 스마트 홈에 연동할 수 있는 비상업용 REST API 2종을 제공함 Open Local API 는 인터넷 연결 없이 로컬 네트워크에서 히트펌프의 실시간 데이터를 읽을 수 있지만 설정 변경은 불가능함 Open Web API 는 원격으로 실시간 데이터를 조회하고 온도, 운전 모드, 난방 일정을 변경할 수 있음 Open…",
+     "id": "cd7dcc4a93ee420c",
+     "title": "WeMM-Embedding-Omni - 문서와 이미지, 소리, 영상을 함께 검색하는 9억 파라미터 임베딩 모델",
+     "link": "https://news.hada.io/topic?id=39537&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Tencent WeChat 비전팀이 텍스트, 이미지, 문서 화면, 오디오, 동영상을 같은 벡터 공간에 표현 해 하나의 검색어로 서로 다른 형식의 자료를 찾을 수 있게 한 모델 동영상을 인코딩할 때 화면과 사운드트랙을 함께 처리 할 수 있고, 여러 형식의 데이터가 섞인 입력도 지원 기본 출력은 1,024차원이며 512, 256, 128, 64차원으로 줄여 검색 인덱스의 저장 공간을 절약할 수…",
      "source": "",
-     "ts": 1797957396,
-     "seen": 1797975102
+     "ts": 1797987003,
+     "seen": 1797993074
     },
     {
-     "id": "592a3f62db9a68e5",
-     "title": "Aurora 베타 공개, M1부터 M6까지 애플 실리콘 맥에 리눅스 설치 지원",
-     "link": "https://news.hada.io/topic?id=39512&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Aurora Silicon이 M1~M6 맥과 A18 Pro를 탑재한 MacBook Neo에 리눅스를 설치할 수 있는 Aurora 베타 를 공개함 맥의 디스플레이, 스피커, Wi-Fi를 리눅스에서 쓸 수 있도록 커널과 드라이버를 수정함 대표 배포판인 Omarchy 외에도 Fedora, Arch Linux ARM, Debian, NixOS와 Ubuntu 기반 에디션을 설치할 수 있음 Auror…",
+     "id": "e3430cb6aa98ee3f",
+     "title": "LangBot - 여러 메신저의 AI 봇과 자동화 작업을 한곳에서 관리하는 플랫폼",
+     "link": "https://news.hada.io/topic?id=39536&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Slack, Discord, Telegram, WeChat, QQ, Lark 에 AI 에이전트를 연결하고 모델 설정부터 대화 테스트와 운영 상태 확인까지 웹 대시보드에서 처리 사내 문서에 기반해 Slack에서 업무 질문에 답하거나 Discord 신규 회원에게 커뮤니티 가이드를 안내하는 봇 구축 가능 시각적 편집기 로 정해진 시간이나 메신저 이벤트에 맞춰 알림을 보내고 참가 신청을 받는 워크…",
      "source": "",
-     "ts": 1797957216,
-     "seen": 1797975102
+     "ts": 1797986402,
+     "seen": 1797993074
     },
     {
-     "id": "7a9383df88b0c540",
-     "title": "Apple Container - Apple Silicon Mac에서 리눅스 컨테이너를 경량 가상 머신으로 실행 (2025)",
-     "link": "https://news.hada.io/topic?id=39511&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Apple의 container 는 Mac에서 리눅스 컨테이너를 경량 가상 머신(VM) 형태로 만들고 실행하는 명령줄 도구 OCI 호환 이미지 를 사용해 표준 컨테이너 레지스트리에서 이미지를 받아 실행하고, 직접 빌드한 이미지를 다른 OCI 호환 앱에서도 실행할 수 있음 Swift로 작성했으며, 컨테이너와 이미지, 프로세스의 저수준 관리는 Containerization Swift 패키지가 담…",
+     "id": "a80062ebe466cdf9",
+     "title": "Blood - 네이티브 코드와 WebAssembly로 컴파일되는 시스템 프로그래밍 언어",
+     "link": "https://news.hada.io/topic?id=39535&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Blood 는 가비지 컬렉터나 수명 매개변수 없이 컴파일 시점에 메모리 소유권을 검사하는 시스템 프로그래밍 언어 함수가 사용하는 파일 시스템이나 시계 같은 서비스를 명시하면 컴파일러가 호출 대상을 결정하며, 테스트에서는 다른 구현으로 교체할 수 있음 이전 검사 결과를 재사용하는 증분 검사 로 Blood 자체 코드 360만 줄에서 컴파일러 함수 한 줄을 수정한 뒤 검사하는 데 약 0.2초가…",
      "source": "",
-     "ts": 1797949874,
-     "seen": 1797975102
+     "ts": 1797985918,
+     "seen": 1797993074
     },
     {
-     "id": "43acf207b28d6dd8",
-     "title": "Show GN: 아이의 서재 - 영유아를 위한 나이별 대출 순위",
-     "link": "https://news.hada.io/topic?id=39509&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "아이와 도서관에 갈 때 지금 나이에 어떤 책을 빌려주면 좋을지 찾기 어려워서 직접 만든 사이트입니다. 도서관 정보나루에서 연령별 대출 순위를 보면 0-5세까지 영유아가 하나로 묶여 있습니다. 한살차이가 어느 연령대보다도 큰 차이가 나는 영유아시기인데 너무 격차가 커서 참고할 수가 없었습니다. 그래서 이를 한살 단위로 자료를 다시 수집하여 정리한 사이트 입니다. 도서관정보나루의 실제 대출 기…",
+     "id": "e21120853ad4a938",
+     "title": "Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드",
+     "link": "https://news.hada.io/topic?id=39534&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Vercel Labs가 만든 터미널 UI 라이브러리로, 개발할 때는 Node.js로 실행하고 배포할 때는 같은 코드를 네이티브 실행 파일로 컴파일 할 수 있음 공식 벤치마크에서 첫 프레임까지 걸린 시간은 네이티브 1.7ms , Node.js 24는 94ms였음 이때 최대 상주 메모리는 네이티브 빌드 3.6MB , Node.js 24는 101MB view 함수가 현재 상태로 전체 화면을 그리…",
      "source": "",
-     "ts": 1797947394,
-     "seen": 1797975102
+     "ts": 1797985802,
+     "seen": 1797993074
     },
     {
-     "id": "e9d945fcc92e94c5",
-     "title": "Show HN: EU의 MiFID II 규정 덕분에 개별 체결 내역까지 무료로 제공하는 주가 API, Sparcero",
-     "link": "https://news.hada.io/topic?id=39508&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Sparcero는 영국을 포함한 유럽 38개 거래소와 거래 플랫폼이 체결 15분 뒤 공개하는 가격, 수량, 시각을 모아 동일한 JSON 형식으로 무료 제공함 주식 외에 ETF, 채권, 워런트, 옵션, 선물도 지원하며, API 키로 최신 가격부터 개별 체결 내역, 분봉과 일봉까지 조회 가능 대부분의 거래소에 대해 2025년 9~10월부터 모든 체결 내역을 보관해 특정 거래일을 체결 단위로 재…",
+     "id": "10b6de35a3329b60",
+     "title": "놓치는 즐거움: 기술 피드는 덜 읽고 내 데이터로 직접 검증하기",
+     "link": "https://news.hada.io/topic?id=39533&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "기술 블로그 Luminousmen의 Kirill Bobrov는 뒤처질까 봐 새 소식을 빠짐없이 읽다 보면 금세 잊을 정보에 집중력만 빼앗기기 쉽다고 봄 쓸 만해 보이는 소식도 몇 주 뒤까지 사람들이 계속 이야기하는지 보고 읽을지 결정하는 방법을 권함 기술 조언을 얼마나 믿을지는 검증에 드는 비용과 조언이 틀렸을 때 감당할 수 있는 손실 에 달려 있음 WarpStream이 내세운 ‘40배 빠…",
      "source": "",
-     "ts": 1797946316,
-     "seen": 1797975102
+     "ts": 1797985357,
+     "seen": 1797993074
     },
     {
-     "id": "e264d8a93bd27f37",
-     "title": "Flash를 죽인 공은 왜 Steve Jobs가 다 가져갔나?",
-     "link": "https://news.hada.io/topic?id=39507&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "2000년대 초 Flash로 돈을 벌었던 웹 개발자 Esther Weidauer는 Flash 퇴출을 Steve Jobs 한 사람의 공으로 돌리면 수천 명의 웹 개발자가 수년간 해 온 일 이 역사에서 빠진다고 지적함 웹 이용자가 급증하면서 고질적인 보안 문제를 안고 있던 Flash 플러그인을 계속 배포하기에는 위험이 너무 커졌음 JavaScript와 브라우저 API가 발전하면서 플러그인 없이…",
+     "id": "51eb0548ae3b33a3",
+     "title": "작은 웹사이트를 찾기 어렵다면, 각자의 북마크를 공개하자 (2021)",
+     "link": "https://news.hada.io/topic?id=39532&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "작은 웹사이트에 방문자가 줄어들면 사이트가 하나둘 사라지고, 그만큼 찾아오는 사람도 더 줄어드는 악순환이 생김 RSS와 Atom 덕분에 블로그는 명맥을 이어가지만, 피드에 의존하면 무엇을 쓰든 블로그 게시물 형식에 맞추게 됨 Gemini에서 잘 작동하는 자동 링크 피드도 웹 규모에서는 여론 조작과 낚시성 게시물, 블로그 스팸에 취약함 대안은 각자 흥미롭게 여기는 웹사이트를 골라 북마크 목록…",
      "source": "",
-     "ts": 1797944529,
-     "seen": 1797975102
+     "ts": 1797985177,
+     "seen": 1797993074
     },
     {
-     "id": "f463232ed8f4a456",
-     "title": "Git 2.98 출시 - 3.0 기본값 변경 예고와 대규모 저장소 푸시 성능 개선",
-     "link": "https://news.hada.io/topic?id=39505&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Git 프로젝트가 3.0 출시가 가까워졌음을 알리기 위해 2.56.1 이후 중간 버전 번호를 건너뛰고 Git 2.98 을 출시함 Git 3.0부터 새 저장소의 객체 ID는 SHA-256 , 브랜치와 태그 저장 형식은 reftable이 기본값이 되며 소스 빌드에는 Rust가 필요할 예정 Git 2.98은 푸시와 페치 때 변경된 디렉터리만 탐색해 객체 누락 여부를 검사하는 증분 방식을 추가했으…",
+     "id": "1d216e593999a116",
+     "title": "프로그래밍 언어 이론 연구에서 생성형 AI를 어디까지 쓸 것인가",
+     "link": "https://news.hada.io/topic?id=39531&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Inria Paris의 Gabriel Scherer는 AI가 어려운 문제를 풀 수 있게 된 지금, 연구 성과를 평가할 때 연구자가 어떤 전문성을 길렀는지 도 따져야 한다고 제안함 연구자가 비용과 편익을 따져 AI 사용 여부를 스스로 결정하고, AI를 쓰지 않는 연구자도 학술 활동을 이어갈 수 있도록 학회와 학술지에 인간 전용 트랙 을 마련하자는 구상 다만 논문과 학위논문, 심사평은 직접 쓰…",
      "source": "",
-     "ts": 1797939488,
-     "seen": 1797975102
+     "ts": 1797984996,
+     "seen": 1797993074
     },
     {
-     "id": "3e37db7a4ea83a2e",
-     "title": "Ask HN: AI 관련 글을 제외한 첫 페이지를 하나 더 만들 수 없을까요?",
-     "link": "https://news.hada.io/topic?id=39504&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "AI 관련 토론 을 걸러내고 예전처럼 Hacker News에서 다양한 주제의 글을 즐기고 싶음",
+     "id": "a66cc88b8fbd616b",
+     "title": "LLM으로 쓴 제보가 몰리며 치솟는 hyper의 보안 유지 비용",
+     "link": "https://news.hada.io/topic?id=39530&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "hyper를 10년간 유지보수해 온 seanmonstar는 보안 제보가 급증하고 한 건을 검증하는 데 드는 시간까지 늘어 한 분기 내내 대응에 매달림 예년엔 연간 10건도 안 되던 제보가 2026년 12월 집계 시점까지 86건 으로 늘었고, 11월엔 하루에만 12건이 들어오기도 함 이 중 보안 권고문 을 낸 건 1건, 일반 버그를 수정한 건 29건이며 나머지 56건은 잘못된 제보로 종결됨…",
      "source": "",
-     "ts": 1797939308,
-     "seen": 1797975102
+     "ts": 1797984816,
+     "seen": 1797993074
     },
     {
-     "id": "53bf31318a502af9",
-     "title": "Show GN: MUMU – 코딩 에이전트가 MCP로 그리고 사람이 화면에서 고치는 업무 흐름도",
-     "link": "https://news.hada.io/topic?id=39503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "절차를 한 줄에 하나씩 쓰면 흐름도가 그려지고, 그림에서 단계 이름을 고치면 원문 줄도 함께 바뀌는 오픈소스 편집기 브라우저(WebAssembly)와 CLI가 같은 Rust 엔진으로 렌더링과 경로 검사 수행 MCP 서버 내장: Claude Code·Codex에 등록하면 에이전트가 코드를 고치면서 작업 폴더의 .flow 파일을 갱신하고, 열어 둔 편집기가 바뀐 단계를 바로 다시 그림 도구 5…",
+     "id": "9c4d43c9b42bb601",
+     "title": "웹 콘텐츠에 Liquid Glass 효과를 적용하는 Apple의 비공개 CSS 속성",
+     "link": "https://news.hada.io/topic?id=39529&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "WebKit에서 iOS 26의 Liquid Glass 효과를 웹 요소에 적용할 수 있는 Apple의 비공개 CSS 속성 -apple-visual-effect 가 발견됨 일반 웹에서는 작동하지 않으며, 앱 내 WKWebView 에서도 WKPreferences 의 비공개 설정인 useSystemAppearance 를 켜야 함 이 설정을 켜자 웹뷰의 툴바에 Liquid Glass 효과가 나타났지…",
      "source": "",
-     "ts": 1797936935,
-     "seen": 1797975102
+     "ts": 1797984636,
+     "seen": 1797993074
     },
     {
-     "id": "879bce24c419d3b3",
-     "title": "Anthropic Max 구독을 해지합니다",
-     "link": "https://news.hada.io/topic?id=39501&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Anthropic이 최근 수학, 연구, 생물학, 보안 분야에 도입한 제한을 Max 구독 해지 이유로 꼽음 더 이상 구독료를 내며 Anthropic의 매출에 기여할 수 없다고 판단함",
+     "id": "86b9ac03e6420fce",
+     "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
+     "link": "https://news.hada.io/article/anthropic-kicking-away-the-ladder?utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "GPU를 더 살 돈이 없다면, 모델을 더 키우는 게 좋을까요? 아니면 작은 모델에 데이터를 더 많이 학습시키는 게 좋을까요? 2022년 딥마인드 연구진 은 이 질문에 답하려고 언어 모델을 400개 넘게 학습시켰습니다. 그 결과 나온 모델이 Chinchilla 입니다. 앞서 만든 Gopher와 같은 연산량을 쓰면서 매개변수는 4분의 1로 줄이고, 학습 데이터는 4배로 늘렸습니다. 여러 평가에…",
      "source": "",
-     "ts": 1797935458,
-     "seen": 1797975102
+     "ts": 1797984459,
+     "seen": 1797993074
     },
     {
-     "id": "f2cf13855f1c3d5a",
-     "title": "Ask HN: Claude Code에서 어디로 갈아타셨나요?",
-     "link": "https://news.hada.io/topic?id=39497&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "지난 1년간 Anthropic의 Max 요금제 를 구독하며 결과에 매우 만족했음 최근 가드레일이 바뀐 뒤로는 모델이 안전한 코드를 작성할 거라고 더는 믿기 어려워짐 에이전트를 활용한 코딩은 어떤 환경으로 옮기셨고, 어떤 하네스를 쓰시나요? 구독료를 내시나요, 아니면 토큰 사용량에 따라 비용을 내시나요?",
+     "id": "e068452281deef22",
+     "title": "Claude의 안전장치가 오히려 Anthropic에 대한 신뢰를 해칠까?",
+     "link": "https://news.hada.io/topic?id=39527&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "한 Hacker News 이용자가 한때 OpenAI의 대안으로 신뢰했던 Anthropic의 안전 정책 에 의문을 갖게 된 과정을 공유함 초기에는 보안과 책임 있는 AI 사용을 위해 일부 요청을 제한한다는 설명에 수긍했지만, 올해 머신러닝 연구 작업이 사용자 모르게 방해받았다는 이야기를 접하면서 생각이 달라졌음 LLM 자체로는 경쟁 우위를 오래 유지하기 어려운 만큼, Opus 5.6의 제한…",
      "source": "",
-     "ts": 1797932231,
-     "seen": 1797975102
+     "ts": 1797983914,
+     "seen": 1797993074
     },
     {
-     "id": "fab0c041fdbce71e",
-     "title": "내 웹사이트 보안 감사를 맡겼더니 Claude가 XSS 검토를 멈추고 ‘Defense Access’ 등록을 제안",
-     "link": "https://news.hada.io/topic?id=39496&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Claude가 웹사이트 보안 감사 도중 Anthropic의 사이버 안전장치가 XSS 재현 메시지를 차단해 XSS 검토를 중단했다 고 알림 화면에서 강조된 선택지는 발견 사항과 방어적 수정안만 정리하며 감사를 계속하는 방식으로, XSS 검토는 미완료 상태로 남음 감사를 중단하고 확인된 내용만 기록하거나 Defense Access 에 먼저 등록하는 선택지도 제시함 Claude는 정상적인 코딩이…",
+     "id": "012bd691772c8ef3",
+     "title": "Ask HN: 2026년에 읽은 책 중 가장 좋았던 책은 무엇인가요?",
+     "link": "https://news.hada.io/topic?id=39526&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "연말 연휴를 앞두고 Hacker News에 올해 읽은 책 중 가장 좋았던 책 을 묻는 질문이 올라옴 긱뉴스 독자 여러분은 올해 읽은 책 중 어떤 책이 가장 기억에 남으셨나요? 추천하는 이유도 함께 들려주세요 Hacker News 댓글에서 고른 추천 도서 16권 출간 연도와 관계없이 올해 읽은 책 가운데 추천 이유가 구체적인 책을 주제별로 골랐습니다. 책 제목을 누르면 추천한 분의 원댓글로…",
      "source": "",
-     "ts": 1797932051,
-     "seen": 1797975102
+     "ts": 1797983786,
+     "seen": 1797993074
     },
     {
-     "id": "661f6d82b1a13bf0",
-     "title": "Show GN: Snowpost - 친구 트리에 편지를 걸면 트리가 자라는 크리스마스 게임",
-     "link": "https://news.hada.io/topic?id=39494&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "크리스마스에 친구한테 편지를 남기는 서비스는 그동안 많았는데요, 여기에 게임 요소를 많이 넣어 보면 어떨까 해서 만들어 보았습니다~! 작고 간단한 마음과 아이디어로 시작해서 만들었는데 만들다보니 어느새 엄청나게 애정을 쏟아붇게 되더라구요. 케릭터들도 너무 귀엽게 나오고, 코스튬도 찰떡같이 너무잘어울립니다. 특히 친구들과 소소하게 플레이하면서 개발하는 과정이 너무 재미있었습니다! ai 덕분에…",
+     "id": "c3e6b23108eebd3e",
+     "title": "Google이 밝힌 Gemini의 선두권 복귀 비결 - 오늘의 실패를 내일의 학습 과제로",
+     "link": "https://news.hada.io/topic?id=39524&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Google DeepMind에서 Gemini 사후 학습을 이끄는 Melvin Johnson 부사장이 Gemini 3의 코딩 에이전트 약점 을 보완하기 위해 학습 데이터와 사후 학습 방식, 평가 체계를 어떻게 다시 설계했는지 설명함 Google 엔지니어 10만 명 이상 이 에이전트 중심으로 일하기 시작했고, 개발팀은 매일 블라인드 테스트에서 발견한 문제를 이튿날 학습 과제로 만듦 새 기반 모…",
      "source": "",
-     "ts": 1797925904,
-     "seen": 1797975102
+     "ts": 1797983617,
+     "seen": 1797993074
     },
     {
-     "id": "daf60b3e0bc3c2af",
-     "title": "Anthropic의 Opus 5.6, 사용자가 자신의 가계도를 조사하던 중 안전장치로 응답 중단",
-     "link": "https://news.hada.io/topic?id=39492&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Hacker News 게시자가 자신의 가계도를 조사하기 위해 GitHub Gist에 공개된 프롬프트 를 수정 없이 그대로 실행함 Opus 5.6의 안전장치가 위 응답을 중단했습니다 (Opus 5.6's safeguards stopped the response above)라는 안내 메시지가 표시됨",
+     "id": "651fb65da7255215",
+     "title": "나는 AI 기업의 통치에 동의하지 않는다",
+     "link": "https://news.hada.io/topic?id=39523&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Anthropic과 OpenAI가 강력한 AI의 이용 자격을 정해 경제적 승패까지 좌우한다면, 시민의 동의 없이 사실상 통치권을 행사하는 셈 이라는 주장 Claude나 ChatGPT를 쓰는 사람들과 경쟁해야 한다면, 폐쇄형 AI를 거부하고 싶어도 생계를 위해 결국 쓰게 될 수 있음 LLM을 인류 최대의 기술적 성취로 평가하면서도, AI 기업들이 안전을 명분으로 자원과 기술을 독점하려 한다고…",
      "source": "",
-     "ts": 1797924668,
-     "seen": 1797975102
+     "ts": 1797983443,
+     "seen": 1797993074
     },
     {
-     "id": "1c774d9bcca19422",
-     "title": "미 연방의원 533명 중 459명, Anthropic 네트워크 관련 기록에 등장",
-     "link": "https://news.hada.io/topic?id=39491&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "2026년 11월 26일 기준 미 연방의원 533명 중 459명 이 Anthropic과 그 투자자, 다른 AI 안전 분야 후원자, 이들이 지원하는 단체와 로비스트 관련 기록에 등장함 459명 중 116명은 외부 정치단체의 선거 지출이나 로비스트 개인의 후원 기록만 있으며, 이 중 11명은 자신을 낙선시키기 위한 지출만 확인됨 같은 현직 의원 명단을 기준으로 Anthropic 직원이나 회사…",
+     "id": "fea83e48498e958e",
+     "title": "OpenRouter, AI 추론 제공사의 데이터 미보관 약속을 검증하는 Verified ZDR 도입",
+     "link": "https://news.hada.io/topic?id=39522&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "OpenRouter가 데이터 미보관 요건을 추가로 검증한 제공사에만 요청을 보내는 Verified ZDR 을 도입해 출시 첫날부터 127개 모델에서 이용할 수 있음 기존 Standard ZDR의 계약상 약속에 더해 분기별 독립 감사를 통과해야 하며, 주요 클라우드 사업자와 모델 개발사는 Stripe의 공급업체 보안 평가로 대신할 수 있음 독립 감사에서는 추론 요청이 거치는 전체 경로의 소스…",
      "source": "",
-     "ts": 1797921205,
-     "seen": 1797975102
+     "ts": 1797982565,
+     "seen": 1797993074
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://news.hada.io/rss/news",
    "warning": null
   },
@@ -777,13 +777,31 @@
    "site": "https://www.aitimes.com",
    "items": [
     {
+     "id": "02498d014bf2d3c1",
+     "title": "[AI리더의 서가] 데이터 중심 애플리케이션 설계(2판)",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218563",
+     "summary": "데이터 중심 애플리케이션 설계(2판)마틴 클레프만·크리스 리코미니 | 위키북스2026년 12월 10일추천이유저자는 최신 기술과 사례를 통해 현대적인 데이터 시스템 구축 과정에서 마주치는 확장성, 일관성, 신뢰성 같은 난제들을 해결하는 방법을 제시합니다. 독자는 다양한 데이터 도구의 강점과 약점을 파악하고 애플리케이션에 최적의 선택을 할 수 있게 됩니다.상세보기 AI 도구가 몇 달 단위로 바…",
+     "source": "",
+     "ts": 1797984000,
+     "seen": 1797993075
+    },
+    {
+     "id": "fd06ecc3bf3ac382",
+     "title": "[12월22일] AI가 27년 된 가설을 무너뜨린 뒤 컴퓨터과학계에서 벌어진 일",
+     "link": "https://www.aitimes.com/news/articleView.html?idxno=218740",
+     "summary": "지난 10월21일(현지시간) 미국 MIT의 라이언 윌리엄스 교수는 캘리포니아대 샌디에이고의 러셀 임팔리아초 교수에게 전화를 걸었습니다. 오픈AI의 AI 모델이 임팔리아초 교수가 27년 전 제안했던 '지수 시간 가설(ETH)'을 반증했다는 소식을 전하기 위해서였습니다.임팔리아초 교수는 당시 극심한 충격을 받았다고 회고했습니다. 자신의 가설을 토대로 쌓아 올린 방대한 이론 체계가 무너질 수 있…",
+     "source": "",
+     "ts": 1797976800,
+     "seen": 1797993075
+    },
+    {
      "id": "b24e11b22363f776",
      "title": "앤트로픽에 쏟아진 개발자 반발...코드 삭제 제안 역대 최다 반응",
      "link": "https://www.aitimes.com/news/articleView.html?idxno=218746",
      "summary": "앤트로픽이 공개한 새로운 프로그래밍 언어의 코드 1327만줄을 모두 삭제하자는 제안이 깃허브에서 역대 최다 반응을 기록했다. 앤트로픽의 소프트웨어 사용 권한을 제한하는 라이선스까지 등장하는 등 최근 AI 연구 제한 정책을 둘러싼 개발자들의 반발이 이어지고 있다.앤트로픽이 지난 17일 공개한 프로그래밍 언어 '래틀(Rattle)'의 깃허브 저장소에는 이튿날 '고맙지만 사양한다(No Thank…",
      "source": "",
      "ts": 1797962886,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "b0fec7a56a11bf40",
@@ -792,7 +810,7 @@
      "summary": "앤트로픽 내부에서는 이르면 내년 여름 인간의 개입 없이 AI가 스스로 성능을 개선하는 '재귀적 자기개선(RSI)'이 상당한 수준에 도달할 것으로 예상하는 것으로 알려졌다. 이런 가운데 새 모델을 차세대 AI 개발에 투입하기까지 14일간 기다리는 첫 시험 결과를 공개했다.파이낸셜타임스(FT)는 22일(현지시간) 복수의 소식통을 인용, 앤트로픽이 내부적으로 내년 중반까지 RSI 기술을 이용해…",
      "source": "",
      "ts": 1797962400,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "9b23ac14b45cc27e",
@@ -801,7 +819,7 @@
      "summary": "외부 AI 에이전트의 접근을 차단해 온 아마존이 개인용 AI 비서 '인스팅트(Instinct)'와 첫 제휴를 맺었다. 외부 AI를 통한 상품 검색과 추천은 허용하되, 실제 구매와 결제는 자사 플랫폼에서 진행하도록 하는 방식이다.아마존은 21일(현지시간) 인스팅트 이용자를 대상으로 상품 추천 서비스를 시작했다고 발표했다.인스팅트는 문자 메시지나 전화로 사용자의 여행 예약과 쇼핑, 이메일 관리…",
      "source": "",
      "ts": 1797961651,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "a6088be0c4ef9c28",
@@ -810,7 +828,7 @@
      "summary": "앤트로픽이 대화만으로 3D 물체를 설계하고 실제 제작에 필요한 파일까지 생성하는 기능을 선보였다. 전문적인 CAD(컴퓨터 지원 설계) 지식 없이도 원하는 물체의 설계와 수정, 물리 시뮬레이션, 3D 프린팅까지 진행할 수 있도록 지원한다.앤트로픽은 21일(현지시간) 공식 홈페이지를 통해 새로운 아티팩트 기능 '클로드 3D 빌즈(Claude 3D Builds)'를 베타로 출시했다고 밝혔다.사용…",
      "source": "",
      "ts": 1797961413,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "0405b5b74371f597",
@@ -819,7 +837,7 @@
      "summary": "미스트랄 AI가 다국어 음성 인식 정확도와 음성 생성 품질을 높인 '복스트랄 3.1(Voxtral 3.1)'을 출시했다. 음성 생성 모델은 일레븐랩스의 최신 모델과 비슷한 성능을 약 6분의 1 가격에 제공한다.미스트랄은 21일(현지시간) 공식 홈페이지를 통해 음성 인식 및 생성 모델 4종을 공개 프리뷰로 선보였다.음성 인식 모델인 '복스트랄 스몰 트랜스크라이브 3.1'과 '복스트랄 미니 트…",
      "source": "",
      "ts": 1797961046,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "0b373c7de7e66768",
@@ -828,7 +846,7 @@
      "summary": "미국 AI 스타트업 리플렉션 AI가 8390억 매개변수 규모의 대형 AI 모델을 일부 기업에 제공한다. 기업이 막대한 비용이 드는 사전 학습 과정 없이 자체 AI 모델을 개발하고, 가중치 소유권까지 확보할 수 있도록 지원하는 것이 특징이다.리플렉션은 21일(현지시간) 공식 블로그를 통해 사전 학습을 마친 '빔 2.0 베이스(Beam 2.0 Base)'의 이용 신청을 받기 시작했다고 밝혔다.…",
      "source": "",
      "ts": 1797960156,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "0c0eb759a9c7e0d5",
@@ -837,7 +855,7 @@
      "summary": "AI 에이전트에 기능을 추가하는 스킬 공유 플랫폼에서 악성코드가 포함된 가짜 스킬 9000여개가 발견됐다. 공격자는 설치 횟수를 부풀려 인기 순위 상위에 노출하는 방식으로 이용자의 설치를 유도했다.보안업체 제이프로그(JFrog)는 21일(현지시간) AI 코딩 에이전트용 스킬 공유 플랫폼 '스킬스닷SH(skills.sh)'를 겨냥한 공격을 발견했다고 밝혔다.스킬은 AI 에이전트가 특정 작업을…",
      "source": "",
      "ts": 1797959725,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "3fe03600a24d1293",
@@ -846,7 +864,7 @@
      "summary": "업스테이지(대표 김성훈)는 외부 해킹 공격으로 일부 고객의 개인정보 유출 사고가 발생해 차단 조치를 완료했다고 22일 밝혔다.이번 해킹으로 유출된 것은 '콘솔' 가입 고객의 정보다. 콘솔은 개발자가 API 키를 발급받아 업스테이지의 AI 모델을 시험하고, 요금을 결제하는 플랫폼이다. 피해 규모는 콘솔 이용자의 약 1%로 구체적인 인원은 공개되지 않았다.신원 미상의 해커는 지난 11일 사내…",
      "source": "",
      "ts": 1797959232,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "8b98435f492c04c9",
@@ -855,7 +873,7 @@
      "summary": "딥시크가 무료로 제공해 온 웹과 모바일 챗봇에 처음으로 유료 서비스를 도입할 계획인 것으로 알려졌다. 경쟁사들이 월정액 구독제를 채택한 것과 달리 무료 이용을 유지하면서, 한도를 초과한 사용량에 따라 비용을 청구하는 방식이다.중국 기술 매체 레이트포스트는 21일(현지시간) 딥시크가 웹사이트와 모바일 앱에 종량제 유료 기능을 도입할 예정이라고 보도했다.이에 따르면 무료 이용 한도를 소진한 사…",
      "source": "",
      "ts": 1797959042,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "cbdd8dcaf0025092",
@@ -864,7 +882,7 @@
      "summary": "2027년에는 AI 에이전트가 상품 탐색을 넘어 결제까지 대행하고, 광고는 AI의 답변과 대화 속으로 들어갈 것이라는 전망이 나왔다.KT그룹의 디지털 마케팅 플랫폼 기업 KT나스미디어(대표 박평권)는 이 같은 내용을 담은 ‘2027년 디지털 미디어 & 마케팅 전망’ 보고서를 발간했다고 22일 밝혔다.보고서는 내년도 디지털 마케팅 시장의 핵심 키워드로 ‘크로스오버(Crossover)’를 제시…",
      "source": "",
      "ts": 1797958746,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "95ffccd8a6de9e2a",
@@ -873,7 +891,7 @@
      "summary": "딥시크가 하루 100조개 이상의 토큰을 처리하는 AI 인프라의 운영 현황을 공개했다. 이미 처리한 데이터의 연산 결과를 저장하고 재활용하는 방식으로 GPU 사용량과 추론 비용을 줄이고 있다는 설명이다.딥시크는 지난 18일 깃허브를 통해 자체 개발한 분산 파일 시스템 '3FS(Fire-Flyer File System)'의 기술 논문을 공개했다.3FS는 AI 모델의 학습과 추론에 필요한 데이터…",
      "source": "",
      "ts": 1797958200,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "af6d7c2e9027e542",
@@ -882,7 +900,7 @@
      "summary": "AI 에이전트 '피클' 운영사인 피클(대표 박채근)이 알토스벤처스를 비롯한 국내외 투자사로부터 투자 유치에 성공했다고 22일 밝혔다. 초기 시드 투자 이후 누적 투자유치액은 총 약 7300만달러(약 1000억원) 규모에 달한다.이번 투자에는 토스·당근 등에 투자한 알토스벤처스와 함께 DSC·베이스벤처스·크루캐피탈·홍샨·쓰리바디파트너스 등이 참여했다. 기존 투자자인 와이콤비네이터와 NFX도…",
      "source": "",
      "ts": 1797957226,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "285c4e17d2b73c98",
@@ -891,7 +909,7 @@
      "summary": "플랫폼의 잇단 접속 제한으로 주목받았던 개인 AI 에이전트 업체 피클이 LG유플러스에 이어 KT와도 손잡았다. 국내 통신사 두 곳과 같은 날 업무협약을 체결하며 AI 인프라 확보와 서비스 확대에 나섰다.KT는 22일 피클(대표 박채근)과 AI 에이전트 사업 협력을 위한 업무협약(MOU)을 체결했다고 밝혔다. 이날 협약식에는 이진형 KT AX솔루션사업본부장과 박채근 피클 대표 등이 참석했다.…",
      "source": "",
      "ts": 1797957192,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "f386f63299f4c414",
@@ -900,7 +918,7 @@
      "summary": "전남대학교 연구진이 AI로 소 수정란의 발달단계와 품질등급을 자동 판별하는 기술을 개발해 농가 실증을 진행했다. 전남대에 따르면 전국 4개 권역에서 수정란 1049개를 생산하고 농가 이식을 진행한 결과 수태율이 약 11.8% 개선됐다.전남대는 21일 동물자원학부 김대현 교수와 인공지능학부 김미수 교수 연구팀이 지난 17일 대전컨벤션센터에서 열린 '2026년 농업기술 산학협력지원사업 성과공유…",
      "source": "",
      "ts": 1797954125,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "9256a90530f90966",
@@ -909,7 +927,7 @@
      "summary": "한국인터넷진흥원(KISA)이 사이버 위협을 탐지·분석하고 보안관제 요원의 대응 이력을 학습해 대응 절차를 자동으로 생성·실행하는 AI 기술을 개발했다. 관련 핵심기술 37건을 보안관제 기업에 이전하고 제품 상용화를 지원해 국내외에서 약 130억원 규모의 사업화 성과를 거뒀다.KISA는 AI 기반 사이버 보안관제 자동화 원천기술 개발 및 사업화 성과가 과학기술정보통신부의 '2026년 국가연구…",
      "source": "",
      "ts": 1797954027,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "1370853ec386f365",
@@ -918,7 +936,7 @@
      "summary": "국내 기업들이 2027년 교육 예산은 대체로 유지하면서도 AI 교육 투자는 확대할 것으로 보인다.기업교육 전문 휴넷(대표 조영탁)은 최근 '2027 L&D 트렌드' 리포트를 통해 기업·기관 교육 담당자 633명을 대상으로 실시한 내년도 교육계획 설문조사 결과를 발표했다.설문 결과에 따르면 2027년 교육 예산계획은 '올해 수준 유지'가 56.2%로 가장 많았고, '증액' 20.4%, '감액…",
      "source": "",
      "ts": 1797953869,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "50a9e19267483f57",
@@ -927,7 +945,7 @@
      "summary": "메타가 서로 다른 사용자의 AI 에이전트가 직접 대화하며 일정을 조율하고 공동 작업을 수행하는 기능을 선보였다. 가족과 친구의 AI 에이전트를 연결하는 것을 시작으로, 앞으로는 개인과 기업의 AI 에이전트 간 상거래까지 지원한다는 구상이다.메타는 21일(현지시간) 개인용 AI 에이전트 '뮤즈(Muse)' 간 협업 기능인 '뮤즈 네트워크(Muse Network)'를 출시한다고 발표했다.예를…",
      "source": "",
      "ts": 1797953162,
-     "seen": 1797975102
+     "seen": 1797993075
     },
     {
      "id": "5ca690556fe892c8",
@@ -936,29 +954,11 @@
      "summary": "구글이 AI 검색으로 원본 웹사이트를 방문하는 이용자가 줄었다는 내용의 공식 블로그 게시물을 삭제했다. 그동안 AI 검색에 따른 트래픽 감소 주장을 반박해 온 구글은 해당 글이 편집상의 실수였다고 해명했다.테크크런치는 21일(현지시간) 구글이 지난 15일 클라우드 블로그에 게시한 AI 크롤러 대응 관련 글을 삭제했다고 전했다.삭제된 게시물은 지난 25년간 검색엔진과 웹사이트가 콘텐츠를 제공…",
      "source": "",
      "ts": 1797951900,
-     "seen": 1797975102
-    },
-    {
-     "id": "dd971153b3053442",
-     "title": "\"피클, 제일 싼 거 골라줘\" 안 통했다...가격보다 '신뢰' 먼저 봤다",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218744",
-     "summary": "AI 쇼핑 비서는 최저가보다 배송 예정일과 반품비 등 구매 조건이 명확한 쇼핑몰을 우선 선택하는 것으로 나타났다.플래티어(대표 이상훈)는 AI 비서의 구매 패턴을 분석한 '국내 쇼핑몰 에이전틱 커머스 준비도 조사' 리포트를 발간했다고 22일 밝혔다.12개 업종 국내 쇼핑몰 100곳을 대상으로 자체 에이전트를 통해 AI 비서의 정보 확인 범위와 주문 도달 여부를 측정하고, 다른 AI 에이전트…",
-     "source": "",
-     "ts": 1797951765,
-     "seen": 1797975102
-    },
-    {
-     "id": "49e8de177acc687b",
-     "title": "과기정통부, SKB 분할 조건부 인가…AI 인프라 기업 'SK호라이즌' 내년 2월 출범",
-     "link": "https://www.aitimes.com/news/articleView.html?idxno=218753",
-     "summary": "SK브로드밴드의 데이터센터·해저케이블 사업을 떼어내 AI 인프라 전문기업 'SK호라이즌'(가칭)을 세우는 분할안이 정부 인가를 받았다. 대신 SK브로드밴드는 향후 5년간 약 4조1700억원 이상을 통신망에 투자해야 한다.과학기술정보통신부는 22일 SK브로드밴드가 지난 9월 1일 신청한 기간통신사업자 분할에 대해 조건부 인가 결정을 내렸다고 밝혔다. 분할기일은 내년 2월 1일이며, 이날 기준…",
-     "source": "",
-     "ts": 1797951717,
-     "seen": 1797975102
+     "seen": 1797993075
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://www.aitimes.com/rss/allArticle.xml",
    "warning": null
   },
@@ -975,7 +975,7 @@
      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of…",
      "source": "",
      "ts": 1797945000,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "454545459dcac2b5",
@@ -984,7 +984,7 @@
      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. B…",
      "source": "",
      "ts": 1797933600,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "02c4ee198c41d70b",
@@ -993,7 +993,7 @@
      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversat…",
      "source": "",
      "ts": 1797933600,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "5d589a2e6ed11459",
@@ -1002,7 +1002,7 @@
      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven h…",
      "source": "",
      "ts": 1797881201,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "2fdaa79060309c10",
@@ -1011,7 +1011,7 @@
      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI comput…",
      "source": "",
      "ts": 1797858600,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "089674a87485bb04",
@@ -1020,7 +1020,7 @@
      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the s…",
      "source": "",
      "ts": 1797847200,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "927f00e688e8a766",
@@ -1029,7 +1029,7 @@
      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script.…",
      "source": "",
      "ts": 1797599400,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "3d5dbc7f49e8bfff",
@@ -1038,7 +1038,7 @@
      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can yo…",
      "source": "",
      "ts": 1797588000,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "687bc979a324d71a",
@@ -1047,7 +1047,7 @@
      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data…",
      "source": "",
      "ts": 1797588000,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "43560fdc0124a46f",
@@ -1056,7 +1056,7 @@
      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally…",
      "source": "",
      "ts": 1797532217,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "70c82f5999215d57",
@@ -1150,7 +1150,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://www.technologyreview.com/feed/",
    "warning": null
   },
@@ -1167,7 +1167,7 @@
      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against…",
      "source": "",
      "ts": 1797267663,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "fc2ed65c0ac1b7a8",
@@ -1176,7 +1176,7 @@
      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Res…",
      "source": "",
      "ts": 1796954419,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "83a0658b69c40196",
@@ -1185,7 +1185,7 @@
      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers…",
      "source": "",
      "ts": 1796058054,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "23b0b78bf3060353",
@@ -1194,7 +1194,7 @@
      "summary": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric…",
      "source": "",
      "ts": 1794934337,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "8451eda18f3aa606",
@@ -1203,7 +1203,7 @@
      "summary": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents…",
      "source": "",
      "ts": 1794848495,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "3ded89e2e5f95acf",
@@ -1212,7 +1212,7 @@
      "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and…",
      "source": "",
      "ts": 1794519117,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "1d554c42ba6f2a43",
@@ -1221,7 +1221,7 @@
      "summary": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears.…",
      "source": "",
      "ts": 1794343976,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "7ab25c6dd263a4cc",
@@ -1230,7 +1230,7 @@
      "summary": "AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing against them. It con…",
      "source": "",
      "ts": 1793894400,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "7edcdb24a88ec718",
@@ -1239,7 +1239,7 @@
      "summary": "Research Manager Mike Walker reflects on a career spanning hacker culture, cybersecurity, and AI, sharing lessons about trust, teamwork, leadership, and why solving difficult problems requires curiosity, judgment, agili…",
      "source": "",
      "ts": 1793726078,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "fd4521a185997cbc",
@@ -1248,7 +1248,7 @@
      "summary": "Evaluating Microsoft Copilot at enterprise scale requires test data that captures the full complexity of real organizations, yet real enterprise data contains sensitive information that cannot be used for evaluation und…",
      "source": "",
      "ts": 1793365528,
-     "seen": 1797975104
+     "seen": 1797993076
     },
     {
      "id": "9e5c9d9f241b709e",
@@ -1279,7 +1279,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://www.microsoft.com/en-us/research/feed/",
    "warning": null
   },
@@ -1296,7 +1296,7 @@
      "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4.…",
      "source": "",
      "ts": 1797951844,
-     "seen": 1797975106
+     "seen": 1797993079
     },
     {
      "id": "0f6cf29da91e870a",
@@ -1305,7 +1305,7 @@
      "summary": "The most popular and most important posts on Stratechery in 2026.",
      "source": "",
      "ts": 1797850800,
-     "seen": 1797975106
+     "seen": 1797993079
     },
     {
      "id": "270dfadaef7e7a14",
@@ -1314,7 +1314,7 @@
      "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
      "source": "",
      "ts": 1797616800,
-     "seen": 1797975106
+     "seen": 1797993079
     },
     {
      "id": "db16c61b3ff77242",
@@ -1323,7 +1323,7 @@
      "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
      "source": "",
      "ts": 1797591600,
-     "seen": 1797975106
+     "seen": 1797993079
     },
     {
      "id": "615023cd9bcd825f",
@@ -1332,7 +1332,7 @@
      "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
      "source": "",
      "ts": 1797505200,
-     "seen": 1797975106
+     "seen": 1797993079
     },
     {
      "id": "28aba226c706e1e7",
@@ -1341,7 +1341,7 @@
      "summary": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
      "source": "",
      "ts": 1797418800,
-     "seen": 1797975106
+     "seen": 1797993079
     },
     {
      "id": "303f883e597402bf",
@@ -1350,7 +1350,7 @@
      "summary": "The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.",
      "source": "",
      "ts": 1797332400,
-     "seen": 1797975106
+     "seen": 1797993079
     },
     {
      "id": "0ba190b97befb739",
@@ -1359,7 +1359,7 @@
      "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
      "source": "",
      "ts": 1797248743,
-     "seen": 1797975106
+     "seen": 1797993079
     },
     {
      "id": "bf28c9c56dc43c4b",
@@ -1368,7 +1368,7 @@
      "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
      "source": "",
      "ts": 1797012000,
-     "seen": 1797975106
+     "seen": 1797993079
     },
     {
      "id": "03a7503a9c67b402",
@@ -1377,7 +1377,7 @@
      "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
      "source": "",
      "ts": 1796986800,
-     "seen": 1797975106
+     "seen": 1797993079
     },
     {
      "id": "2c979307319732b7",
@@ -1471,7 +1471,7 @@
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://stratechery.com/feed/",
    "warning": null
   },
@@ -1488,7 +1488,7 @@
      "summary": "Part of broader move to boost Israeli AI capabilities",
      "source": "",
      "ts": 1797961125,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "7524f932c7893168",
@@ -1497,7 +1497,7 @@
      "summary": "Macquarie has seen its efforts to sell the company fall short",
      "source": "",
      "ts": 1797960557,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "e08bbe8368c2a0bf",
@@ -1506,7 +1506,7 @@
      "summary": "The company has hit back at senator's claims that BEAD has favored SpaceX",
      "source": "",
      "ts": 1797960480,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "d2ce63f6adb4ab69",
@@ -1515,7 +1515,7 @@
      "summary": "The power plant is expected to total 150MW at full capacity",
      "source": "",
      "ts": 1797959638,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "16e7717a6519f974",
@@ -1524,7 +1524,7 @@
      "summary": "Could be announced as early as Thursday",
      "source": "",
      "ts": 1797959432,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "b46a9c0ea907edd7",
@@ -1533,7 +1533,7 @@
      "summary": "Firm is building data center for neocloud Nebius",
      "source": "",
      "ts": 1797956904,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "f890219d609a3e2f",
@@ -1542,7 +1542,7 @@
      "summary": "A procurement agreement has been signed between the two",
      "source": "",
      "ts": 1797954274,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "225b1938fb539656",
@@ -1551,7 +1551,7 @@
      "summary": "Number could in fact be much bigger",
      "source": "",
      "ts": 1797950641,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "df6c3135757c296e",
@@ -1560,7 +1560,7 @@
      "summary": "With doubts about RF percolating, defense buyers are looking more confidently at laser terminals",
      "source": "",
      "ts": 1797943192,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "343ae830a004bc0e",
@@ -1569,7 +1569,7 @@
      "summary": "Cooling business that started in founder's garage is now worth billions",
      "source": "",
      "ts": 1797942060,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "0f37418886a5c983",
@@ -1578,7 +1578,7 @@
      "summary": "Nvidia and OpenAI among backers of Bezos's SpaceX competitor",
      "source": "",
      "ts": 1797937599,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "bd88c27051dd590a",
@@ -1587,7 +1587,7 @@
      "summary": "TIM’s subsea cable unit and Bezeq also exploring additional route",
      "source": "",
      "ts": 1797937458,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "f275d9e8cb9b39fd",
@@ -1596,7 +1596,7 @@
      "summary": "The deal continues fostering of nascent satellite communication ambitions",
      "source": "",
      "ts": 1797937283,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "5a43201d892845ce",
@@ -1605,7 +1605,7 @@
      "summary": "Tailoring for scale, speed and flexibility",
      "source": "",
      "ts": 1797931800,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "b3c469ef8e1c2f51",
@@ -1614,7 +1614,7 @@
      "summary": "Building through the backlash",
      "source": "",
      "ts": 1797930060,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "f8aaba60c949e37a",
@@ -1623,7 +1623,7 @@
      "summary": "Five steps to success when higher power equals higher stakes",
      "source": "",
      "ts": 1797926400,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "270ec9f07307fc13",
@@ -1632,7 +1632,7 @@
      "summary": "Looking at large-scale new-builds vs legacy retrofits in old Blighty",
      "source": "",
      "ts": 1797873969,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "59120836b4d01804",
@@ -1641,7 +1641,7 @@
      "summary": "How the world's busiest data center market is evolving as we head into 2027",
      "source": "",
      "ts": 1797872861,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "0e15bad480c426ce",
@@ -1650,7 +1650,7 @@
      "summary": "Cooling equipment could be the next big bottleneck facing the data center sector",
      "source": "",
      "ts": 1797872400,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "74ef51c2d1319bf4",
@@ -1659,11 +1659,11 @@
      "summary": "Builds on a June MoU",
      "source": "",
      "ts": 1797869245,
-     "seen": 1797975107
+     "seen": 1797993079
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://www.datacenterdynamics.com/en/rss/",
    "warning": null
   },
@@ -1680,7 +1680,7 @@
      "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Anthracite coal is an integral component used in electric arc furnace steelmaking, which is the most common form of steel production in the United State…",
      "source": "",
      "ts": 1797888560,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "916a79a86ee3cdc8",
@@ -1689,7 +1689,7 @@
      "summary": "We, Leaders of the G20 who assembled in Miami, Florida, for a historic summit hosted by President Donald J. Trump in the 250th year of the United States’ independence, discussed ways to promote prosperity and developmen…",
      "source": "",
      "ts": 1797363250,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "e0778de6bbf8251f",
@@ -1698,7 +1698,7 @@
      "summary": "We, the undersigned, recognize the importance of building lasting peace, cooperation, and prosperity across the South Caucasus and Central Asia, and between Asia and Europe. We honor the courage of Armenia and Azerbaija…",
      "source": "",
      "ts": 1797350853,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "f2a8b4b4d6e54127",
@@ -1707,7 +1707,7 @@
      "summary": "AUTHORIZING THE GENERAL SERVICES ADMINISTRATION TO CONSTRUCT, MAINTAIN, AND OPERATE THE DOUGLAS COMMERCIAL LAND PORT OF ENTRY By virtue of the authority vested in me as President of the United States of America (the “Pr…",
      "source": "",
      "ts": 1797025050,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "ad7e3d02eb38bd5b",
@@ -1716,7 +1716,7 @@
      "summary": "MEMORANDUM FOR THE VICE PRESIDENT THE HEADS OF EXECUTIVE DEPARTMENTS AND AGENCIES THE ASSISTANT TO THE PRESIDENT AND CHIEF OF STAFF THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE ASSISTANT TO THE PRESI…",
      "source": "",
      "ts": 1797024970,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "997606b2dc52314b",
@@ -1725,7 +1725,7 @@
      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. All executive departments and agencies of the Federal Government shall be clo…",
      "source": "",
      "ts": 1797024449,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "ebd9247080df3eb4",
@@ -1734,7 +1734,7 @@
      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose and Policy. The Federal Government has a fundamental obligation to gu…",
      "source": "",
      "ts": 1796938109,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "36bab1ec7059d010",
@@ -1743,7 +1743,7 @@
      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose. My Administration has achieved the largest reduction in violent crim…",
      "source": "",
      "ts": 1796919268,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "4370efe5fa563e88",
@@ -1752,7 +1752,7 @@
      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the Federal Vacancies Reform Act of 1998, 5 U.S.C. 3345 et seq. (the “Act”), it is hereby ordered: S…",
      "source": "",
      "ts": 1796850473,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "a9c054aa0b1750c3",
@@ -1761,7 +1761,7 @@
      "summary": "Eighty-five years ago, a peaceful Sunday morning on the Hawaiian island of Oahu was shattered when Imperial Japanese air and naval forces launched an unprovoked surprise attack on the United States Pacific Fleet at Pear…",
      "source": "",
      "ts": 1796436778,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "5cab018409f1e2db",
@@ -1770,7 +1770,7 @@
      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including 16 U.S.C. 473, it is hereby ordered: Section 1. Honoring John Wayne. (a) The San Bernardino National…",
      "source": "",
      "ts": 1796434831,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "35adb19802ce1fd9",
@@ -1779,7 +1779,7 @@
      "summary": "NOMINATIONS SENT TO THE SENATE: Nelwyn Inman, of Tennessee, to be a Member of the Board of Directors of the Tennessee Valley Authority for the remainder of the term expiring May 18, 2027. Nelwyn Inman, of Tennessee, to…",
      "source": "",
      "ts": 1796329440,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "c45b0c1acf74fa6f",
@@ -1788,7 +1788,7 @@
      "summary": "As families and friends gather across our country to celebrate Thanksgiving in this 250th anniversary year of American Independence, we pledge to carry forward the spirit of faith and fellowship that marked the first Th…",
      "source": "",
      "ts": 1795617000,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "2e44de395d1a5c4c",
@@ -1797,7 +1797,7 @@
      "summary": "Memorandum for THE ATTORNEY GENERAL SUBJECT: Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes By the authority vested in me as President by the Constitution and the l…",
      "source": "",
      "ts": 1795476972,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "66c4dca518a09ec9",
@@ -1806,7 +1806,7 @@
      "summary": "From the moment a child is conceived, they are a gift from God, bringing hope, love, and a future filled with promise into the world. For countless children across our Nation, adoption provides the gift of a loving fami…",
      "source": "",
      "ts": 1795228298,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "a201d50ff95f2be0",
@@ -1815,7 +1815,7 @@
      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the Federal Property and Administrative Services Act (40 U.S.C. 101 et seq.) and the common law, it…",
      "source": "",
      "ts": 1795228265,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "23592d19865770d3",
@@ -1824,7 +1824,7 @@
      "summary": "NOMINATIONS SENT TO THE SENATE: Mark Aesch, of Florida, to be Federal Transit Administrator, vice Marcus Molinaro. Mikhail Bogachek, of Florida, to be Ambassador Extraordinary and Plenipotentiary of the United States of…",
      "source": "",
      "ts": 1794347809,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "3e6728e2680188eb",
@@ -1833,7 +1833,7 @@
      "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION For over 250 years, the liberties and freedoms of every American have been safeguarded by the heroic men and women who have faithfully served in the United…",
      "source": "",
      "ts": 1794345135,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "3556f1e5761fe236",
@@ -1842,7 +1842,7 @@
      "summary": "MEMORANDUM FOR THE SECRETARY OF THE INTERIOR, THE SECRETARY OF AGRICULTURE, THE ADMINISTRATOR OF THE ENVIRONMENTAL PROTECTION AGENCY SUBJECT: Presidential Determination Concerning Wildfire Suppression Activities in the…",
      "source": "",
      "ts": 1794345067,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "0d039f10a6623c9d",
@@ -1851,11 +1851,11 @@
      "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION The Oval Office stands as one of the most recognizable and historically significant spaces in the United States. Since its establishment in its present loc…",
      "source": "",
      "ts": 1793919116,
-     "seen": 1797975107
+     "seen": 1797993079
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://www.whitehouse.gov/presidential-actions/feed/",
    "warning": null
   },
@@ -1872,7 +1872,7 @@
      "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises",
      "source": "",
      "ts": 1797596940,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "971239805b166836",
@@ -1881,7 +1881,7 @@
      "summary": "Redmond would like you to upgrade, but paid security updates are available for up to three years for eligible systems",
      "source": "",
      "ts": 1797271800,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "4db73e3e7ccc4952",
@@ -1890,7 +1890,7 @@
      "summary": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity",
      "source": "",
      "ts": 1797229740,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "2c30d28340cfb572",
@@ -1899,7 +1899,7 @@
      "summary": "No workaround is available, but a patch is",
      "source": "",
      "ts": 1796922600,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "56acd1db155f2213",
@@ -1908,7 +1908,7 @@
      "summary": "Spending through discount deals rises 64% since 2020/21, despite expectations it would remain stable",
      "source": "",
      "ts": 1796895000,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "01e446e724c0b8e2",
@@ -1917,7 +1917,7 @@
      "summary": "Maybe threats, tariffs, and capricious policies aren't great for business",
      "source": "",
      "ts": 1796762520,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "be99d665dbf28528",
@@ -1926,7 +1926,7 @@
      "summary": "Creator turns to coding assistants as AI-generated bug reports swamp small team",
      "source": "",
      "ts": 1796753700,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "df4b719913bf8b00",
@@ -1935,7 +1935,7 @@
      "summary": "Claude and kin lend a hand to computing's more unconventional projects",
      "source": "",
      "ts": 1796751000,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "1a212db22907df9b",
@@ -1944,7 +1944,7 @@
      "summary": "Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU",
      "source": "",
      "ts": 1796671800,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "7bf06c7b35b3add3",
@@ -1953,7 +1953,7 @@
      "summary": "Even other managers thought this was not unreasonable",
      "source": "",
      "ts": 1796628840,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "2da2b3aeef3a8ffb",
@@ -1962,7 +1962,7 @@
      "summary": "Kernel devs get a pre-Christmas deadline and a reminder that it may not be worth rushing to hit it",
      "source": "",
      "ts": 1796618439,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "a73a77afc390c2a8",
@@ -1971,7 +1971,7 @@
      "summary": "Model gets it right 36% of the time from individual 10-second recordings",
      "source": "",
      "ts": 1796407425,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "ccf2a140cba9684f",
@@ -1980,7 +1980,7 @@
      "summary": "Lightweight Arch-based distro bundles retro emulators alongside tools for making your own diversions",
      "source": "",
      "ts": 1796296020,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "80420cdc0be8da46",
@@ -1989,7 +1989,7 @@
      "summary": "Company’s private training college to focus on medical instruments and chips instead",
      "source": "",
      "ts": 1796267730,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "8d0da458bb2e51ca",
@@ -1998,7 +1998,7 @@
      "summary": "A seasonal gift for the bold, but we suggest waiting for the release – or a month or two after",
      "source": "",
      "ts": 1796128320,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "d880f20acefd5970",
@@ -2007,7 +2007,7 @@
      "summary": "A fun demo has the potential to flip computing inside-out",
      "source": "",
      "ts": 1795854840,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "a88188741705a614",
@@ -2016,7 +2016,7 @@
      "summary": "Upstart engine gets downloadable macOS and Linux builds, but no security guarantees",
      "source": "",
      "ts": 1795716900,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "0d89b0a5372069c0",
@@ -2025,7 +2025,7 @@
      "summary": "Update resolves work-blocking popup, but affected users may need an administrator command prompt to install it",
      "source": "",
      "ts": 1795617900,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "befc49c829276d7b",
@@ -2034,7 +2034,7 @@
      "summary": "Win4Wine runs the genuine Explorer shell atop Linux",
      "source": "",
      "ts": 1795613012,
-     "seen": 1797975107
+     "seen": 1797993079
     },
     {
      "id": "d8f2f796aa4f6df4",
@@ -2043,11 +2043,11 @@
      "summary": "A spatial classic Finder in the style of A/UX",
      "source": "",
      "ts": 1795525560,
-     "seen": 1797975107
+     "seen": 1797993079
     }
    ],
    "error": null,
-   "last_ok": 1797975100,
+   "last_ok": 1797993073,
    "feed_url": "https://www.theregister.com/software/headlines.atom",
    "warning": null
   }
